@@ -1,0 +1,298 @@
+{
+ "id": "part1-advanced-01",
+ "title": "Part 1 · Mô tả ảnh · Bộ 1",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "photo1",
+   "image": "assets/photos/bicycle.jpg",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "A bicycle is locked to a metal fence.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "A cyclist is repairing one of the wheels.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "A cyclist is riding past some benches.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "Some benches are being painted green.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo2",
+   "image": "assets/photos/workers.jpg",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "The workers are climbing up a tall ladder.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "One of the workers is taking off a safety helmet.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "The workers are carrying a large pane of glass.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "One of the workers is crouching near a window.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo3",
+   "image": "assets/photos/kitchen.jpg",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "A worker is putting on a white apron.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-AU",
+     "text": "A chef is serving food to some diners.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Plates have been stacked on a shelf.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Some lamps are being taken down.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo4",
+   "image": "assets/photos/table.jpg",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "A tablecloth has been spread over a table.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-US",
+     "text": "Some condiments have been placed on a table.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-US",
+     "text": "A chair has been turned upside down.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-US",
+     "text": "A customer is paying for a meal.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo5",
+   "image": "assets/photos/boats.jpg",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Some buildings overlook the water.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Some passengers are boarding a boat.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-GB",
+     "text": "A boat is passing under a bridge.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Some fishing nets are being pulled in.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo6",
+   "image": "assets/photos/meeting.jpg",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Some people are shaking hands across a desk.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Some people are gathered around a table.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-AU",
+     "text": "A presenter is writing on a whiteboard.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-AU",
+     "text": "A laptop is being put into a carrying case.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 1,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo1",
+   "correct": 2,
+   "explanation": "Người đạp xe đi ngang hai chiếc ghế băng. Hàng rào, bánh xe và ghế đều có trong ảnh, nhưng không ai khoá xe, sửa bánh hay sơn ghế."
+  },
+  {
+   "number": 2,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo2",
+   "correct": 3,
+   "explanation": "Một người ngồi xổm cạnh cửa sổ, người kia đứng. Mũ bảo hộ đang được đội sẵn, không ai tháo ra (taking off)."
+  },
+  {
+   "number": 3,
+   "part": 1,
+   "skill": "photoObjectState",
+   "stimulus": "photo3",
+   "correct": 2,
+   "explanation": "Have been stacked tả trạng thái: đĩa đang xếp chồng trên kệ. Putting on là đang mặc vào, còn người trong ảnh đã đeo tạp dề từ trước (is wearing)."
+  },
+  {
+   "number": 4,
+   "part": 1,
+   "skill": "photoObjectState",
+   "stimulus": "photo4",
+   "correct": 1,
+   "explanation": "Condiments là đồ nêm như tương cà, tiêu. Mặt bàn gỗ để trần, không có khăn trải, và trong ảnh không có người."
+  },
+  {
+   "number": 5,
+   "part": 1,
+   "skill": "photoLocation",
+   "stimulus": "photo5",
+   "correct": 0,
+   "explanation": "Overlook là nhìn xuống, trông ra: nhà cửa trên đồi trông ra mặt nước. Trên thuyền không thấy ai và cũng không có cây cầu nào."
+  },
+  {
+   "number": 6,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo6",
+   "correct": 1,
+   "explanation": "Cả nhóm quây quanh bàn. Bàn tay và máy tính đều có trong ảnh, nhưng không ai bắt tay hay cất máy vào túi."
+  }
+ ]
+}

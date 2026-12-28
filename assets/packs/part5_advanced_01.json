@@ -1,0 +1,429 @@
+{
+ "id": "part5-advanced-01",
+ "title": "Part 5 nâng cao · Bộ 1",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "30 câu tự soạn theo dạng Part 5. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [],
+ "questions": [
+  {
+   "number": 101,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The board has yet to ------- a decision on whether the Da Nang plant will be expanded.",
+   "choices": [
+    "arrive",
+    "reach",
+    "achieve",
+    "settle"
+   ],
+   "correct": 1,
+   "explanation": "Cụm cố định: reach a decision. Bẫy là arrive và settle: đúng nghĩa nhưng cần giới từ (arrive at, settle on). Achieve đi với goal, result."
+  },
+  {
+   "number": 102,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- had the contract been signed than the supplier requested a change to the payment terms.",
+   "choices": [
+    "No sooner",
+    "Hardly",
+    "Scarcely",
+    "Not only"
+   ],
+   "correct": 0,
+   "explanation": "Nhìn chữ than: chỉ No sooner ... than. Hardly và Scarcely cũng đảo ngữ, cùng nghĩa, nhưng đi với when."
+  },
+  {
+   "number": 103,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "Ms. Arroyo's proposal was considered the most ------- viable of the four submitted.",
+   "choices": [
+    "economic",
+    "economical",
+    "economically",
+    "economy"
+   ],
+   "correct": 2,
+   "explanation": "Chỗ trống bổ nghĩa cho tính từ viable nên cần trạng từ. Đừng thấy the most mà chọn ngay tính từ: tính từ chính là viable."
+  },
+  {
+   "number": 104,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "The auditor recommended that each department ------- its travel expenses separately.",
+   "choices": [
+    "submits",
+    "submitted",
+    "submitting",
+    "submit"
+   ],
+   "correct": 3,
+   "explanation": "Sau recommend that dùng động từ nguyên mẫu cho mọi ngôi. Bẫy là submits vì chủ ngữ số ít; submitted vì recommended ở quá khứ."
+  },
+  {
+   "number": 105,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "All new employees are exempt ------- the parking fee during their first month.",
+   "choices": [
+    "of",
+    "from",
+    "for",
+    "to"
+   ],
+   "correct": 1,
+   "explanation": "Cụm cố định: exempt from."
+  },
+  {
+   "number": 106,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Due to ------- demand, the workshop will be repeated in October.",
+   "choices": [
+    "overwhelming",
+    "overdue",
+    "overbearing",
+    "overlooked"
+   ],
+   "correct": 0,
+   "explanation": "Overwhelming demand: nhu cầu rất lớn. Overdue là quá hạn, overbearing là hống hách, overlooked là bị bỏ sót."
+  },
+  {
+   "number": 107,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "Please direct any questions ------- the revised leave policy to Human Resources.",
+   "choices": [
+    "regarded",
+    "regards",
+    "regard",
+    "regarding"
+   ],
+   "correct": 3,
+   "explanation": "Regarding ở đây là giới từ, nghĩa như about. Câu đã có động từ direct nên không thêm động từ chia thì được."
+  },
+  {
+   "number": 108,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "Refunds will be issued within ten days ------- the original receipt is presented.",
+   "choices": [
+    "in case of",
+    "regardless of",
+    "provided that",
+    "as well as"
+   ],
+   "correct": 2,
+   "explanation": "Phía sau là một mệnh đề (receipt is presented) nên cần liên từ. In case of và regardless of chỉ đi với danh từ."
+  },
+  {
+   "number": 109,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "Of the two bids, ------- met the minimum safety requirements, so the city reopened the process.",
+   "choices": [
+    "neither",
+    "none",
+    "either",
+    "both"
+   ],
+   "correct": 0,
+   "explanation": "Có đúng hai đối tượng nên dùng neither, none dành cho từ ba trở lên. Mở thầu lại cho thấy cả hai đều trượt, loại both và either."
+  },
+  {
+   "number": 110,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "By the time the new terminal opens next spring, the airport authority ------- more than $40 million on the project.",
+   "choices": [
+    "has spent",
+    "had spent",
+    "will have spent",
+    "is spending"
+   ],
+   "correct": 2,
+   "explanation": "By the time + hiện tại đơn chỉ tương lai: mệnh đề chính dùng tương lai hoàn thành. Has spent là bẫy nếu bỏ qua next spring."
+  },
+  {
+   "number": 111,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The warranty does not cover damage ------- from improper installation.",
+   "choices": [
+    "causing",
+    "resulting",
+    "leading",
+    "bringing"
+   ],
+   "correct": 1,
+   "explanation": "Result from: do ... gây ra. Causing và leading (to) đi theo chiều ngược lại, từ nguyên nhân đến kết quả."
+  },
+  {
+   "number": 112,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The manager asked the team to ------- priority to orders placed before noon.",
+   "choices": [
+    "make",
+    "take",
+    "do",
+    "give"
+   ],
+   "correct": 3,
+   "explanation": "Give priority to: ưu tiên cho. Take priority có thật nhưng nghĩa là được ưu tiên và đi với over."
+  },
+  {
+   "number": 113,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The new reimbursement policy takes effect ------- of June 1.",
+   "choices": [
+    "since",
+    "as",
+    "by",
+    "from"
+   ],
+   "correct": 1,
+   "explanation": "As of + ngày: kể từ ngày. From June 1 cũng đúng nghĩa, nhưng ở đây đã có of phía sau."
+  },
+  {
+   "number": 114,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- the software is easy to install, many customers still request on-site assistance.",
+   "choices": [
+    "Although",
+    "Despite",
+    "However",
+    "Nevertheless"
+   ],
+   "correct": 0,
+   "explanation": "Nối hai mệnh đề nên cần liên từ. Despite đi với danh từ; However và Nevertheless là trạng từ, không nối được hai mệnh đề."
+  },
+  {
+   "number": 115,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "Mr. Delgado spoke ------- of the intern's contribution to the campaign.",
+   "choices": [
+    "high",
+    "higher",
+    "highly",
+    "height"
+   ],
+   "correct": 2,
+   "explanation": "Speak highly of: khen ngợi. High cũng làm trạng từ được nhưng chỉ độ cao vật lý."
+  },
+  {
+   "number": 116,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The hotel provides a ------- shuttle service between the airport and its main entrance.",
+   "choices": [
+    "complementary",
+    "compliant",
+    "compatible",
+    "complimentary"
+   ],
+   "correct": 3,
+   "explanation": "Complimentary: miễn phí. Complementary, khác một chữ cái, nghĩa là bổ sung cho nhau."
+  },
+  {
+   "number": 117,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "The equipment must ------- thoroughly before it is returned to the storage room.",
+   "choices": [
+    "clean",
+    "be cleaned",
+    "have cleaned",
+    "be cleaning"
+   ],
+   "correct": 1,
+   "explanation": "Thiết bị được lau chứ không tự lau, nên cần bị động. Sau chỗ trống không có tân ngữ, dấu hiệu quen thuộc của bị động."
+  },
+  {
+   "number": 118,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "Applicants ------- résumés are received after Friday will not be considered.",
+   "choices": [
+    "whose",
+    "who",
+    "which",
+    "that"
+   ],
+   "correct": 0,
+   "explanation": "Ngay sau chỗ trống là danh từ résumés thuộc về applicants, nên cần whose. Who và that phải làm chủ ngữ hoặc tân ngữ."
+  },
+  {
+   "number": 119,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- you require additional copies, please contact the print center.",
+   "choices": [
+    "Whether",
+    "Were",
+    "Should",
+    "Had"
+   ],
+   "correct": 2,
+   "explanation": "Đảo ngữ của If you should require. Were đi với to require, Had đi với required."
+  },
+  {
+   "number": 120,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The merger is ------- to approval by the shareholders.",
+   "choices": [
+    "liable",
+    "prone",
+    "bound",
+    "subject"
+   ],
+   "correct": 3,
+   "explanation": "Subject to approval: còn phải được phê duyệt. Liable, prone, bound to đều có thật nhưng nghĩa là có khả năng hoặc chắc chắn xảy ra."
+  },
+  {
+   "number": 121,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The committee found the second proposal more ------- than the first.",
+   "choices": [
+    "persuasively",
+    "persuasive",
+    "persuasion",
+    "persuaded"
+   ],
+   "correct": 1,
+   "explanation": "Find + tân ngữ + tính từ. Bẫy là persuasively vì nhìn như bổ nghĩa cho động từ found."
+  },
+  {
+   "number": 122,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "Analysts say the rise in profits is attributable ------- lower fuel costs.",
+   "choices": [
+    "to",
+    "for",
+    "with",
+    "by"
+   ],
+   "correct": 0,
+   "explanation": "Attributable to: là do. Tương tự: due to, owing to."
+  },
+  {
+   "number": 123,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Rather than replace the machine, the technician was able to ------- the problem by adjusting a valve.",
+   "choices": [
+    "recover",
+    "retrieve",
+    "reform",
+    "remedy"
+   ],
+   "correct": 3,
+   "explanation": "Remedy a problem: khắc phục. Recover và retrieve là lấy lại thứ đã mất; reform dùng cho hệ thống, chính sách."
+  },
+  {
+   "number": 124,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The position requires not only fluency in Japanese ------- experience in contract negotiation.",
+   "choices": [
+    "as well",
+    "and also",
+    "but also",
+    "in addition"
+   ],
+   "correct": 2,
+   "explanation": "Cặp cố định: not only ... but also. Hai vế song song là hai danh từ, fluency và experience."
+  },
+  {
+   "number": 125,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "------- in 1962, the company remains under family ownership.",
+   "choices": [
+    "Founding",
+    "Founded",
+    "Founder",
+    "To found"
+   ],
+   "correct": 1,
+   "explanation": "Rút gọn mệnh đề bị động: công ty được thành lập. Founding mang nghĩa chủ động nên sai chủ thể."
+  },
+  {
+   "number": 126,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The sales figures are ------- accurate, though minor adjustments may be made after the audit.",
+   "choices": [
+    "shortly",
+    "consecutively",
+    "reluctantly",
+    "substantially"
+   ],
+   "correct": 3,
+   "explanation": "Vế sau nói chỉ còn chỉnh sửa nhỏ, nên số liệu về cơ bản là đúng: substantially accurate."
+  },
+  {
+   "number": 127,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The café will remain open ------- the renovation of the main dining room.",
+   "choices": [
+    "during",
+    "while",
+    "when",
+    "meanwhile"
+   ],
+   "correct": 0,
+   "explanation": "Phía sau là cụm danh từ nên cần giới từ during. While và when cần mệnh đề, meanwhile là trạng từ."
+  },
+  {
+   "number": 128,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Ms. Okoye was asked to ------- the new employees with the security procedures.",
+   "choices": [
+    "inform",
+    "explain",
+    "familiarize",
+    "describe"
+   ],
+   "correct": 2,
+   "explanation": "Familiarize someone with something. Inform đi với of hoặc about; explain và describe đi với something to someone."
+  },
+  {
+   "number": 129,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "There were ------- complaints this quarter than in any period since the store opened.",
+   "choices": [
+    "less",
+    "fewer",
+    "few",
+    "least"
+   ],
+   "correct": 1,
+   "explanation": "Có than nên cần so sánh hơn, và complaints đếm được nên dùng fewer. Less dành cho danh từ không đếm được."
+  },
+  {
+   "number": 130,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "It was not until the invoice was reviewed ------- the error was discovered.",
+   "choices": [
+    "when",
+    "then",
+    "which",
+    "that"
+   ],
+   "correct": 3,
+   "explanation": "Cấu trúc nhấn mạnh: It was not until ... that. When là bẫy vì câu nói về thời gian."
+  }
+ ]
+}

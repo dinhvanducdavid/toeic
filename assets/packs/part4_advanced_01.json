@@ -1,0 +1,631 @@
+{
+ "id": "part4-advanced-01",
+ "title": "Part 4 · Bài nói · Bộ 1",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "t01",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Hello, Mr. Barrow. This is Simone at Fairway Optical. Your new glasses came in this morning, but when I checked them against your prescription, I found that the left lens wasn't quite right. I've already sent it back, and the lab has promised a replacement by Thursday. I know you're leaving for your trip on Friday, so I'll stay open until eight on Thursday evening in case you can't get here earlier. I'm sorry about this. To make up for it, I'd like to give you a second case at no charge. If you have any questions, just call me back at this number."
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "Good afternoon, shoppers. In fifteen minutes, our kitchen department on the lower level will be giving a demonstration of the Verano pressure cooker. Chef Luca Moretti will prepare a complete dinner in just thirty minutes, and everyone who attends can taste the results. The cooker won't be in other stores until next month, but you can take one home today. We have only sixty. And if you're a member of our rewards program, remember that points are doubled until closing time this evening. You can sign up at any register."
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Before we finish, I want to say something about our delivery times. As you know, customers in the north have been waiting up to nine days for their orders. That's because everything ships from a single warehouse in Bristol. So I'm pleased to tell you that we've signed an agreement to share a warehouse in Leeds, starting in March. We expect it to cut the wait to about three days. Now, this means that we'll have to divide our stock between two locations, and we've never done that before. I'd like each of you to list the ten products that northern customers order most. Please have those on my desk by Wednesday."
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "You're listening to Working Lives on Radio 88. My guest this evening is Ingrid Vance. For twenty years, she designed bridges for some of the largest engineering firms in the country. Then, at forty-five, she gave it all up to make violins. She now has a two-year waiting list, and one of her instruments was played at last month's National Music Awards. Ms. Vance says that the two careers have more in common than you might think, and in a moment she'll explain why. But first, if you'd like to put a question to her, send it through our app. We'll read out as many as we can in the second half of the show."
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "Welcome aboard, everyone. I'm Nadine, and I'll be your guide on this morning's harbor cruise. We'll be out for about ninety minutes. We had planned to sail around Gull Island, but the wind has picked up, so the captain has decided to stay inside the harbor. The good news is that we'll pass much closer to the old lighthouse, which most tours never do. The upper deck has the best views, but please hold the rail when you're moving around. Oh, and if you brought a jacket, you'll want it. Hot drinks are available at the bar below, and they're included in the price of your ticket."
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Thank you for calling Westbrook Water. We are aware that customers in the Hillside area have low water pressure this morning. A main pipe on Cedar Road was damaged during construction work, and our engineers are on site. We expect to restore normal service by four this afternoon. The water is safe to drink, so there's no need to boil it. If you live outside Hillside and are having a problem with your supply, please press one. For questions about your bill, press two, or visit our Web site, where you can also sign up to be told about future interruptions by text message."
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Good morning, and welcome to your first day at Larkin's. I'm Beth, and I run the training program. You'll spend this week in the classroom and next week on the sales floor with an experienced colleague. I know that some of you have worked in shops for years. Well, I've been here for eleven, and I still take this course every spring. Our products change, and so do the questions that customers ask. Now, inside your folder you'll find a blue form for your uniform size. Please fill it in and leave it with me before lunch, because the order goes out at one o'clock."
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Good morning, everyone, and welcome to the second day of the Green Building Forum. I have a few announcements. First, there's one change to today's program on the main stage. Our first speaker is stuck at the airport, so he and our second speaker have agreed to trade places. We're grateful to both of them for being so flexible. Next, several of you told us that the coffee ran out yesterday. We've doubled the order, and there's now a second table near the registration desk. Finally, please don't forget to hand in your name badge when you leave. We reuse the plastic holders every year, and last year fewer than half of them came back."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "program",
+     "heading": "Green Building Forum: Main Stage, Friday",
+     "body": "9:00 A.M.   Dr. Alan Pryce\n10:30 A.M.   Mei-Ling Zhou\n1:00 P.M.   Sofia Marquez\n2:30 P.M.   Tom Abernathy"
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Attention, passengers. This is an update from Metro Transit. Because of this Saturday's marathon, several streets downtown will be closed between seven A.M. and two P.M. Most bus routes will be able to use other streets. The exception is our service to Riverside Park, where the race begins. It won't run at all until the roads reopen. If you're going to watch the start, we suggest taking the subway to Mill Station, which is a ten-minute walk away. Extra trains will run from five thirty in the morning. And one last point. Bicycles won't be allowed on any of our trains on Saturday, because we expect them to be very full."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "bus map",
+     "heading": "Metro Transit: Downtown Routes",
+     "body": "Route 12   City Hall\nRoute 18   Riverside Park\nRoute 25   University\nRoute 31   Airport"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Let's turn to the third-quarter figures. As you can see, backpacks are still our best seller, which is no surprise with students going back to school. The item to watch is the one just below. A year ago, it was at the bottom of this chart. Then we advertised it in an airline magazine, and sales have more than doubled. On the other hand, wallets are still falling. I've asked the design team for some fresh ideas, and they'll show us three new styles at next month's meeting. Please look at them with an open mind. One of them doesn't fold, and I'll admit that I didn't care for it at first. Now I use it every day."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "chart",
+     "heading": "Third-Quarter Sales (units)",
+     "body": "Backpacks   4,200\nSuitcases   3,100\nHandbags   2,600\nWallets   1,900"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 71,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t01",
+   "prompt": "Where does the speaker most likely work?",
+   "choices": [
+    "At an eyewear store",
+    "At a travel agency",
+    "At a medical laboratory",
+    "At a luggage shop"
+   ],
+   "correct": 0,
+   "explanation": "Glasses, prescription và lens. Trip là chuyến đi của khách, lab là nơi làm tròng kính."
+  },
+  {
+   "number": 72,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t01",
+   "prompt": "What problem does the speaker mention?",
+   "choices": [
+    "A payment has not arrived.",
+    "An item was made incorrectly.",
+    "A prescription has expired.",
+    "A shipment has been lost."
+   ],
+   "correct": 1,
+   "explanation": "The left lens wasn't quite right."
+  },
+  {
+   "number": 73,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t01",
+   "prompt": "What will the speaker do on Thursday?",
+   "choices": [
+    "Leave on a business trip",
+    "Deliver an order in person",
+    "Close later than usual",
+    "Pay a visit to a laboratory"
+   ],
+   "correct": 2,
+   "explanation": "I'll stay open until eight on Thursday evening. Chuyến đi là của ông Barrow, vào thứ Sáu."
+  },
+  {
+   "number": 74,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t02",
+   "prompt": "What will happen in fifteen minutes?",
+   "choices": [
+    "A product will be demonstrated.",
+    "The store will close for the day.",
+    "A sale for members will begin.",
+    "A chef will sign copies of a book."
+   ],
+   "correct": 0,
+   "explanation": "In fifteen minutes ... giving a demonstration of the Verano pressure cooker."
+  },
+  {
+   "number": 75,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t02",
+   "prompt": "What does the speaker imply when he says, \"We have only sixty\"?",
+   "choices": [
+    "Seating at an event is limited.",
+    "A shipment was incomplete.",
+    "Customers should act quickly.",
+    "A product has sold poorly."
+   ],
+   "correct": 2,
+   "explanation": "Sixty chỉ số nồi có thể mua hôm nay, ngay sau câu you can take one home today. Không nói gì về chỗ ngồi."
+  },
+  {
+   "number": 76,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t02",
+   "prompt": "What can members of the rewards program receive today?",
+   "choices": [
+    "A free kitchen tool",
+    "Additional points",
+    "Free home delivery",
+    "An invitation to dinner"
+   ],
+   "correct": 1,
+   "explanation": "Points are doubled until closing time."
+  },
+  {
+   "number": 77,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t03",
+   "prompt": "What is the talk mainly about?",
+   "choices": [
+    "Reducing the cost of packaging",
+    "Introducing a new line of products",
+    "Getting orders to customers sooner",
+    "Handling complaints from employees"
+   ],
+   "correct": 2,
+   "explanation": "Delivery times: rút từ chín ngày xuống khoảng ba ngày."
+  },
+  {
+   "number": 78,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t03",
+   "prompt": "What will happen in March?",
+   "choices": [
+    "The company's shipping prices will increase.",
+    "An agreement with a supplier will come to an end.",
+    "The company will start using another warehouse.",
+    "The company's main office will move to Leeds."
+   ],
+   "correct": 2,
+   "explanation": "Share a warehouse in Leeds, starting in March."
+  },
+  {
+   "number": 79,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t03",
+   "prompt": "What are the listeners asked to do?",
+   "choices": [
+    "Get in touch with customers",
+    "Travel to another location",
+    "Count the items in stock",
+    "Identify popular products"
+   ],
+   "correct": 3,
+   "explanation": "List the ten products that northern customers order most."
+  },
+  {
+   "number": 80,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t04",
+   "prompt": "What does Ingrid Vance do now?",
+   "choices": [
+    "She designs bridges.",
+    "She hosts a radio show.",
+    "She makes instruments.",
+    "She performs in concerts."
+   ],
+   "correct": 2,
+   "explanation": "She gave it all up to make violins. Thiết kế cầu là nghề cũ."
+  },
+  {
+   "number": 81,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t04",
+   "prompt": "What is suggested about Ms. Vance's work?",
+   "choices": [
+    "It is done by a large team.",
+    "It is sold only online.",
+    "It is in high demand.",
+    "It is not very profitable."
+   ],
+   "correct": 2,
+   "explanation": "A two-year waiting list: khách phải chờ hai năm."
+  },
+  {
+   "number": 82,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t04",
+   "prompt": "What are the listeners invited to do?",
+   "choices": [
+    "Enter a contest",
+    "Vote for an award",
+    "Buy concert tickets",
+    "Submit some questions"
+   ],
+   "correct": 3,
+   "explanation": "If you'd like to put a question to her, send it through our app."
+  },
+  {
+   "number": 83,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t05",
+   "prompt": "Why has the route been changed?",
+   "choices": [
+    "Because of a mechanical problem",
+    "Because of weather conditions",
+    "Because an island is closed to visitors",
+    "Because the group is larger than usual"
+   ],
+   "correct": 1,
+   "explanation": "The wind has picked up: gió mạnh lên."
+  },
+  {
+   "number": 84,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t05",
+   "prompt": "Why does the speaker say, \"if you brought a jacket, you'll want it\"?",
+   "choices": [
+    "To remind the listeners of a dress code",
+    "To ask the listeners to collect lost items",
+    "To encourage the listeners to buy clothing",
+    "To warn the listeners that it will be cold"
+   ],
+   "correct": 3,
+   "explanation": "Ngay trước đó nói về boong trên và gió mạnh, ngay sau là đồ uống nóng."
+  },
+  {
+   "number": 85,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t05",
+   "prompt": "What is included in the price of a ticket?",
+   "choices": [
+    "Beverages",
+    "A light meal",
+    "A photograph",
+    "A lighthouse tour"
+   ],
+   "correct": 0,
+   "explanation": "Hot drinks ... included in the price. Tàu chỉ đi ngang ngọn hải đăng."
+  },
+  {
+   "number": 86,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t06",
+   "prompt": "What caused the problem in Hillside?",
+   "choices": [
+    "Construction work",
+    "Freezing weather",
+    "An aging pump",
+    "A loss of electricity"
+   ],
+   "correct": 0,
+   "explanation": "A main pipe was damaged during construction work."
+  },
+  {
+   "number": 87,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t06",
+   "prompt": "What does the speaker say about the water?",
+   "choices": [
+    "It should be boiled.",
+    "It may look cloudy.",
+    "It will be shut off at four.",
+    "It is safe to drink."
+   ],
+   "correct": 3,
+   "explanation": "The water is safe to drink, so there's no need to boil it. Bốn giờ là lúc trở lại bình thường."
+  },
+  {
+   "number": 88,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t06",
+   "prompt": "What can the listeners do on the Web site?",
+   "choices": [
+    "Report a leaking pipe",
+    "Follow an engineer's route",
+    "Register for alerts",
+    "Apply for a refund"
+   ],
+   "correct": 2,
+   "explanation": "Sign up to be told about future interruptions by text message."
+  },
+  {
+   "number": 89,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t07",
+   "prompt": "Who most likely are the listeners?",
+   "choices": [
+    "New salespeople",
+    "Fashion designers",
+    "Regular customers",
+    "Training managers"
+   ],
+   "correct": 0,
+   "explanation": "Your first day và next week on the sales floor. Người quản lý đào tạo là Beth."
+  },
+  {
+   "number": 90,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t07",
+   "prompt": "Why does the speaker say, \"I still take this course every spring\"?",
+   "choices": [
+    "To explain why she will be away in the spring",
+    "To ask for volunteers to help with a class",
+    "To stress that the training is useful for everyone",
+    "To admit that she finds the course difficult"
+   ],
+   "correct": 2,
+   "explanation": "Bà nói với những người đã có kinh nghiệm: làm mười một năm vẫn học lại, nên họ cũng cần."
+  },
+  {
+   "number": 91,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t07",
+   "prompt": "What should the listeners do before lunch?",
+   "choices": [
+    "Submit a form",
+    "Try on a uniform",
+    "Meet a colleague",
+    "Place an order"
+   ],
+   "correct": 0,
+   "explanation": "Fill it in and leave it with me before lunch. Việc đặt hàng do Beth lo lúc một giờ."
+  },
+  {
+   "number": 92,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t08",
+   "prompt": "Look at the graphic. When will Dr. Pryce speak?",
+   "choices": [
+    "At 9:00 A.M.",
+    "At 10:30 A.M.",
+    "At 1:00 P.M.",
+    "At 2:30 P.M."
+   ],
+   "correct": 1,
+   "explanation": "Người thứ nhất và người thứ hai đổi chỗ, nên tiến sĩ Pryce chuyển từ 9:00 sang 10:30."
+  },
+  {
+   "number": 93,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t08",
+   "prompt": "What was a problem on the previous day?",
+   "choices": [
+    "The registration line moved slowly.",
+    "One of the rooms was too small.",
+    "A microphone did not work.",
+    "There were not enough refreshments."
+   ],
+   "correct": 3,
+   "explanation": "The coffee ran out yesterday. Coffee được nói thành refreshments."
+  },
+  {
+   "number": 94,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t08",
+   "prompt": "What does the speaker ask the listeners to do when they leave?",
+   "choices": [
+    "Complete a survey",
+    "Take a brochure",
+    "Sign a guest book",
+    "Give back an item"
+   ],
+   "correct": 3,
+   "explanation": "Hand in your name badge."
+  },
+  {
+   "number": 95,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t09",
+   "prompt": "Look at the graphic. Which bus route will stop running for part of Saturday?",
+   "choices": [
+    "Route 12",
+    "Route 18",
+    "Route 25",
+    "Route 31"
+   ],
+   "correct": 1,
+   "explanation": "Tuyến đi Riverside Park là Route 18. Các tuyến khác chỉ đi đường vòng."
+  },
+  {
+   "number": 96,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t09",
+   "prompt": "What does the speaker recommend to people who want to watch the race?",
+   "choices": [
+    "Riding a bicycle",
+    "Taking the subway",
+    "Parking at a station",
+    "Arriving after two o'clock"
+   ],
+   "correct": 1,
+   "explanation": "We suggest taking the subway to Mill Station. Xe đạp thì bị cấm mang lên tàu."
+  },
+  {
+   "number": 97,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t09",
+   "prompt": "What does the speaker say about Saturday's trains?",
+   "choices": [
+    "They will be free of charge.",
+    "They will start later than usual.",
+    "They will not stop at Mill Station.",
+    "They will probably be crowded."
+   ],
+   "correct": 3,
+   "explanation": "We expect them to be very full. Tàu tăng cường chạy từ 5:30, tức là sớm chứ không muộn."
+  },
+  {
+   "number": 98,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t10",
+   "prompt": "Look at the graphic. Which product was advertised in a magazine?",
+   "choices": [
+    "Backpacks",
+    "Suitcases",
+    "Handbags",
+    "Wallets"
+   ],
+   "correct": 1,
+   "explanation": "The one just below, tức là dòng ngay dưới ba lô trong bảng."
+  },
+  {
+   "number": 99,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t10",
+   "prompt": "What will happen next month?",
+   "choices": [
+    "Some designs will be presented.",
+    "An advertising campaign will end.",
+    "A new store will be opened.",
+    "A product will be discontinued."
+   ],
+   "correct": 0,
+   "explanation": "They'll show us three new styles at next month's meeting."
+  },
+  {
+   "number": 100,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t10",
+   "prompt": "Why does the speaker say, \"Now I use it every day\"?",
+   "choices": [
+    "To encourage the listeners to accept a new idea",
+    "To recommend one of the company's best sellers",
+    "To explain why some sales figures have fallen",
+    "To apologize for an earlier decision"
+   ],
+   "correct": 0,
+   "explanation": "Ông thừa nhận lúc đầu không thích rồi đổi ý, để mọi người xem mẫu mới với tinh thần cởi mở."
+  }
+ ]
+}

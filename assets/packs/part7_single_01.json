@@ -1,0 +1,542 @@
+{
+ "id": "part7-single-01",
+ "title": "Part 7 · Đoạn đơn · Bộ 1",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p7a",
+   "passages": [
+    {
+     "kind": "text message chain",
+     "body": "Dana Whitlock (8:12 A.M.)\nMorning, Luis. I'm at the Fairview site with the tile samples, but the entrance is locked.\n\nLuis Ferro (8:14 A.M.)\nDid you try the one on Pell Street?\n\nDana Whitlock (8:15 A.M.)\nThat's where I am. A sign says no deliveries before 9:00.\n\nLuis Ferro (8:17 A.M.)\nThat's new. Ms. Abara has to approve the tile today, or we lose our slot with the installers on Monday.\n\nDana Whitlock (8:18 A.M.)\nI could leave the samples with the shop next door.\n\nLuis Ferro (8:19 A.M.)\nShe'll have questions about the finish. I'd rather you were there.\n\nDana Whitlock (8:21 A.M.)\nFair enough. There's a café across the street.\n\nLuis Ferro (8:22 A.M.)\nPerfect. I'll tell her to expect you a little after 9:00."
+    }
+   ]
+  },
+  {
+   "id": "p7b",
+   "passages": [
+    {
+     "kind": "advertisement",
+     "heading": "Merrow Luggage: Repair, Don't Replace",
+     "body": "Every Merrow suitcase comes with a ten-year guarantee on its wheels, handles, and zippers. If one of them fails, bring the case to any Merrow store and we will fix it at no charge, usually while you wait. No receipt? No problem. The serial number inside the lining tells us when your case was sold.\n\nDamage caused by airlines is not covered by the guarantee. However, we will prepare a free written estimate that you can submit to your carrier, and we will take 20 percent off the cost of the repair itself.\n\nA case that is beyond repair may be traded in for 30 percent off a new one."
+    }
+   ]
+  },
+  {
+   "id": "p7c",
+   "passages": [
+    {
+     "kind": "notice",
+     "heading": "Parking at Hollis Medical Center",
+     "body": "From January 15, the upper level of Garage B will be closed for resurfacing. The work is expected to take six weeks.\n\nDuring that time, staff members with blue permits should park in the lot on Ferris Road. A shuttle will leave the lot for the main entrance every ten minutes between 6:00 A.M. and 8:00 P.M. Those whose shifts end after 8:00 P.M. may request a temporary space in Garage A by writing to parking@hollis.example. These spaces are limited and will be assigned in the order in which requests are received.\n\nPatients and visitors are not affected. The lower level of Garage B will remain reserved for them."
+    }
+   ]
+  },
+  {
+   "id": "p7d",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Order 40817",
+     "body": "To: Priya Raman\nFrom: Castellan Office Supply\nDate: August 7\n\nDear Ms. Raman,\n\nEleven of the twelve desk lamps you ordered on August 4 left our warehouse this morning and should reach you on August 9. The twelfth was found to have a cracked base when it was being packed, and we did not want to send it to you in that condition. A replacement is on its way from our Dayton facility and will be delivered separately by August 14.\n\nYou have been charged for eleven lamps only. We will bill you for the last one when it ships. If you would rather not wait, reply to this message and we will remove it from your order.\n\nWe apologize for the inconvenience and have waived the delivery fee for the entire order.\n\nCastellan Customer Service"
+    }
+   ]
+  },
+  {
+   "id": "p7e",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "Cole & Varga Translation: How We Work",
+     "body": "Every document we accept is handled by two people. A translator who specializes in the field prepares the text, and a second linguist then checks it against the original. Machine translation is never used without your written consent.\n\nQuotes are based on the number of words in the source document, not in the translation, so the price you are given is the price you will pay. Standard jobs are returned within four business days. Urgent work can often be delivered within 24 hours, for a surcharge of 25 percent.\n\nCertified translations, which courts and universities often require, carry the signature of a director and are sent by registered mail. Please allow two additional days for these.\n\nNew clients are asked to pay half of the fee in advance. After three completed orders, you may apply for a monthly account."
+    }
+   ]
+  },
+  {
+   "id": "p7f",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "Quiet Crossing",
+     "body": "KESTREL BAY (June 2)—Passengers crossing Kestrel Bay next month may notice something missing: the noise. On July 1, Baylink Ferries will put the Halcyon, its first battery-powered vessel, into service on the twenty-minute route between Port Amory and Selby Island.\n\nThe Halcyon carries 150 passengers, roughly half as many as the diesel boats it will sail alongside. Marcus Oyelaran, Baylink's director of operations, said that the route was picked because it is short and because the dock at Port Amory was rebuilt two years ago with a power supply strong enough to charge the vessel between crossings. \"At any of our other docks, we would have had to start from scratch,\" he said.\n\nThe trial will run through the end of October. Baylink will then decide whether to order two larger vessels for its busier Carrow route. Fares will not change during the trial, although passengers who wish to travel on the Halcyon itself must reserve a seat. Reservations are not needed on the company's other boats."
+    }
+   ]
+  },
+  {
+   "id": "p7g",
+   "passages": [
+    {
+     "kind": "letter",
+     "body": "Dear Mr. Lindqvist,\n\nThank you for offering the Corrigan Museum your grandfather's collection of surveying instruments. — [1] —. Our curator, Dr. Amina Yusuf, examined the photographs you sent and believes that several of the pieces were made before 1850.\n\nBefore we can accept a gift of this size, our acquisitions committee must approve it. — [2] —. The committee meets four times a year, and its next meeting is on September 19. To prepare for it, Dr. Yusuf would like to see the instruments in person and could visit your home on any weekday in August. — [3] —.\n\nI should mention that we cannot promise to place every item on permanent display. — [4] —. Items that are not on show are kept in climate-controlled storage, where researchers may view them by appointment.\n\nSincerely,\nPaul Brandt, Director"
+    }
+   ]
+  },
+  {
+   "id": "p7h",
+   "passages": [
+    {
+     "kind": "online chat discussion",
+     "body": "Rosa Iwu (1:02 P.M.)\nHi, both. The Hartman Hotel just called. A pipe burst in their ballroom, so we can't hold Friday's awards dinner there.\n\nKen Doyle (1:04 P.M.)\nThat's three days away. Did they offer anything else?\n\nRosa Iwu (1:05 P.M.)\nTheir rooftop terrace, free of charge and with the same menu. But it seats 80.\n\nMei Tanaka (1:07 P.M.)\nWe have 112 confirmed.\n\nKen Doyle (1:08 P.M.)\nWhat about the Orchard Room at Bexley's? We used it for the spring reception.\n\nRosa Iwu (1:10 P.M.)\nI tried them already. They have a wedding.\n\nMei Tanaka (1:12 P.M.)\nOur own cafeteria holds 150. It isn't glamorous, but with the right lighting it might do. Would the hotel deliver the food?\n\nRosa Iwu (1:15 P.M.)\nI just asked. They will, and they'll send their serving staff as well.\n\nKen Doyle (1:17 P.M.)\nThen I'm sold. I'll book the lighting company we used last year.\n\nMei Tanaka (1:18 P.M.)\nGuests need to hear about this today. I'll write to them as soon as Rosa has the hotel's agreement in writing.\n\nRosa Iwu (1:19 P.M.)\nGive me ten minutes."
+    }
+   ]
+  },
+  {
+   "id": "p7i",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "Less on the Shelf",
+     "body": "Most retailers celebrate growth by adding space. Pell & Rowe has done the opposite. — [1] —. Last year the stationery chain cut the floor area of its fourteen stores by an average of one third, and sales rose by 9 percent.\n\nThe idea came from Nadia Pell, who succeeded her father as chief executive in 2021. While working shifts at the Dunmore branch, she noticed that customers often asked for help in finding items that were directly in front of them. \"We thought we were offering choice,\" she says. \"In fact, we were burying people.\" — [2] —.\n\nPell had her staff write down every question they were asked for a month, and the results were used to decide which products would stay. Of 6,000 items, 2,200 were dropped. — [3] —. The space that was freed has been rented to small businesses, among them a coffee bar, a picture framer, and a watch repairer, whose customers tend to wander in.\n\nNot everyone was convinced. Two suppliers ended their contracts, and some longtime customers complained that their favorite inks had vanished. — [4] —. Pell's answer was a catalog of the missing items, which can be ordered at any branch and collected two days later. It now accounts for 4 percent of revenue.\n\nOther chains have been in touch, but Pell warns them against copying her numbers. \"Our list came from our customers,\" she says. \"Yours has to come from yours.\""
+    }
+   ]
+  },
+  {
+   "id": "p7j",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Packaging line findings",
+     "body": "To: Harriet Boone\nFrom: Tomas Reyes\nDate: November 12\n\nDear Ms. Boone,\n\nThank you for giving my team access to the Wexford plant last week. A full report will follow by November 30, but there is one matter that I would prefer not to leave until then.\n\nAs you know, we were asked to find out why the second packaging line stops so often. We had expected to find worn parts. In fact, the machinery is in excellent shape, and your maintenance crew deserves credit for that. The stoppages are concentrated in the first forty minutes after each shift change. Operators coming on duty do not know what settings the previous crew was using, so they return the machine to its default values and adjust it again from there.\n\nA simple log sheet kept beside the machine would probably eliminate most of the problem. We tried this informally with two crews on Thursday and Friday, and the line stopped twice a day rather than the usual nine or ten times. Two days is far too short a period to prove anything, so I suggest that all crews use the sheet for the rest of the month. That would also give us solid figures for the report.\n\nI realize that replacing the line is on the agenda for your board meeting on November 20. You may wish to postpone that item. I would be glad to join by phone if it would help to have me explain what we found.\n\nRegards,\nTomas Reyes\nReyes Process Consulting"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 147,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7a",
+   "prompt": "Why is Ms. Abara's approval needed today?",
+   "choices": [
+    "The price of the tile will increase.",
+    "Ms. Abara is about to leave on a business trip.",
+    "A supplier is going out of business.",
+    "An installation date could be lost."
+   ],
+   "correct": 3,
+   "explanation": "Lúc 8:17: phải duyệt hôm nay, or we lose our slot with the installers. Slot được diễn đạt lại thành installation date."
+  },
+  {
+   "number": 148,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7a",
+   "prompt": "At 8:21 A.M., what does Ms. Whitlock most likely mean when she writes, \"There's a café across the street\"?",
+   "choices": [
+    "She will wait nearby until the site opens.",
+    "She will leave the tile samples at the café instead.",
+    "She would like Mr. Ferro to join her.",
+    "She plans to hold the meeting there."
+   ],
+   "correct": 0,
+   "explanation": "Fair enough là đồng ý ở lại gặp cô Abara. Cổng mở lúc 9:00 nên quán cà phê là chỗ để chờ."
+  },
+  {
+   "number": 149,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7b",
+   "prompt": "What is indicated about the guarantee?",
+   "choices": [
+    "It must be registered on a Web site.",
+    "It can be used without proof of purchase.",
+    "It covers damage that is caused by airlines.",
+    "It lasts as long as the customer owns the case."
+   ],
+   "correct": 1,
+   "explanation": "No receipt? No problem. Receipt được diễn đạt lại thành proof of purchase. Bảo hành có hạn mười năm và không gồm lỗi của hãng bay."
+  },
+  {
+   "number": 150,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7b",
+   "prompt": "What will Merrow do for a customer whose suitcase was damaged by an airline?",
+   "choices": [
+    "Contact the airline directly",
+    "Repair the suitcase for free",
+    "Supply a document to support a claim",
+    "Lend the customer another suitcase for the trip"
+   ],
+   "correct": 2,
+   "explanation": "Free written estimate that you can submit to your carrier: bản báo giá để đòi hãng bay. Sửa chữa chỉ được giảm 20 phần trăm, không miễn phí."
+  },
+  {
+   "number": 151,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7c",
+   "prompt": "Who would most likely write to the e-mail address provided?",
+   "choices": [
+    "A visitor who cannot find a space",
+    "A driver of the shuttle",
+    "An employee who works in the evening",
+    "A patient who has an early appointment"
+   ],
+   "correct": 2,
+   "explanation": "Địa chỉ này dành cho người tan ca sau 8:00 P.M., khi xe đưa đón đã ngừng chạy."
+  },
+  {
+   "number": 152,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7c",
+   "prompt": "What is stated about Garage B?",
+   "choices": [
+    "It is being made larger.",
+    "Part of it will stay open during the work.",
+    "It is normally used only by staff members.",
+    "It is closed on weekends."
+   ],
+   "correct": 1,
+   "explanation": "Chỉ tầng trên đóng cửa, tầng dưới vẫn dành cho bệnh nhân và khách."
+  },
+  {
+   "number": 153,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7d",
+   "prompt": "What is the purpose of the e-mail?",
+   "choices": [
+    "To request payment for an earlier delivery",
+    "To announce that a product is no longer being made",
+    "To confirm that a returned item was received",
+    "To explain why an order will arrive in two parts"
+   ],
+   "correct": 3,
+   "explanation": "Mười một đèn đến ngày 9/8, chiếc cuối đến riêng trước ngày 14/8. Phần tính tiền chỉ là chi tiết phụ."
+  },
+  {
+   "number": 154,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7d",
+   "prompt": "What is Ms. Raman told that she can do?",
+   "choices": [
+    "Select a different model",
+    "Collect an item in Dayton",
+    "Return the lamps for a refund",
+    "Cancel part of her order"
+   ],
+   "correct": 3,
+   "explanation": "If you would rather not wait ... we will remove it from your order: bỏ chiếc đèn thứ mười hai."
+  },
+  {
+   "number": 155,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7e",
+   "prompt": "What is suggested about the prices quoted by the company?",
+   "choices": [
+    "They depend on the length of the translation.",
+    "They do not change after the work is done.",
+    "They are higher for clients who are new to the company.",
+    "They include a fee for a director's signature."
+   ],
+   "correct": 1,
+   "explanation": "The price you are given is the price you will pay, vì giá tính theo bản gốc. Tính theo bản dịch là bẫy, bài nói rõ là không."
+  },
+  {
+   "number": 156,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7e",
+   "prompt": "What is true about certified translations?",
+   "choices": [
+    "They are checked by a court official before delivery.",
+    "They take longer than other standard jobs.",
+    "They cost 25 percent more.",
+    "They are delivered by e-mail."
+   ],
+   "correct": 1,
+   "explanation": "Two additional days. Mức 25 phần trăm là của việc gấp, và bản chứng thực gửi bằng thư bảo đảm."
+  },
+  {
+   "number": 157,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7e",
+   "prompt": "What can some returning clients do?",
+   "choices": [
+    "Ask to pay on a monthly basis",
+    "Receive a lower rate",
+    "Choose the translator they work with",
+    "Skip the checking stage"
+   ],
+   "correct": 0,
+   "explanation": "After three completed orders, you may apply for a monthly account."
+  },
+  {
+   "number": 158,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7f",
+   "prompt": "What is one reason that the route was chosen for the trial?",
+   "choices": [
+    "It is the company's busiest route.",
+    "Residents had complained about noise.",
+    "Its diesel boats were already due to be replaced.",
+    "One of its docks already had suitable equipment."
+   ],
+   "correct": 3,
+   "explanation": "Bến Port Amory có sẵn nguồn điện đủ mạnh để sạc. Tuyến đông hơn là Carrow, không phải tuyến này."
+  },
+  {
+   "number": 159,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7f",
+   "prompt": "In the article, the phrase \"start from scratch\" in paragraph 2 is closest in meaning to",
+   "choices": [
+    "build something completely new",
+    "remove a damaged surface",
+    "begin a trip earlier",
+    "reduce the initial cost"
+   ],
+   "correct": 0,
+   "explanation": "Ở các bến khác chưa có nguồn điện nên phải làm lại từ đầu. Remove a damaged surface đánh lừa bằng nghĩa đen của scratch."
+  },
+  {
+   "number": 160,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7f",
+   "prompt": "What is true about the Halcyon?",
+   "choices": [
+    "It will replace all of the diesel boats in October.",
+    "It holds fewer people than the other boats on its route.",
+    "It is more expensive to ride than the other boats are.",
+    "It will be moved to the Carrow route."
+   ],
+   "correct": 1,
+   "explanation": "150 khách, bằng khoảng một nửa tàu diesel. Giá vé không đổi, và tuyến Carrow sẽ dùng tàu khác lớn hơn."
+  },
+  {
+   "number": 161,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7g",
+   "prompt": "Why did Mr. Brandt write the letter?",
+   "choices": [
+    "To request permission to use some photographs",
+    "To invite Mr. Lindqvist to join a museum committee",
+    "To describe the next steps for a donation",
+    "To announce the opening of an exhibition"
+   ],
+   "correct": 2,
+   "explanation": "Thư cảm ơn lời tặng hiện vật rồi nêu các bước: ủy ban duyệt, tiến sĩ Yusuf đến xem."
+  },
+  {
+   "number": 162,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7g",
+   "prompt": "What is suggested about the instruments?",
+   "choices": [
+    "They have already been moved to the museum.",
+    "Some of them may not be shown to the general public.",
+    "They were all made by the same company before 1850.",
+    "They were purchased by the museum."
+   ],
+   "correct": 1,
+   "explanation": "Cannot promise to place every item on permanent display. Chỉ several pieces được cho là làm trước 1850, không phải tất cả."
+  },
+  {
+   "number": 163,
+   "part": 7,
+   "skill": "readSentencePlacement",
+   "stimulus": "p7g",
+   "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"She would need about two hours to do so.\"",
+   "choices": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "correct": 2,
+   "explanation": "She phải là tiến sĩ Yusuf, và to do so là việc đến xem hiện vật, vừa nhắc ngay trước vị trí [3]."
+  },
+  {
+   "number": 164,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "Why must the event be moved?",
+   "choices": [
+    "A room has been damaged.",
+    "More guests are coming than had been expected.",
+    "The wrong date was reserved.",
+    "The menu was not satisfactory."
+   ],
+   "correct": 0,
+   "explanation": "A pipe burst in their ballroom: vỡ ống nước ở phòng tiệc."
+  },
+  {
+   "number": 165,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7h",
+   "prompt": "Why is the rooftop terrace unsuitable?",
+   "choices": [
+    "It is too expensive.",
+    "It has been reserved by someone else.",
+    "It is too small.",
+    "It is not suitable for serving food."
+   ],
+   "correct": 2,
+   "explanation": "Sân thượng có 80 chỗ mà 112 khách đã xác nhận. Phải ghép hai tin nhắn. Nơi đã có người đặt là Bexley's."
+  },
+  {
+   "number": 166,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7h",
+   "prompt": "At 1:17 P.M., what does Mr. Doyle most likely mean when he writes, \"Then I'm sold\"?",
+   "choices": [
+    "He has bought tickets to the dinner.",
+    "He wants the hotel to return a payment he made.",
+    "He has found a buyer for some equipment.",
+    "He agrees to the use of the cafeteria."
+   ],
+   "correct": 3,
+   "explanation": "I'm sold: tôi bị thuyết phục rồi. Anh đáp lại việc khách sạn chịu giao đồ ăn đến nhà ăn công ty."
+  },
+  {
+   "number": 167,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "What will Ms. Tanaka do after Ms. Iwu receives a written agreement?",
+   "choices": [
+    "Notify the guests",
+    "Call a lighting company",
+    "Visit the hotel",
+    "Order the food"
+   ],
+   "correct": 0,
+   "explanation": "I'll write to them, với them là guests. Việc gọi công ty ánh sáng là của anh Doyle."
+  },
+  {
+   "number": 168,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7i",
+   "prompt": "What is the article mainly about?",
+   "choices": [
+    "A company that did better by offering less",
+    "A family that disagreed about how to run a business",
+    "A chain that moved its sales online",
+    "A supplier that opened its own stores"
+   ],
+   "correct": 0,
+   "explanation": "Câu mở đầu nêu ý chính: làm ngược lại việc mở rộng, và doanh số tăng 9 phần trăm."
+  },
+  {
+   "number": 169,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7i",
+   "prompt": "In the article, the word \"burying\" in paragraph 2 is closest in meaning to",
+   "choices": [
+    "hiding",
+    "ignoring",
+    "disappointing",
+    "overwhelming"
+   ],
+   "correct": 3,
+   "explanation": "Quá nhiều hàng khiến khách choáng ngợp. Hiding là nghĩa đen của bury, nhưng ở đây tân ngữ là người, không phải hàng hóa."
+  },
+  {
+   "number": 170,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7i",
+   "prompt": "What is stated about the catalog?",
+   "choices": [
+    "It was created in response to complaints.",
+    "It is mailed to the homes of longtime customers.",
+    "It lists products made by the tenants.",
+    "It produces most of the company's revenue."
+   ],
+   "correct": 0,
+   "explanation": "Khách phàn nàn mất loại mực yêu thích, và Pell's answer was a catalog. Nó chỉ chiếm 4 phần trăm doanh thu."
+  },
+  {
+   "number": 171,
+   "part": 7,
+   "skill": "readSentencePlacement",
+   "stimulus": "p7i",
+   "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"She decided to find out exactly what was confusing them.\"",
+   "choices": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "correct": 1,
+   "explanation": "She là Nadia Pell, them là people trong câu trích dẫn ngay trước. Câu sau vị trí [2] kể cách bà tìm hiểu: cho nhân viên ghi lại mọi câu hỏi."
+  },
+  {
+   "number": 172,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7j",
+   "prompt": "Why did Mr. Reyes write to Ms. Boone before finishing the report?",
+   "choices": [
+    "To ask for more time to complete the report",
+    "To request permission for another visit to the plant",
+    "To share a finding that may affect an upcoming decision",
+    "To correct an error in an earlier message"
+   ],
+   "correct": 2,
+   "explanation": "Lý do nằm ở đoạn cuối: hội đồng sắp bàn việc thay dây chuyền ngày 20/11, trước khi có báo cáo ngày 30/11."
+  },
+  {
+   "number": 173,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7j",
+   "prompt": "According to the e-mail, what causes the stoppages?",
+   "choices": [
+    "Worn parts are not replaced in time.",
+    "Operators are asked to work shifts that are too long.",
+    "Information is not passed on between crews.",
+    "The maintenance crew is too small."
+   ],
+   "correct": 2,
+   "explanation": "Ca sau không biết ca trước dùng cài đặt nào. Worn parts là điều nhóm tưởng sẽ thấy nhưng không đúng."
+  },
+  {
+   "number": 174,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7j",
+   "prompt": "What is implied about the test on Thursday and Friday?",
+   "choices": [
+    "It involved all of the crews.",
+    "It was carried out at the request of Ms. Boone.",
+    "It interrupted production more than usual.",
+    "Its results were encouraging but not conclusive."
+   ],
+   "correct": 3,
+   "explanation": "Số lần dừng giảm từ chín, mười xuống hai, nhưng two days is far too short a period to prove anything."
+  },
+  {
+   "number": 175,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7j",
+   "prompt": "What does Mr. Reyes suggest about the packaging line?",
+   "choices": [
+    "It has not been maintained properly by the crew.",
+    "It should be moved to another plant.",
+    "It may not need to be replaced.",
+    "It should not be used until December."
+   ],
+   "correct": 2,
+   "explanation": "Máy còn rất tốt và lỗi có thể khắc phục bằng tờ ghi chép, nên ông khuyên hoãn mục thay dây chuyền."
+  }
+ ]
+}

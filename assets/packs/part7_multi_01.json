@@ -1,0 +1,475 @@
+{
+ "id": "part7-multi-01",
+ "title": "Part 7 · Đoạn kép và ba · Bộ 1",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p7k",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "Northgate Business Center: Autumn Evening Courses",
+     "body": "All courses run for six weeks, from 6:30 to 8:30 P.M., beginning the week of September 8.\n\nCourse A: Negotiation Basics\nMondays, Room 4. Instructor: Helen Marsh. $180\n\nCourse B: Financial Statements for Managers\nTuesdays, Room 2. Instructor: Omar Siddiqui. $220\n\nCourse C: Writing for the Web\nWednesdays, Room 4. Instructor: Julia Kemp. $160\n\nCourse D: Advanced Negotiation\nThursdays, Room 7. Instructor: Helen Marsh. $240\n\nCourse D is open only to those who have completed Course A or who can show equivalent experience.\n\nCompanies that enroll three or more employees in the same course receive 15 percent off the fee for each. Enrollment closes on August 29. After that date, fees cannot be refunded, but a place may be transferred to a colleague."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Change of participant",
+     "body": "To: Northgate Business Center\nFrom: Victor Lam, Dorsey Instruments\nDate: September 3\n\nHello,\n\nIn August I enrolled four members of my sales team in your Thursday course. One of them, Carla Nunes, has just been assigned to a project abroad and will be away until December. I would like Stefan Weiss to take her place. Mr. Weiss has not taken a course with you before, but he spent five years negotiating contracts with suppliers at his previous company. I can send you a letter from his former manager if you need one.\n\nCould you also tell me whether the sessions are recorded? Two of the participants will miss the class on October 2 because of a trade fair.\n\nVictor Lam"
+    }
+   ]
+  },
+  {
+   "id": "p7l",
+   "passages": [
+    {
+     "kind": "online review",
+     "heading": "Solano Air Purifier S3",
+     "body": "Reviewed by Brigitte Faure on March 14\nRating: 3 out of 5\n\nI bought the S3 for the waiting room of my dental practice, which is about 35 square meters. It is as quiet as promised, even on the highest setting, and patients have commented on how fresh the room feels. Setting it up took five minutes.\n\nMy reservations concern the filter. The product page says that it lasts six months, but the warning light came on after just ten weeks. A replacement costs $45, so this is not a small matter. I also wish the light were easier to see. It is on the back, and I noticed it only because I was cleaning behind the unit.\n\nI would have given five stars otherwise, and I haven't ruled out buying a second one for the treatment room."
+    },
+    {
+     "kind": "online response",
+     "heading": "Reply from Solano Customer Care",
+     "body": "March 16\n\nDear Ms. Faure,\n\nThank you for such a balanced review. The six-month figure assumes that the purifier is used for about eight hours a day in a room of up to 25 square meters. In a larger space, the fan works harder and the filter fills sooner. For a room like yours, we recommend the S5, which is designed for up to 50 square meters and has a filter that lasts a full year.\n\nOur records show that you are still within the 90-day exchange period, so we would be happy to swap your S3 for an S5. You would pay only the difference in price.\n\nYou are right about the light. Several customers have made the same point, and on the models that go on sale this summer, it will be on the front panel. In the meantime, our free app can alert you when the filter needs to be changed."
+    }
+   ]
+  },
+  {
+   "id": "p7m",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "Juniper Catering: Lunch Packages",
+     "body": "Garden: sandwiches, green salad, and fruit. $14 per person\nHarvest: two hot dishes, salad, and dessert. $21 per person\nSummit: three hot dishes, salad, and dessert, served at the table by our staff. $32 per person\n\nVegetarian dishes can be substituted in any package at no extra cost.\n\nOrders must be placed at least three business days in advance. Delivery is free within the city limits; a $25 fee applies elsewhere. Orders for more than 40 guests receive a 10 percent discount."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Lunch on April 9",
+     "body": "To: Juniper Catering\nFrom: Gwen Abbott, Larkfield Pharma\nDate: Monday, April 6\n\nHello,\n\nI would like to order lunch for 30 people on Thursday, April 9. We are holding a training day, and there are only 45 minutes for lunch, so people will need to serve themselves. Even so, I would like them to have something hot. Eight of the guests are vegetarians.\n\nCould you deliver the food to 200 Quarry Road in Millbrook by 11:45 A.M.?\n\nI know that this is short notice. I would have written last week, but the number of participants was not settled until this morning.\n\nGwen Abbott"
+    },
+    {
+     "kind": "invoice",
+     "heading": "Juniper Catering: Invoice 2291",
+     "body": "Date: April 9\nClient: Larkfield Pharma\n\nHarvest package, 30 at $21.00: $630.00\nDelivery: $25.00\nTotal: $655.00\nPayment is due within 14 days.\n\nNote: We are sorry that the desserts were left out of your delivery. A credit of $60 will be applied to your next order."
+    }
+   ]
+  },
+  {
+   "id": "p7n",
+   "passages": [
+    {
+     "kind": "announcement",
+     "heading": "Riverside Storefront Grants",
+     "body": "The Riverside Business Association is accepting applications from shops and restaurants that wish to improve the outside of their premises. Grants of up to $8,000 will cover half the cost of approved work, including signs, lighting, painting, and windows. Work inside the building is not eligible.\n\nApplicants must have operated in the Riverside district for at least two years and must submit estimates from two licensed contractors. Applications, including both estimates, are due on May 1. Decisions will be announced on June 1, and all work must be completed by October 31."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Storefront grant",
+     "body": "To: Lucia Benedetti, Riverside Business Association\nFrom: Andre Kowalski\nDate: April 14\n\nDear Ms. Benedetti,\n\nI own Kowalski Frames on Weir Street, and I intend to apply for a storefront grant. I would like to replace the front windows ($5,000), put up a new sign ($3,000), and refinish the wooden floor in the showroom ($4,000).\n\nI have estimates from Pryor Construction, but the second company I contacted cannot visit until May 4. Would it be possible to send its estimates late?\n\nAlso, the shop has been at this address only since last September. Before that, I was on Dock Street, four blocks away, for eleven years. I hope that this is not a problem.\n\nAndre Kowalski"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "RE: Storefront grant",
+     "body": "To: Andre Kowalski\nFrom: Lucia Benedetti\nDate: April 15\n\nDear Mr. Kowalski,\n\nYour move is not an issue, since both addresses are in the district. As for the estimates, the committee cannot make exceptions, but the attached list includes several contractors who can usually visit within a week. I would also encourage you to look again at the rules before you fill in the form, as one of your three projects does not qualify.\n\nOne more suggestion: the committee likes to see photographs of the current storefront. They are not required, but nearly all of last year's successful applications included them.\n\nLucia Benedetti"
+    }
+   ]
+  },
+  {
+   "id": "p7o",
+   "passages": [
+    {
+     "kind": "itinerary",
+     "heading": "Prepared by Crestway Travel for Yolanda Pierce",
+     "body": "Tuesday, May 12\nTrain 308. Departs Averton 7:40 A.M., arrives Bellmont 10:55 A.M.\nHotel Marlowe, Bellmont. Two nights, check-in from 3:00 P.M.\n\nThursday, May 14\nTrain 315. Departs Bellmont 4:10 P.M., arrives Averton 7:25 P.M.\n\nTrain tickets can be changed free of charge up to 24 hours before departure. After that, a $30 fee applies."
+    },
+    {
+     "kind": "notice",
+     "heading": "Norrland Rail: Service Changes, May 11–15",
+     "body": "Because of track work near Colby, trains numbered 300 to 310 will leave Averton 35 minutes earlier than scheduled. Arrival times will not change.\n\nTrains numbered 311 to 320 will not run on May 14. Passengers holding tickets for these trains may travel on any other service on the same day or the following day at no extra charge.\n\nRegular service will resume on May 16."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "My trip to Bellmont",
+     "body": "To: Devon Shaw, Crestway Travel\nFrom: Yolanda Pierce\nDate: May 8\n\nHi Devon,\n\nI have just seen the notice from Norrland Rail. The change on Tuesday is no trouble. I'm an early riser, and my first meeting is still at 1:00 P.M.\n\nThursday is a different story. My client had invited me to dinner that evening, and I was going to have to say no. Now I think I'll accept and return on Friday morning instead. Could you book me on the first train and add a night at the Marlowe? If it is full, anywhere else within walking distance of the Dalby Building will do, since that is where all my meetings are.\n\nThanks,\nYolanda"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 176,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7k",
+   "prompt": "What do all four courses have in common?",
+   "choices": [
+    "They are held in the same room.",
+    "They last for the same number of weeks.",
+    "They are taught by the same instructor.",
+    "They cost the same amount."
+   ],
+   "correct": 1,
+   "explanation": "All courses run for six weeks. Phòng, giảng viên và học phí đều khác nhau."
+  },
+  {
+   "number": 177,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "What did Dorsey Instruments most likely receive?",
+   "choices": [
+    "A reduced fee for each participant",
+    "A refund for one participant",
+    "A free place in a course of its choice",
+    "A set of recorded classes"
+   ],
+   "correct": 0,
+   "explanation": "E-mail: bốn người cùng một khóa. Trang web: từ ba người trở lên được giảm 15 phần trăm mỗi người."
+  },
+  {
+   "number": 178,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "Why does Mr. Lam mention Mr. Weiss's previous job?",
+   "choices": [
+    "To recommend him as an instructor for a course",
+    "To explain why he will miss a class",
+    "To request a different course for him",
+    "To show that he meets an entry requirement"
+   ],
+   "correct": 3,
+   "explanation": "Khóa thứ Năm là Course D, chỉ nhận người đã học Course A hoặc có kinh nghiệm tương đương. Anh Weiss chưa học khóa nào."
+  },
+  {
+   "number": 179,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "What is true about the fee paid for Ms. Nunes?",
+   "choices": [
+    "It was paid after the deadline.",
+    "It can no longer be refunded.",
+    "It can be put toward the cost of a later course.",
+    "It was higher than her colleagues' fees."
+   ],
+   "correct": 1,
+   "explanation": "E-mail gửi ngày 3/9, sau hạn 29/8, nên không hoàn tiền được mà chỉ chuyển chỗ."
+  },
+  {
+   "number": 180,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7k",
+   "prompt": "What does Mr. Lam want to know?",
+   "choices": [
+    "Whether a class can be moved to another date",
+    "Whether absent participants can watch a class later",
+    "How he can pay for one additional participant",
+    "Where a trade fair will be held"
+   ],
+   "correct": 1,
+   "explanation": "Ông hỏi buổi học có được ghi lại không, vì hai người sẽ vắng ngày 2/10."
+  },
+  {
+   "number": 181,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7l",
+   "prompt": "What does Ms. Faure like about the S3?",
+   "choices": [
+    "How long its filter lasts",
+    "How much it costs",
+    "How visible its warning light is",
+    "How little noise it makes"
+   ],
+   "correct": 3,
+   "explanation": "As quiet as promised. Bộ lọc và vị trí đèn là hai điều bà chê."
+  },
+  {
+   "number": 182,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7l",
+   "prompt": "In the review, the phrase \"ruled out\" in paragraph 3 is closest in meaning to",
+   "choices": [
+    "looked into",
+    "paid for",
+    "decided against",
+    "put off"
+   ],
+   "correct": 2,
+   "explanation": "Rule out: loại bỏ khả năng. Haven't ruled out buying: vẫn có thể mua thêm."
+  },
+  {
+   "number": 183,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "Why did Ms. Faure's filter most likely need to be changed early?",
+   "choices": [
+    "Her purifier runs all night.",
+    "She installed the filter incorrectly.",
+    "She did not clean the back of the unit often enough.",
+    "Her waiting room is too large for the S3."
+   ],
+   "correct": 3,
+   "explanation": "Phòng của bà rộng 35 mét vuông, còn S3 tính cho phòng tối đa 25 mét vuông."
+  },
+  {
+   "number": 184,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7l",
+   "prompt": "What does Solano offer to do for Ms. Faure?",
+   "choices": [
+    "Send her a replacement filter for free",
+    "Exchange her unit for another model",
+    "Return the full purchase price",
+    "Repair the warning light"
+   ],
+   "correct": 1,
+   "explanation": "Swap your S3 for an S5, bà chỉ trả phần chênh lệch."
+  },
+  {
+   "number": 185,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "What is suggested about the models that go on sale this summer?",
+   "choices": [
+    "They will cost less than the S3.",
+    "They will not need filters.",
+    "They will be designed mainly for use in medical offices.",
+    "They will address one of Ms. Faure's complaints."
+   ],
+   "correct": 3,
+   "explanation": "Bà phàn nàn đèn ở phía sau, còn mẫu mới đặt đèn ở mặt trước."
+  },
+  {
+   "number": 186,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7m",
+   "prompt": "Why did Ms. Abbott not place her order sooner?",
+   "choices": [
+    "The date of the event had changed.",
+    "She had been away from the office for a week.",
+    "The size of the group was uncertain.",
+    "She was waiting for a menu."
+   ],
+   "correct": 2,
+   "explanation": "The number of participants was not settled until this morning."
+  },
+  {
+   "number": 187,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "Why was the Summit package most likely unsuitable for Ms. Abbott's event?",
+   "choices": [
+    "It cannot be made vegetarian.",
+    "It is served by waitstaff.",
+    "It is only for groups of more than 40 people.",
+    "It does not include hot food."
+   ],
+   "correct": 1,
+   "explanation": "Bà cần khách tự lấy đồ ăn vì chỉ có 45 phút, còn gói Summit được phục vụ tại bàn. Gói nào cũng đổi sang món chay được."
+  },
+  {
+   "number": 188,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "What is suggested about Ms. Abbott's order?",
+   "choices": [
+    "It was placed just before the deadline.",
+    "It qualified for a discount.",
+    "It was changed after April 6.",
+    "It was sent to the wrong address at first."
+   ],
+   "correct": 0,
+   "explanation": "Đặt thứ Hai cho thứ Năm là vừa đúng ba ngày làm việc. 30 khách chưa đủ để được giảm giá."
+  },
+  {
+   "number": 189,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "What is suggested about Millbrook?",
+   "choices": [
+    "It is where Juniper Catering is based.",
+    "It has several other catering companies.",
+    "It cannot be reached before noon.",
+    "It is outside the city limits."
+   ],
+   "correct": 3,
+   "explanation": "Hóa đơn có phí giao 25 đô, mà trang web nói phí này chỉ tính khi giao ngoài thành phố."
+  },
+  {
+   "number": 190,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7m",
+   "prompt": "What does the note on the invoice indicate?",
+   "choices": [
+    "A payment was received late.",
+    "Some of the food arrived cold.",
+    "The total amount was calculated incorrectly.",
+    "Part of the meal was not delivered."
+   ],
+   "correct": 3,
+   "explanation": "The desserts were left out of your delivery."
+  },
+  {
+   "number": 191,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7n",
+   "prompt": "What are the grants intended to support?",
+   "choices": [
+    "The opening of new businesses",
+    "Training for local contractors",
+    "Improvements to the exterior of businesses",
+    "The relocation of existing shops to Riverside"
+   ],
+   "correct": 2,
+   "explanation": "Improve the outside of their premises. Outside được diễn đạt lại thành exterior."
+  },
+  {
+   "number": 192,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "Which of Mr. Kowalski's projects does Ms. Benedetti refer to as ineligible?",
+   "choices": [
+    "The replacement of the front windows",
+    "The installation of the sign",
+    "The refinishing of the floor",
+    "The painting of the walls"
+   ],
+   "correct": 2,
+   "explanation": "Sàn phòng trưng bày nằm bên trong, mà thông báo ghi work inside the building is not eligible."
+  },
+  {
+   "number": 193,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "What is the largest amount that Mr. Kowalski could receive for his planned work?",
+   "choices": [
+    "$4,000",
+    "$6,000",
+    "$8,000",
+    "$12,000"
+   ],
+   "correct": 0,
+   "explanation": "Chỉ cửa sổ và biển hiệu hợp lệ: 5.000 + 3.000 = 8.000 đô, tài trợ một nửa là 4.000. Chọn 6.000 là quên loại sàn, chọn 8.000 là lấy mức trần."
+  },
+  {
+   "number": 194,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "Why is Mr. Kowalski's move not a problem?",
+   "choices": [
+    "He has been in Riverside longer than the required period.",
+    "He moved before the grants were announced.",
+    "His new shop is larger than the old one.",
+    "His moving costs were covered in full by the association."
+   ],
+   "correct": 0,
+   "explanation": "Cả hai địa chỉ đều trong khu, nên mười một năm ở Dock Street được tính vào yêu cầu tối thiểu hai năm."
+  },
+  {
+   "number": 195,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7n",
+   "prompt": "What does Ms. Benedetti imply about photographs?",
+   "choices": [
+    "They must be taken by a professional photographer.",
+    "They were required last year.",
+    "They may improve an applicant's chances.",
+    "They will be displayed at the association."
+   ],
+   "correct": 2,
+   "explanation": "Không bắt buộc, nhưng gần như mọi hồ sơ thành công năm ngoái đều có."
+  },
+  {
+   "number": 196,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7o",
+   "prompt": "What is the reason for the service changes?",
+   "choices": [
+    "A new timetable is being introduced this month.",
+    "There is a shortage of train crews.",
+    "Bad weather has been forecast.",
+    "Work is being done on a railway line."
+   ],
+   "correct": 3,
+   "explanation": "Because of track work near Colby."
+  },
+  {
+   "number": 197,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "What time will Ms. Pierce's train leave Averton on May 12?",
+   "choices": [
+    "7:05 A.M.",
+    "7:40 A.M.",
+    "8:15 A.M.",
+    "10:55 A.M."
+   ],
+   "correct": 0,
+   "explanation": "Tàu 308 nằm trong nhóm 300–310, khởi hành sớm 35 phút: 7:40 thành 7:05. Chọn 8:15 là cộng nhầm."
+  },
+  {
+   "number": 198,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "What is suggested about Ms. Pierce's train trip on Friday?",
+   "choices": [
+    "It will not cost her anything extra.",
+    "It will take longer than her original trip.",
+    "It will be on train 315.",
+    "It will begin in the afternoon."
+   ],
+   "correct": 0,
+   "explanation": "Tàu 315 bị hủy ngày 14/5, và hành khách được đi chuyến khác cùng ngày hoặc hôm sau không mất thêm tiền."
+  },
+  {
+   "number": 199,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7o",
+   "prompt": "What does Ms. Pierce imply about the dinner?",
+   "choices": [
+    "It was first planned for Friday.",
+    "The cancellation of her train made it possible to attend.",
+    "It will be held at the hotel where Ms. Pierce is staying.",
+    "She would like Mr. Shaw to reserve a table."
+   ],
+   "correct": 1,
+   "explanation": "Trước đó bà định từ chối vì phải về tối thứ Năm. Tàu bị hủy nên bà ở lại và nhận lời."
+  },
+  {
+   "number": 200,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7o",
+   "prompt": "What is most likely true about the Hotel Marlowe?",
+   "choices": [
+    "It is owned by the Crestway Travel agency.",
+    "It is fully booked on May 14.",
+    "It is close to the Dalby Building.",
+    "It is next to the train station."
+   ],
+   "correct": 2,
+   "explanation": "Anywhere else within walking distance: từ else cho thấy khách sạn Marlowe cũng nằm trong khoảng cách đi bộ."
+  }
+ ]
+}

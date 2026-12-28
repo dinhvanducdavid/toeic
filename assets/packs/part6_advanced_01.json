@@ -1,0 +1,289 @@
+{
+ "id": "part6-advanced-01",
+ "title": "Part 6 nâng cao · Bộ 1",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p6a",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Expense reporting",
+     "body": "To: All Regional Managers\nFrom: Ingrid Solheim, Finance\n\nBeginning on March 3, all travel expenses must be submitted through our new online portal, Ledgerline. Paper forms ___(131)___ after that date, so please send any outstanding receipts to the finance office before the end of February.\n\nLedgerline was selected because it flags incomplete entries before they are submitted. ___(132)___, reports should be approved in about three days rather than the two weeks that is typical now.\n\n___(133)___. Each session lasts forty minutes and covers both submitting and approving reports. Managers who are unable to attend may watch a recording, which will be posted ___(134)___ the final session has ended."
+    }
+   ]
+  },
+  {
+   "id": "p6b",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "Bakery to Open Second Shop",
+     "body": "GRESHAM (April 9)—Hallworth Bakery, a family business known for its rye bread, will open a second location on Canal Street this summer. The new shop will occupy the former Linden Post Office, a building that ___(135)___ vacant for nearly six years.\n\nOwner Teresa Hallworth said that the post office was not her first choice. ___(136)___. \"Then I saw the high ceilings and the morning light,\" she said, \"and I stopped looking anywhere else.\"\n\nThe renovation will preserve most of the building's original features, ___(137)___ its brass mailboxes and tiled floor. The shop will also have a seating area for thirty customers, something the original location has always ___(138)___."
+    }
+   ]
+  },
+  {
+   "id": "p6c",
+   "passages": [
+    {
+     "kind": "notice",
+     "heading": "Water Shutoff on October 12",
+     "body": "To the residents of Alder Court:\n\nThe water supply to the building will be shut off on Thursday, October 12, from 9:00 A.M. to approximately 2:00 P.M. The interruption is necessary ___(139)___ our contractor can replace two valves in the basement.\n\nPlease store enough water for drinking and cooking in advance. We also ask that you keep all taps fully closed while the water is off. ___(140)___.\n\nWhen service is restored, the water may appear slightly cloudy. This is caused by air in the pipes and is ___(141)___ harmless. Simply let the cold tap run for a minute or two. If the cloudiness ___(142)___ into the evening, contact the management office and we will send someone to your apartment."
+    }
+   ]
+  },
+  {
+   "id": "p6d",
+   "passages": [
+    {
+     "kind": "letter",
+     "body": "Dear Mr. Okafor,\n\nThank you for your interest in the position of laboratory coordinator at Brightwell Analytics. We were impressed by your experience, and we would like to invite you to a second interview. ___(143)___ the first conversation, which was held by telephone, this meeting will take place at our Norwood campus.\n\nYou will meet with Dr. Lena Farkas, who ___(144)___ the laboratory since it opened, and with two members of her team. You will also be asked to give a ten-minute presentation on a project you have managed. ___(145)___. A projector and a laptop will be available in the room.\n\nPlease let us know by May 6 whether May 14 or May 15 would be more ___(146)___ for you. We will gladly reimburse your travel costs.\n\nSincerely,\nMartin Yeo, Human Resources"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 131,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "are no longer accepting",
+    "had not been accepted",
+    "have not accepted",
+    "will no longer be accepted"
+   ],
+   "correct": 3,
+   "explanation": "Sau ngày 3/3 là tương lai, và mẫu giấy được nhận chứ không tự nhận, nên cần tương lai bị động."
+  },
+  {
+   "number": 132,
+   "part": 6,
+   "skill": "textCohesion",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "Even so",
+    "Otherwise",
+    "As a result",
+    "In contrast"
+   ],
+   "correct": 2,
+   "explanation": "Câu trước là nguyên nhân (hệ thống báo lỗi trước khi gửi), câu sau là kết quả (duyệt nhanh hơn)."
+  },
+  {
+   "number": 133,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "Receipts must show the date and the amount paid",
+    "The finance office will move to the third floor in March",
+    "Several other portals were considered last year but proved too costly",
+    "Training will be offered online on February 18, 20, and 24"
+   ],
+   "correct": 3,
+   "explanation": "Câu ngay sau mở đầu bằng Each session, nên câu cần chèn phải giới thiệu các buổi học."
+  },
+  {
+   "number": 134,
+   "part": 6,
+   "skill": "grammarConjunction",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "once",
+    "unless",
+    "during",
+    "whereas"
+   ],
+   "correct": 0,
+   "explanation": "Phía sau là mệnh đề nên loại during. Bản ghi được đăng ngay khi buổi cuối kết thúc: once."
+  },
+  {
+   "number": 135,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "has stood",
+    "stands",
+    "will stand",
+    "standing"
+   ],
+   "correct": 0,
+   "explanation": "For nearly six years kéo dài đến hiện tại nên dùng hiện tại hoàn thành. Standing không làm động từ chính của mệnh đề that được."
+  },
+  {
+   "number": 136,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "The post office now operates from a building on Main Street",
+    "Its rye bread is still made from a recipe that is more than a century old",
+    "She had initially worried that it would be too expensive to heat",
+    "The grand opening attracted more than two hundred people"
+   ],
+   "correct": 2,
+   "explanation": "Câu trước nói đây không phải lựa chọn đầu tiên, câu sau bắt đầu bằng Then I saw. Ở giữa phải là lý do ban đầu bà còn ngần ngại. Lễ khai trương thì chưa diễn ra."
+  },
+  {
+   "number": 137,
+   "part": 6,
+   "skill": "grammarWordForm",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "included",
+    "including",
+    "includes",
+    "inclusion"
+   ],
+   "correct": 1,
+   "explanation": "Cần giới từ để đưa ra ví dụ cho features. Includes sẽ thành động từ thứ hai không có liên từ."
+  },
+  {
+   "number": 138,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "missed",
+    "withheld",
+    "lacked",
+    "expired"
+   ],
+   "correct": 2,
+   "explanation": "Lack: không có. Bẫy là missed, vốn nghĩa là bỏ lỡ hoặc nhớ, không dùng cho việc một cửa hàng thiếu chỗ ngồi."
+  },
+  {
+   "number": 139,
+   "part": 6,
+   "skill": "grammarConjunction",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "in order to",
+    "so that",
+    "because of",
+    "as if"
+   ],
+   "correct": 1,
+   "explanation": "Phía sau là mệnh đề có can, chỉ mục đích: so that. In order to đi với động từ nguyên mẫu, because of đi với danh từ."
+  },
+  {
+   "number": 140,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "Bottled water was delivered to every floor of the building last week",
+    "The valves were last inspected by the city",
+    "Payment is due at the management office by Friday",
+    "Otherwise, a sink could overflow when the supply comes back on"
+   ],
+   "correct": 3,
+   "explanation": "Otherwise nối với yêu cầu khóa chặt vòi ở câu trước và nêu hậu quả nếu không làm theo."
+  },
+  {
+   "number": 141,
+   "part": 6,
+   "skill": "grammarWordForm",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "entirely",
+    "entire",
+    "entirety",
+    "more entire"
+   ],
+   "correct": 0,
+   "explanation": "Bổ nghĩa cho tính từ harmless nên cần trạng từ."
+  },
+  {
+   "number": 142,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "insists",
+    "resists",
+    "consists",
+    "persists"
+   ],
+   "correct": 3,
+   "explanation": "Persist: kéo dài, vẫn còn. Ba từ kia chỉ giống về mặt chữ: khăng khăng, chống lại, bao gồm."
+  },
+  {
+   "number": 143,
+   "part": 6,
+   "skill": "grammarPreposition",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "Despite",
+    "Except",
+    "Unlike",
+    "Among"
+   ],
+   "correct": 2,
+   "explanation": "Câu đối chiếu hai buổi: lần trước qua điện thoại, lần này gặp trực tiếp. Despite nghĩa là bất chấp, không dùng để so sánh."
+  },
+  {
+   "number": 144,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "directs",
+    "has directed",
+    "directed",
+    "is directing"
+   ],
+   "correct": 1,
+   "explanation": "Since it opened là dấu hiệu của hiện tại hoàn thành. Bẫy là directed vì opened ở quá khứ."
+  },
+  {
+   "number": 145,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "Your presentation was well received by the team",
+    "Slides are welcome but not required",
+    "Dr. Farkas will present her findings in June",
+    "The projector is currently being repaired"
+   ],
+   "correct": 1,
+   "explanation": "Nằm giữa bài thuyết trình và máy chiếu, câu về slide nối được cả hai. Bài thuyết trình chưa diễn ra, và máy chiếu thì có sẵn."
+  },
+  {
+   "number": 146,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "convenient",
+    "available",
+    "considerate",
+    "eligible"
+   ],
+   "correct": 0,
+   "explanation": "Ngày thì convenient for someone. Available for you là bẫy: người rảnh vào ngày đó mới là available."
+  }
+ ]
+}
