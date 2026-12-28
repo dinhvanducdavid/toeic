@@ -1,0 +1,1235 @@
+{
+ "id": "part2-advanced-03",
+ "title": "Part 2 · Hỏi đáp · Bộ 3",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "r01",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Where did you leave the keys to the storage room?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-US",
+     "text": "Victor borrowed them.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-US",
+     "text": "We need more storage space.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-US",
+     "text": "Yes, I'll be leaving at noon.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    },
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "Have the new name tags come in yet?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-US",
+     "text": "His name is Stefan, I believe.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-US",
+     "text": "No, come in whenever you like.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-US",
+     "text": "They're on your desk.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    },
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "The train to Brighton has just been canceled.",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Let's see if there's a bus.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-GB",
+     "text": "I trained with her for a year.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Yes, I canceled my subscription.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r04",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    },
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "This is the final version of the contract, isn't it?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-AU",
+     "text": "The final was played on Sunday.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Legal made one more change.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Yes, you can contact her by e-mail.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    },
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Who's in charge of hiring for the new branch?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Are you looking for a job?",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-CA",
+     "text": "A branch fell during the storm.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-CA",
+     "text": "We charge higher rates in summer.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r06",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    },
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "When does the pharmacy close?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-US",
+     "text": "Quite close to the station.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-US",
+     "text": "She studied pharmacy in Lyon.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-US",
+     "text": "It's open all night.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Why are all the chairs in the hallway?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-US",
+     "text": "Twenty-four, including the stools.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-US",
+     "text": "The carpet's being cleaned.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-US",
+     "text": "Yes, he chairs the committee.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r08",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    },
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Would you like to present first or last?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-GB",
+     "text": "I'd rather get it over with.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-GB",
+     "text": "It lasted about an hour.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Yes, it's a lovely present.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r09",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    },
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Weren't you supposed to be on vacation this week?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-AU",
+     "text": "A client needed me here.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-AU",
+     "text": "I suppose it's the right size.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-AU",
+     "text": "No, the vacancy has been filled.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    },
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "I can't decide which laptop to buy.",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-CA",
+     "text": "It's by the window, on the left.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-CA",
+     "text": "She was holding it on her lap.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-CA",
+     "text": "What will you use it for?",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    },
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "How long will the road be closed?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-AU",
+     "text": "It's about three miles long.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-AU",
+     "text": "There's a sign at the corner.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Those clothes are on sale.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    },
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "Did Ms. Park approve the travel request?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-US",
+     "text": "She's asked for a cheaper flight.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-US",
+     "text": "No, the park is closed on Mondays.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-US",
+     "text": "It was the best trip I've ever taken.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    },
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "You don't have any larger sizes, do you?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-GB",
+     "text": "I was quite surprised, too.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Let me check in the back.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-GB",
+     "text": "It's a large company with many offices.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    },
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "When does the fare increase take effect?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-AU",
+     "text": "The weather should be fair until Tuesday.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-AU",
+     "text": "On the first of the month.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Yes, it was very effective.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "Someone's parked in the director's space again.",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-US",
+     "text": "That's her new car.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-US",
+     "text": "The park is lovely in spring.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-US",
+     "text": "There's no more space on this page.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    },
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Which entrance should the movers use?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-US",
+     "text": "We're moving in the spring.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-US",
+     "text": "The entrance fee is ten dollars.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-US",
+     "text": "The one with the ramp.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    },
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Can I get you anything from the deli?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-CA",
+     "text": "I brought my lunch today.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-CA",
+     "text": "We deliver on weekends, too.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Yes, I got here early.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    },
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Who's going to water the plants while Jonas is away?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-GB",
+     "text": "The plant employs two hundred people.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-GB",
+     "text": "He took them home with him.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-GB",
+     "text": "A glass of water, please.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    },
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Don't we have to renew the software license?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-AU",
+     "text": "I renewed my passport at the city office.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Yes, I have a driver's license.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-AU",
+     "text": "That was taken care of in May.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    },
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "The caterer says they can't do a vegetarian menu.",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Many of the men are here already.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Then let's find another one.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Yes, I ate there last night.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    },
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "What did the inspector say about the elevators?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-GB",
+     "text": "To the fifth floor, please.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-GB",
+     "text": "I expect her at about noon.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-GB",
+     "text": "The report comes out tomorrow.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    },
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Could you turn down the music a little?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-CA",
+     "text": "I turned down their offer.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-CA",
+     "text": "I didn't realize you were on the phone.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-CA",
+     "text": "There's little time left before the deadline.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "Are we still meeting the architect at the site?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-US",
+     "text": "Yes, the Web site has a new home page.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-US",
+     "text": "It's a beautiful sight from up here.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-US",
+     "text": "Didn't you see her message?",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    },
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "How do you like your new apartment?",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "W-AU",
+     "text": "I'd like a window seat, please.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-AU",
+     "text": "The neighbors are a bit noisy.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "W-AU",
+     "text": "By bus, and then on foot.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    },
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "I think we should offer free shipping.",
+     "pauseAfterMs": 900
+    },
+    {
+     "speaker": "M-GB",
+     "text": "The ship leaves from Pier 9.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Yes, I'm free on Thursday afternoon.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 600
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Our margins are already thin.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 600
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 7,
+   "part": 2,
+   "skill": "respWhQuestion",
+   "stimulus": "r01",
+   "correct": 0,
+   "explanation": "Chìa khoá đang ở chỗ Victor. Storage và leave chỉ lặp từ, và câu hỏi Where không trả lời bằng Yes."
+  },
+  {
+   "number": 8,
+   "part": 2,
+   "skill": "respYesNo",
+   "stimulus": "r02",
+   "correct": 2,
+   "explanation": "Đã về rồi, đang ở trên bàn. Câu bắt đầu bằng No nghe hợp nhưng nói về việc mời ai đó vào phòng."
+  },
+  {
+   "number": 9,
+   "part": 2,
+   "skill": "respStatement",
+   "stimulus": "r03",
+   "correct": 0,
+   "explanation": "Tàu bị huỷ thì tìm xe buýt. Trained và canceled lặp âm với nghĩa khác."
+  },
+  {
+   "number": 10,
+   "part": 2,
+   "skill": "respTagOrNegative",
+   "stimulus": "r04",
+   "correct": 1,
+   "explanation": "Ngụ ý là chưa, vì phòng pháp lý vừa sửa thêm. Final thành trận chung kết, contact là bẫy âm của contract."
+  },
+  {
+   "number": 11,
+   "part": 2,
+   "skill": "respSoundTrap",
+   "stimulus": "r05",
+   "correct": 0,
+   "explanation": "Hỏi lại vì đoán người kia muốn xin việc. Branch thành cành cây, higher nghe gần như hiring."
+  },
+  {
+   "number": 12,
+   "part": 2,
+   "skill": "respWhQuestion",
+   "stimulus": "r06",
+   "correct": 2,
+   "explanation": "Mở suốt đêm nên không có giờ đóng cửa. Close to là gần, đọc /kləʊs/, khác với động từ close /kləʊz/."
+  },
+  {
+   "number": 13,
+   "part": 2,
+   "skill": "respWhQuestion",
+   "stimulus": "r07",
+   "correct": 1,
+   "explanation": "Đang giặt thảm nên phải dọn ghế ra. Twenty-four trả lời How many, còn chairs thành động từ chủ trì."
+  },
+  {
+   "number": 14,
+   "part": 2,
+   "skill": "respSoundTrap",
+   "stimulus": "r08",
+   "correct": 0,
+   "explanation": "Get it over with: làm cho xong, tức là muốn lên trước. Last và present bị dùng với nghĩa khác."
+  },
+  {
+   "number": 15,
+   "part": 2,
+   "skill": "respTagOrNegative",
+   "stimulus": "r09",
+   "correct": 0,
+   "explanation": "Đúng là định nghỉ, nhưng khách cần nên ở lại. Vacancy là bẫy âm của vacation."
+  },
+  {
+   "number": 16,
+   "part": 2,
+   "skill": "respStatement",
+   "stimulus": "r10",
+   "correct": 2,
+   "explanation": "Hỏi nhu cầu để tư vấn. By là bẫy âm của buy, lap tách ra từ laptop."
+  },
+  {
+   "number": 17,
+   "part": 2,
+   "skill": "respWhQuestion",
+   "stimulus": "r11",
+   "correct": 1,
+   "explanation": "Không biết, bảo ra đọc biển báo. Three miles long hiểu How long là hỏi chiều dài."
+  },
+  {
+   "number": 18,
+   "part": 2,
+   "skill": "respYesNo",
+   "stimulus": "r12",
+   "correct": 0,
+   "explanation": "Chưa duyệt, vì bà muốn vé rẻ hơn. Park thành công viên, và câu có No nghe hợp là bẫy."
+  },
+  {
+   "number": 19,
+   "part": 2,
+   "skill": "respTagOrNegative",
+   "stimulus": "r13",
+   "correct": 1,
+   "explanation": "Chưa chắc nên vào kho xem. Surprised là bẫy âm của sizes."
+  },
+  {
+   "number": 20,
+   "part": 2,
+   "skill": "respSoundTrap",
+   "stimulus": "r14",
+   "correct": 1,
+   "explanation": "Fare là giá vé, đồng âm với fair là trời đẹp. Until Tuesday có ngày tháng nên dễ chọn nhầm."
+  },
+  {
+   "number": 21,
+   "part": 2,
+   "skill": "respStatement",
+   "stimulus": "r15",
+   "correct": 0,
+   "explanation": "Không ai đỗ nhầm cả, đó là xe mới của chính giám đốc. Park và space lặp lại với nghĩa khác."
+  },
+  {
+   "number": 22,
+   "part": 2,
+   "skill": "respWhQuestion",
+   "stimulus": "r16",
+   "correct": 2,
+   "explanation": "The one thay cho entrance. Ramp là lối dốc, tiện để đẩy đồ nặng."
+  },
+  {
+   "number": 23,
+   "part": 2,
+   "skill": "respYesNo",
+   "stimulus": "r17",
+   "correct": 0,
+   "explanation": "Từ chối khéo vì đã mang cơm. Deliver là bẫy âm của deli."
+  },
+  {
+   "number": 24,
+   "part": 2,
+   "skill": "respWhQuestion",
+   "stimulus": "r18",
+   "correct": 1,
+   "explanation": "Không ai phải tưới vì Jonas đã mang cây về nhà. Plant thành nhà máy."
+  },
+  {
+   "number": 25,
+   "part": 2,
+   "skill": "respTagOrNegative",
+   "stimulus": "r19",
+   "correct": 2,
+   "explanation": "Việc đã làm xong từ tháng Năm. License thành bằng lái xe."
+  },
+  {
+   "number": 26,
+   "part": 2,
+   "skill": "respStatement",
+   "stimulus": "r20",
+   "correct": 1,
+   "explanation": "One thay cho caterer: đổi nhà cung cấp khác. Men là bẫy âm của menu."
+  },
+  {
+   "number": 27,
+   "part": 2,
+   "skill": "respWhQuestion",
+   "stimulus": "r21",
+   "correct": 2,
+   "explanation": "Mai mới có báo cáo nên chưa biết. Expect là bẫy âm của inspector."
+  },
+  {
+   "number": 28,
+   "part": 2,
+   "skill": "respSoundTrap",
+   "stimulus": "r22",
+   "correct": 1,
+   "explanation": "Ngầm xin lỗi và sẽ vặn nhỏ. Turn down an offer là từ chối lời mời."
+  },
+  {
+   "number": 29,
+   "part": 2,
+   "skill": "respYesNo",
+   "stimulus": "r23",
+   "correct": 2,
+   "explanation": "Ngụ ý kế hoạch đã đổi, kiến trúc sư có nhắn rồi. Site và sight đồng âm."
+  },
+  {
+   "number": 30,
+   "part": 2,
+   "skill": "respWhQuestion",
+   "stimulus": "r24",
+   "correct": 1,
+   "explanation": "How do you like hỏi cảm nhận, không hỏi cách đi. Hàng xóm hơi ồn là một lời nhận xét."
+  },
+  {
+   "number": 31,
+   "part": 2,
+   "skill": "respStatement",
+   "stimulus": "r25",
+   "correct": 2,
+   "explanation": "Phản đối khéo: lãi đã mỏng, không gánh thêm phí giao hàng được. Ship và free lặp lại với nghĩa khác."
+  }
+ ]
+}

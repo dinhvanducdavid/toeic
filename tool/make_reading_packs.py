@@ -1,6 +1,6 @@
 """Writes the original Part 5, 6 and 7 packs to assets/packs/.
 
-Test 1 is written out below, test 2 in test02_reading.py. Part 5 of test 1 was
+Test 1 is written out below, the others in test02_reading.py and so on. Part 5 of test 1 was
 written straight into its pack.
 
 Run: python3 tool/make_reading_packs.py
@@ -12,6 +12,9 @@ import json, pathlib, random
 from collections import Counter
 
 import test02_reading as two
+import test03_reading as three
+import test04_reading as four
+import test05_reading as five
 
 SLOTS = ["[1]", "[2]", "[3]", "[4]"]
 def slot(n, sentence, why):
@@ -444,7 +447,9 @@ NOTE = "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu c
 build("part6-advanced-01", "Part 6 nâng cao · Bộ 1", NOTE, 6, 131, PART6, 1)
 build("part7-single-01", "Part 7 · Đoạn đơn · Bộ 1", NOTE, 7, 147, SINGLE, 2)
 build("part7-multi-01", "Part 7 · Đoạn kép và ba · Bộ 1", NOTE, 7, 176, MULTI, 3)
-build("part5-advanced-02", "Part 5 nâng cao · Bộ 2", NOTE, 5, 101, [(None, [], two.PART5)], 14)
-build("part6-advanced-02", "Part 6 nâng cao · Bộ 2", NOTE, 6, 131, two.PART6, 11)
-build("part7-single-02", "Part 7 · Đoạn đơn · Bộ 2", NOTE, 7, 147, two.SINGLE, 12)
-build("part7-multi-02", "Part 7 · Đoạn kép và ba · Bộ 2", NOTE, 7, 176, two.MULTI, 13)
+for n, t in enumerate([two, three, four, five], 2):
+    seed = 10 * (n - 1)
+    build(f"part5-advanced-{n:02}", f"Part 5 nâng cao · Bộ {n}", NOTE, 5, 101, [(None, [], t.PART5)], 4 + seed)
+    build(f"part6-advanced-{n:02}", f"Part 6 nâng cao · Bộ {n}", NOTE, 6, 131, t.PART6, 1 + seed)
+    build(f"part7-single-{n:02}", f"Part 7 · Đoạn đơn · Bộ {n}", NOTE, 7, 147, t.SINGLE, 2 + seed)
+    build(f"part7-multi-{n:02}", f"Part 7 · Đoạn kép và ba · Bộ {n}", NOTE, 7, 176, t.MULTI, 3 + seed)

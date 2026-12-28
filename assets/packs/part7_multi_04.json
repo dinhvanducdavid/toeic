@@ -1,0 +1,475 @@
+{
+ "id": "part7-multi-04",
+ "title": "Part 7 · Đoạn kép và ba · Bộ 4",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p7k",
+   "passages": [
+    {
+     "kind": "flyer",
+     "heading": "Merriton Coaches: Autumn Day Trips",
+     "body": "Saturday, September 20: Castle Dunmore, castle and gardens, $48\nSunday, September 28: Port Isley, harbor museum and fish market, $39\nSaturday, October 4: Lake Arden, boat ride, $55\nSunday, October 12: Hollin Village, craft fair, $35\n\nPrices include travel and entrance fees but not meals. All coaches leave from Merriton Town Hall at 8:00 A.M. and return by 7:00 P.M.\n\nGroups of eight or more receive 15 percent off.\n\nTickets cannot be refunded in the two weeks before a trip, but they may be passed on to another person at any time. Simply send us the new name."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Our group on October 4",
+     "body": "To: Merriton Coaches\nFrom: Delphine Roux\nDate: September 22\nSubject: Our group on October 4\n\nHello,\n\nI have booked nine seats for my walking club on your trip of October 4. Two things have changed.\n\nFirst, one of our members, Mr. Gill, has broken his ankle. His sister, Harriet Gill, would like to go in his place.\n\nSecond, another member now uses a wheelchair. Would she be able to get onto the boat? If not, the whole group would prefer to go to the craft fair on the following weekend, as long as you still have room for us.\n\nSeveral of us went to Castle Dunmore with you on Saturday, and I must say that our driver, Bruno, was wonderful. When two of us got lost in the gardens, he waited for twenty minutes and greeted us with a smile.\n\nDelphine Roux"
+    }
+   ]
+  },
+  {
+   "id": "p7l",
+   "passages": [
+    {
+     "kind": "policy",
+     "heading": "Dalgaard Engineering: Travel Policy",
+     "body": "Trains: Standard class. First class is permitted on journeys of more than three hours.\nHotels: Up to $180 per night. A higher rate must be approved in writing by your manager before you travel.\nMeals: Up to $60 per day. Receipts are not needed for meals under $15.\nTaxis: Only where there is no public transportation, or after 10:00 P.M.\n\nSend your claim, with receipts, to the accounts department within 30 days of your return. Late claims will not be paid."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Your trip to Rotterdam",
+     "body": "To: Noor Aziz\nFrom: Lars Ekdahl, Accounts\nDate: June 16\nSubject: Your trip to Rotterdam\n\nDear Noor,\n\nI have been through your claim for May 19 to 21. Most of it is fine and will be paid on Friday. That includes your first-class train tickets.\n\nTwo items need attention. The hotel cost $210 per night. I know that the city was full that week because of the trade fair, and I do not doubt that you had no choice, but I have nothing in writing. If Ms. Petrov gave her approval beforehand, please forward me her message. Second, the receipt for your taxi on May 20 does not show a time. If you remember when you took it, just tell me.\n\nFinally, you apologized for having no receipt for a $12 lunch. There is no need to.\n\nPlease reply by Wednesday. After that, the system will not let me reopen your claim.\n\nLars"
+    }
+   ]
+  },
+  {
+   "id": "p7m",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "Food Safety Certificate: Spring Exams",
+     "body": "March 8, Eastbrook (register by February 20)\nMarch 22, Halden (register by March 5)\nApril 5, Eastbrook (register by March 19)\nApril 26, Norwick (register by April 9)\n\nThe fee is $75. Registrations are accepted for up to five days after the deadline for an additional $30.\n\nThe exam has a practical section and a written section. You need a total of 70 points to pass. Results are mailed three weeks after the exam.\n\nCandidates who score between 60 and 69 points may repeat the written section only, at a cost of $40."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "April exam",
+     "body": "To: Certificate Exams Office\nFrom: Cosmin Radu\nDate: March 21\nSubject: April exam\n\nHello,\n\nI am opening a café in Eastbrook on May 1, and I have just learned that I need a food safety certificate by then. Is there still time to register for the exam in Eastbrook on April 5? I am aware of the additional charge.\n\nI would rather not wait for the one in Norwick. Even if I passed, I would not have my results before the café opens.\n\nCosmin Radu"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Your exam on April 5",
+     "body": "To: Cosmin Radu\nFrom: Certificate Exams Office\nDate: April 17\nSubject: Your exam on April 5\n\nDear Mr. Radu,\n\nI am writing ahead of your official letter because I know that time is short. Your total was 66 points. You did very well in the practical section but lost points in the written one, mainly on the storage of cold food.\n\nYou could take the next step at our Eastbrook office on April 24. In view of your opening date, we would mark your paper on the same day. Please let me know by April 21.\n\nI have attached our study booklet. Pages 12 to 15 deal with the questions that you missed.\n\nGood luck,\nHanne Vestergaard"
+    }
+   ]
+  },
+  {
+   "id": "p7n",
+   "passages": [
+    {
+     "kind": "list",
+     "heading": "Harbor Light: Works on Loan",
+     "body": "Exhibition: October 4 to January 25\n\nEvening Boats, oil painting. Lent by the Strand Gallery until January 31.\nThe Net Menders, watercolor. Lent by Karl Osterman until December 15.\nLow Tide, photograph. Lent by the artist, Rhea Kapoor, until January 31.\nSelwick in 1900, wooden model. Lent by the town of Selwick until March 1.\n\nPlease note: Watercolors must be shown in low light."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Gap on the north wall",
+     "body": "To: Exhibition Team\nFrom: Judith Amsel\nDate: November 28\nSubject: Gap on the north wall\n\nDear all,\n\nI had hoped that Mr. Osterman would let us keep his painting until the exhibition closes. He called this morning to say that he cannot, because he is giving it to his son as a wedding present. It will have to go back on the date that we agreed.\n\nThat leaves a gap on the north wall for the last six weeks. Ms. Kapoor has offered us another photograph, Slipway, which shows a boat being pulled out of the water. It is exactly the same width as the painting. What is more, we could finally turn up the lamps in that corner.\n\nIf nobody objects, I will collect it on December 12.\n\nJudith"
+    },
+    {
+     "kind": "comment card",
+     "heading": "Tell Us What You Think",
+     "body": "Date of visit: December 28\nName: Fergus Boyle\n\nWe came in to get out of the rain and stayed for three hours. My favorite was the big photograph on the north wall of a boat coming out of the water. My father, who grew up in Selwick, spent half an hour in front of the model and found the house where he was born.\n\nTwo suggestions. The labels could be larger. And why does the café close at four when the museum is open until six?"
+    }
+   ]
+  },
+  {
+   "id": "p7o",
+   "passages": [
+    {
+     "kind": "price list",
+     "heading": "HandyNest: Furniture Assembly",
+     "body": "Chair or small table: $20\nDesk: $45\nBed: $60\nWardrobe: $85\nFixing an item to the wall: $15 per item\n\nVisits that begin after 6:00 P.M. cost an additional $25.\nFor bookings of $200 or more, we take away all packaging at no charge.\nIf a job cannot be finished because a part is missing, we will come back and complete it for free, at any time of day."
+    },
+    {
+     "kind": "booking confirmation",
+     "heading": "HandyNest: Booking 3381",
+     "body": "Customer: Marisol Vega\nDate: Wednesday, August 13\nTime: 6:30 P.M.\nWorker: Emil Nordin\n\nTwo wardrobes: $170\nOne desk: $45\nEvening visit: $25\nTotal: $240"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Booking 3381",
+     "body": "To: HandyNest\nFrom: Marisol Vega\nDate: August 14\nSubject: Booking 3381\n\nHello,\n\nEmil arrived on time last night and put the two wardrobes together so fast that I barely had time to make tea. Unfortunately, the box with the desk contained two left legs and no right one. The store will send me the correct leg on Monday. When could Emil come back? Any evening next week would suit me.\n\nHe also noticed that the wardrobes lean forward slightly, because my old floor is not level. He recommended fixing both of them to the wall. Could he do that on the same visit? I have a small child, so I would like to be safe.\n\nOne thing puzzles me. My hallway is still full of cardboard. I had expected it to be gone.\n\nMarisol Vega"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 176,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7k",
+   "prompt": "What is included in the price of every trip?",
+   "choices": [
+    "Admission fees",
+    "A meal",
+    "A boat ride",
+    "A guided walk"
+   ],
+   "correct": 0,
+   "explanation": "Prices include travel and entrance fees but not meals. Đi thuyền chỉ có ở Lake Arden."
+  },
+  {
+   "number": 177,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "What is most likely true about the price that Ms. Roux's club paid?",
+   "choices": [
+    "It was refunded in part.",
+    "It covered the cost of lunch.",
+    "It was reduced.",
+    "It was the lowest of the four."
+   ],
+   "correct": 2,
+   "explanation": "Nhóm chín người, mà từ tám người trở lên được giảm 15 phần trăm."
+  },
+  {
+   "number": 178,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "What will Merriton Coaches most likely say about Mr. Gill's ticket?",
+   "choices": [
+    "It will be refunded in full.",
+    "It is valid for a different trip.",
+    "It cannot be transferred.",
+    "His sister may use it."
+   ],
+   "correct": 3,
+   "explanation": "Vé được chuyển cho người khác bất cứ lúc nào. Còn 12 ngày là đến chuyến đi nên không hoàn tiền nữa."
+  },
+  {
+   "number": 179,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "If the boat is not suitable, where would the group like to go?",
+   "choices": [
+    "Castle Dunmore",
+    "Port Isley",
+    "Lake Arden",
+    "Hollin Village"
+   ],
+   "correct": 3,
+   "explanation": "The craft fair on the following weekend: tra tờ quảng cáo là Hollin Village, 12/10."
+  },
+  {
+   "number": 180,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7k",
+   "prompt": "What is suggested about Bruno?",
+   "choices": [
+    "He knows a great deal about gardens.",
+    "He took a wrong turn on the way.",
+    "He was patient with some passengers.",
+    "He is a member of a walking club."
+   ],
+   "correct": 2,
+   "explanation": "Chờ hai mươi phút mà vẫn tươi cười. Người đi lạc là khách."
+  },
+  {
+   "number": 181,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "What is suggested about Ms. Aziz's train journey?",
+   "choices": [
+    "It cost less than a flight.",
+    "It lasted more than three hours.",
+    "It was booked on the day of travel.",
+    "It was delayed by a trade fair."
+   ],
+   "correct": 1,
+   "explanation": "Vé hạng nhất được thanh toán, mà quy định chỉ cho hạng nhất khi đi hơn ba tiếng."
+  },
+  {
+   "number": 182,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "Why has the hotel cost not been approved yet?",
+   "choices": [
+    "The receipt was lost.",
+    "It was above the usual limit.",
+    "The hotel was outside the city.",
+    "Ms. Petrov refused to accept it."
+   ],
+   "correct": 1,
+   "explanation": "210 đô một đêm, vượt mức 180 đô nên cần quản lý duyệt bằng văn bản trước chuyến đi."
+  },
+  {
+   "number": 183,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "Why does Mr. Ekdahl ask about the time of a taxi ride?",
+   "choices": [
+    "The fare seems too high.",
+    "The driver wrote the wrong date.",
+    "Late rides are treated differently.",
+    "Ms. Aziz missed her last train."
+   ],
+   "correct": 2,
+   "explanation": "Taxi chỉ được thanh toán khi không có phương tiện công cộng hoặc sau 10 giờ tối."
+  },
+  {
+   "number": 184,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "Why does Ms. Aziz not need a receipt for her lunch?",
+   "choices": [
+    "She was eating with a client.",
+    "The restaurant did not issue one.",
+    "Ms. Petrov had already paid for it.",
+    "The meal was inexpensive."
+   ],
+   "correct": 3,
+   "explanation": "Bữa trưa 12 đô, mà bữa dưới 15 đô thì không cần hoá đơn."
+  },
+  {
+   "number": 185,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7l",
+   "prompt": "What is Ms. Aziz asked to do by Wednesday?",
+   "choices": [
+    "Submit a new claim form",
+    "Return some money",
+    "Meet with her manager",
+    "Supply some information"
+   ],
+   "correct": 3,
+   "explanation": "Please reply by Wednesday: gửi lại thư duyệt và cho biết giờ đi taxi."
+  },
+  {
+   "number": 186,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7m",
+   "prompt": "What is stated about the exam results?",
+   "choices": [
+    "They are sent by mail.",
+    "They are posted on a Web site.",
+    "They are ready within five days.",
+    "They cost an additional $30."
+   ],
+   "correct": 0,
+   "explanation": "Results are mailed three weeks after the exam."
+  },
+  {
+   "number": 187,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "How much did Mr. Radu most likely pay to register in March?",
+   "choices": [
+    "$40",
+    "$75",
+    "$105",
+    "$115"
+   ],
+   "correct": 2,
+   "explanation": "Hạn đăng ký 19/3, ông viết ngày 21/3 nên phải nộp thêm 30 đô: 75 + 30 = 105."
+  },
+  {
+   "number": 188,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "What is the problem with the exam in Norwick?",
+   "choices": [
+    "The results would come too late.",
+    "The journey would be too long.",
+    "The deadline has already passed.",
+    "It does not have a practical section."
+   ],
+   "correct": 0,
+   "explanation": "Thi 26/4, ba tuần sau mới có kết quả, mà quán mở ngày 1/5. Hạn đăng ký 9/4 thì vẫn còn."
+  },
+  {
+   "number": 189,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "What does Ms. Vestergaard suggest that Mr. Radu do on April 24?",
+   "choices": [
+    "Repeat part of the exam",
+    "Open his café",
+    "Collect his certificate",
+    "Take another practical test"
+   ],
+   "correct": 0,
+   "explanation": "Được 66 điểm, nằm trong khoảng 60–69 nên chỉ phải thi lại phần viết."
+  },
+  {
+   "number": 190,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7m",
+   "prompt": "What has Ms. Vestergaard sent to Mr. Radu?",
+   "choices": [
+    "A corrected exam paper",
+    "A map of Eastbrook",
+    "A new registration form",
+    "Some study material"
+   ],
+   "correct": 3,
+   "explanation": "I have attached our study booklet."
+  },
+  {
+   "number": 191,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7n",
+   "prompt": "Which work had to be returned first?",
+   "choices": [
+    "Evening Boats",
+    "The Net Menders",
+    "Low Tide",
+    "Selwick in 1900"
+   ],
+   "correct": 1,
+   "explanation": "Mượn đến 15/12, sớm nhất trong bốn món."
+  },
+  {
+   "number": 192,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7n",
+   "prompt": "Why does Mr. Osterman want his painting back?",
+   "choices": [
+    "He plans to give it away.",
+    "He wishes to sell it.",
+    "It needs to be repaired.",
+    "Another museum wants to show it."
+   ],
+   "correct": 0,
+   "explanation": "He is giving it to his son as a wedding present."
+  },
+  {
+   "number": 193,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "Why would brighter lamps be possible on the north wall?",
+   "choices": [
+    "The wall would be painted white.",
+    "A watercolor would no longer be there.",
+    "The exhibition would be nearly over.",
+    "The new work would be much larger."
+   ],
+   "correct": 1,
+   "explanation": "Danh sách ghi tranh màu nước phải để ánh sáng yếu. Thay bằng ảnh chụp thì bật đèn sáng được."
+  },
+  {
+   "number": 194,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "Whose work did Mr. Boyle like best?",
+   "choices": [
+    "Mr. Osterman's",
+    "Ms. Amsel's",
+    "The Strand Gallery's",
+    "Ms. Kapoor's"
+   ],
+   "correct": 3,
+   "explanation": "Ảnh con thuyền được kéo lên bờ trên tường bắc là Slipway của bà Kapoor."
+  },
+  {
+   "number": 195,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7n",
+   "prompt": "What does Mr. Boyle suggest?",
+   "choices": [
+    "Adding more photographs",
+    "Moving a wooden model",
+    "Extending the hours of a café",
+    "Lowering an entrance fee"
+   ],
+   "correct": 2,
+   "explanation": "Why does the café close at four when the museum is open until six?"
+  },
+  {
+   "number": 196,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7o",
+   "prompt": "What is indicated about Booking 3381?",
+   "choices": [
+    "It was changed at the customer's request.",
+    "It cost more because of the time of day.",
+    "It included four pieces of furniture.",
+    "It was made by Mr. Nordin."
+   ],
+   "correct": 1,
+   "explanation": "Evening visit: $25. Đồ đạc chỉ có ba món."
+  },
+  {
+   "number": 197,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7o",
+   "prompt": "What was the problem with the desk?",
+   "choices": [
+    "It was too heavy to move.",
+    "It came with an incorrect part.",
+    "It was scratched by a worker.",
+    "It was the wrong color."
+   ],
+   "correct": 1,
+   "explanation": "Two left legs and no right one: hai chân trái, thiếu chân phải."
+  },
+  {
+   "number": 198,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "How much will Ms. Vega most likely pay to have the desk completed?",
+   "choices": [
+    "Nothing",
+    "$25",
+    "$45",
+    "$60"
+   ],
+   "correct": 0,
+   "explanation": "Thiếu linh kiện thì quay lại làm miễn phí, at any time of day nên cũng không tính phụ phí buổi tối."
+  },
+  {
+   "number": 199,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "How much will it cost to have the wardrobes fixed to the wall?",
+   "choices": [
+    "$15",
+    "$20",
+    "$30",
+    "$85"
+   ],
+   "correct": 2,
+   "explanation": "15 đô mỗi món, hai tủ là 30 đô."
+  },
+  {
+   "number": 200,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "What did Mr. Nordin forget to do?",
+   "choices": [
+    "Level a floor",
+    "Bring a tool",
+    "Remove some packaging",
+    "Collect a payment"
+   ],
+   "correct": 2,
+   "explanation": "Đơn 240 đô, từ 200 đô trở lên được dọn bao bì miễn phí, mà hành lang vẫn đầy bìa cứng."
+  }
+ ]
+}

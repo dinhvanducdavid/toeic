@@ -1,0 +1,289 @@
+{
+ "id": "part6-advanced-04",
+ "title": "Part 6 nâng cao · Bộ 4",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p6a",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Longer hours until April",
+     "body": "To: All Clients\nFrom: Harlow & Dean Accountants\nDate: February 3\nSubject: Longer hours until April\n\nTo help you prepare for the tax deadline, our office ___(131)___ longer hours from February 10 to April 15. We will be open until 8:00 P.M. on weekdays and from 9:00 A.M. to 1:00 P.M. on Saturdays.\n\nAppointments after 5:00 P.M. tend to fill up quickly. ___(132)___. You can do so by telephone or through our Web site.\n\nPlease bring last year's tax return and a record of any large purchases. If you are unsure ___(133)___ a document is needed, bring it anyway. It is far easier to set aside a paper that we do not need than to arrange a second ___(134)___."
+    }
+   ]
+  },
+  {
+   "id": "p6b",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "Tram 14 Is Back",
+     "body": "BRENFIELD (May 6)—After sitting in a shed for sixty-two years, Tram 14 is back on the rails. The city's last wooden tram carried its first passengers yesterday, ___(135)___ by a brass band and watched by several hundred people.\n\nVolunteers spent nine years rebuilding it. Since no plans of the tram had survived, they had to rely ___(136)___ old photographs and the memories of a former driver, Alma Reyes. ___(137)___. \"The seats are exactly as hard as I remember,\" she joked.\n\nTram 14 will run on Sundays from May to September. The fare will be the same as on any other tram, ___(138)___ the city hopes that many riders will choose to make a donation."
+    }
+   ]
+  },
+  {
+   "id": "p6c",
+   "passages": [
+    {
+     "kind": "information",
+     "heading": "Visiting Hartwell Dairy",
+     "body": "Hartwell Dairy welcomes visitors from Tuesday to Saturday. Tours begin at 10:00 A.M. and 2:00 P.M. and last ___(139)___ ninety minutes.\n\nFor reasons of hygiene, hats and shoe covers must be worn in the production area. ___(140)___. We also ask you to remove rings and watches before you enter.\n\nChildren are welcome but must be ___(141)___ by an adult at all times. Groups of more than ten should book at least one week ahead.\n\nEach tour ends in our shop, where you can taste six of our cheeses. Several of them cannot be found ___(142)___ else."
+    }
+   ]
+  },
+  {
+   "id": "p6d",
+   "passages": [
+    {
+     "kind": "letter",
+     "body": "Dear Mr. Salinas,\n\nThank you for writing to us about the noise from the construction site beside your hotel. We understand that a quiet night is essential to your business, and we regret that our work has ___(143)___ your guests.\n\nFrom Monday, no machinery will be used before 8:30 A.M. ___(144)___, heavy trucks will enter through the gate on Mill Road rather than the one opposite your main entrance.\n\nThe loudest part of the work, drilling the foundations, should be finished by June 20. ___(145)___. After that date, however, most of the work will take place indoors.\n\nIf your guests continue to be troubled by noise, please call me directly. I would rather hear from you at once ___(146)___ read about it in an online review.\n\nSincerely,\nOttilie Sand, Site Manager"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 131,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "has been keeping",
+    "will be keeping",
+    "kept",
+    "to keep"
+   ],
+   "correct": 1,
+   "explanation": "Thư gửi ngày 3/2, giờ mới bắt đầu ngày 10/2 nên là tương lai. Keep longer hours: mở cửa lâu hơn."
+  },
+  {
+   "number": 132,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "Our office is located beside the main post office",
+    "The deadline for paying taxes has already passed",
+    "We therefore suggest that you reserve one soon",
+    "Several accountants have recently joined the firm"
+   ],
+   "correct": 2,
+   "explanation": "One là một buổi hẹn. Câu sau You can do so cũng cần một hành động đứng trước, tức là đặt chỗ."
+  },
+  {
+   "number": 133,
+   "part": 6,
+   "skill": "grammarConjunction",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "although",
+    "unless",
+    "whether",
+    "because"
+   ],
+   "correct": 2,
+   "explanation": "Unsure whether: không chắc có cần hay không. Ba từ kia không mở đầu mệnh đề danh ngữ được."
+  },
+  {
+   "number": 134,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "crowd",
+    "audience",
+    "assembly",
+    "meeting"
+   ],
+   "correct": 3,
+   "explanation": "Arrange a second meeting: hẹn gặp thêm lần nữa. Ba từ kia đều chỉ một đám đông."
+  },
+  {
+   "number": 135,
+   "part": 6,
+   "skill": "grammarWordForm",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "accompanying",
+    "accompany",
+    "accompanied",
+    "accompaniment"
+   ],
+   "correct": 2,
+   "explanation": "Có by phía sau: chuyến tàu được dàn nhạc đi kèm nên dùng quá khứ phân từ, song song với watched by."
+  },
+  {
+   "number": 136,
+   "part": 6,
+   "skill": "grammarPreposition",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "on",
+    "at",
+    "with",
+    "for"
+   ],
+   "correct": 0,
+   "explanation": "Cụm cố định: rely on."
+  },
+  {
+   "number": 137,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "The plans were found in a library last week",
+    "Tickets for the band's next concert are sold out",
+    "Now 91, she was the first to climb aboard yesterday",
+    "The shed has since been turned into apartments"
+   ],
+   "correct": 2,
+   "explanation": "She là bà Reyes vừa nhắc, và câu sau bà nhận xét về ghế nên phải vừa lên tàu. Bản vẽ thì không còn."
+  },
+  {
+   "number": 138,
+   "part": 6,
+   "skill": "grammarConjunction",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "though",
+    "until",
+    "despite",
+    "in that"
+   ],
+   "correct": 0,
+   "explanation": "Vé bằng giá thường, tuy vậy mong khách quyên góp thêm. Despite không đi với mệnh đề."
+  },
+  {
+   "number": 139,
+   "part": 6,
+   "skill": "grammarWordForm",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "approximate",
+    "approximation",
+    "approximated",
+    "approximately"
+   ],
+   "correct": 3,
+   "explanation": "Đứng trước con số ninety để chỉ khoảng chừng nên cần trạng từ."
+  },
+  {
+   "number": 140,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "The production area was built in 1988",
+    "Both are provided at the entrance free of charge",
+    "Photographs may be purchased after the tour",
+    "Our cheeses have won several prizes abroad"
+   ],
+   "correct": 1,
+   "explanation": "Both chỉ hats và shoe covers, hai món vừa nhắc đến."
+  },
+  {
+   "number": 141,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "supervised",
+    "inspected",
+    "overlooked",
+    "directed"
+   ],
+   "correct": 0,
+   "explanation": "Trẻ phải có người lớn trông: supervised. Overlook là bỏ sót, bẫy vì trông giống oversee."
+  },
+  {
+   "number": 142,
+   "part": 6,
+   "skill": "grammarPronoun",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "nowhere",
+    "somewhere",
+    "everywhere",
+    "anywhere"
+   ],
+   "correct": 3,
+   "explanation": "Câu đã có cannot nên dùng anywhere. Nowhere sẽ thành phủ định hai lần."
+  },
+  {
+   "number": 143,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "destroyed",
+    "disturbed",
+    "dismissed",
+    "dissolved"
+   ],
+   "correct": 1,
+   "explanation": "Disturb guests: làm phiền khách, vì tiếng ồn. Dismiss là cho nghỉ việc hoặc gạt bỏ."
+  },
+  {
+   "number": 144,
+   "part": 6,
+   "skill": "textCohesion",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "Otherwise",
+    "However",
+    "In short",
+    "In addition"
+   ],
+   "correct": 3,
+   "explanation": "Thêm một biện pháp giảm ồn nữa, cùng chiều với câu trước."
+  },
+  {
+   "number": 145,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "We cannot make this stage any quieter, I am afraid",
+    "The foundations were completed ahead of schedule",
+    "Your hotel has recently received excellent reviews",
+    "The gate on Mill Road has been closed for good"
+   ],
+   "correct": 0,
+   "explanation": "This stage là giai đoạn khoan móng. Câu sau có however, chuyển sang tin tốt hơn. Móng thì chưa xong."
+  },
+  {
+   "number": 146,
+   "part": 6,
+   "skill": "grammarConjunction",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "then",
+    "than",
+    "as",
+    "or"
+   ],
+   "correct": 1,
+   "explanation": "Would rather A than B: thà A còn hơn B. Then chỉ giống về mặt chữ."
+  }
+ ]
+}

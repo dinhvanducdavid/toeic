@@ -1,0 +1,542 @@
+{
+ "id": "part7-single-04",
+ "title": "Part 7 · Đoạn đơn · Bộ 4",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p7a",
+   "passages": [
+    {
+     "kind": "text message chain",
+     "body": "Amara Lund (11:02 A.M.)\nThe caterers are here, but there's nowhere to put the food.\n\nJorge Pinto (11:03 A.M.)\nI ordered six tables. Didn't they arrive?\n\nAmara Lund (11:04 A.M.)\nThey did. They're all covered with name badges and brochures.\n\nJorge Pinto (11:06 A.M.)\nHow about the top of the piano? Nobody's going to play it.\n\nAmara Lund (11:07 A.M.)\nYou can't be serious. It belongs to the museum!\n\nJorge Pinto (11:08 A.M.)\nAll right, all right. The café next door has some folding tables. I'm sure they'd lend us a couple.\n\nAmara Lund (11:10 A.M.)\nGood idea. I'll go and ask.\n\nJorge Pinto (11:11 A.M.)\nTake them a few sandwiches as a thank-you."
+    }
+   ]
+  },
+  {
+   "id": "p7b",
+   "passages": [
+    {
+     "kind": "advertisement",
+     "heading": "A Night at the Aquarium",
+     "body": "Have you ever wondered what sharks do after dark? On the first Friday of each month, up to thirty guests can spend the night beside our ocean tunnel.\n\nYour ticket includes dinner, breakfast, a talk by a marine biologist, and the chance to help with the 6:00 A.M. feeding. We provide mats for the floor. Please bring your own sleeping bag and pillow.\n\nFor the sake of the animals, the tunnel lights are turned down at 10:00 P.M. but are never switched off.\n\nAdults: $85\nChildren (minimum age six): $60\n\nMarch and April are sold out. Tickets for May go on sale on March 15."
+    }
+   ]
+  },
+  {
+   "id": "p7c",
+   "passages": [
+    {
+     "kind": "notice",
+     "heading": "Flu Vaccinations at Tamarack Systems",
+     "body": "A nurse from Lakeview Health will be in Room 114 on Tuesday, October 21, and Wednesday, October 22, from 8:00 A.M. to 3:00 P.M. to give free flu vaccinations to all employees.\n\nThe vaccination itself takes a minute, but you will be asked to sit quietly for fifteen minutes afterward. You do not need to use your lunch break. The time counts as work.\n\nPlease write your name on the sheet outside the room. If every space has been taken, add your name to the waiting list. A third day will be arranged if at least twenty people are on it.\n\nFamily members aged twelve or older may come on Wednesday after 1:00 P.M. The charge for them is $25."
+    }
+   ]
+  },
+  {
+   "id": "p7d",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Your talk on September 18",
+     "body": "To: Imogen Clarke\nFrom: Pavel Novotny, Science Museum Events\nDate: September 9\nSubject: Your talk on September 18\n\nDear Dr. Clarke,\n\nAll 120 seats for your talk were taken within two days. That has never happened with a talk on mushrooms, or indeed on anything else. We would therefore like to move you from the Lecture Room to the Dome Theater, which holds 300.\n\nThe Dome has one drawback. Its screen is curved, so straight lines look bent. If your slides contain graphs or maps, they may be hard to read. Our technician could show you how they would look on any afternoon this week.\n\nIf you would rather keep to the original room, you could perhaps repeat the talk on the following evening instead. Please let me know by Friday, as we would like to release more tickets over the weekend.\n\nPavel Novotny"
+    }
+   ]
+  },
+  {
+   "id": "p7e",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "Ridgeway Storage: Your Questions",
+     "body": "How much space do I need? A small unit holds the contents of a one-bedroom apartment. If you find that you have rented more space than you need, you may change to another unit at any time, and we will adjust your bill from that day.\n\nWhen can I get in? Your gate code works from 6:00 A.M. to 11:00 P.M. daily. After three months with us, you may apply for a night pass.\n\nWhat may I not store? Food, plants, paint, and anything alive. Batteries must be removed from vehicles and tools.\n\nIs my property insured? The building is. Your belongings are not. Before we hand over the key, you must either show us your own insurance or buy ours, which starts at $6 per month.\n\nWhat if I forget to pay? We will send you a reminder after five days. After thirty days, your code will stop working until the bill is settled."
+    }
+   ]
+  },
+  {
+   "id": "p7f",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "Going Down in the World",
+     "body": "ALTHEIM (August 20)—When the ski resort of Altheim replaced its cable cars last year, it expected to pay someone to take away the 84 old cabins. Instead, it was paid. Carpenter Jonas Reuter bought them for $100 apiece and has been selling them ever since as garden offices, saunas, and even a chicken house.\n\nReuter had wanted just one, for his daughters to play in. \"But the resort would sell all of them or none,\" he says. With 83 cabins filling a neighbor's field, he posted a photograph online. Within a week, he had four hundred messages and a business that he had never planned.\n\nEach cabin takes about two weeks to convert. The price, from $3,500, covers insulation, wiring, and a new floor. Reuter leaves the scratches on the windows, however. \"People ask me to,\" he says. \"They want to know that someone was in there, freezing in ski boots.\"\n\nAltheim's cabins ran out in May. Reuter now buys from resorts in four countries and employs six people. His daughters, meanwhile, are still waiting for theirs."
+    }
+   ]
+  },
+  {
+   "id": "p7g",
+   "passages": [
+    {
+     "kind": "letter",
+     "body": "Dear Ms. Quist,\n\nThank you for the detailed letter that you left at our reception desk on May 2. We read every comment that we receive, but few guests take the trouble to draw us a diagram. — [1] —.\n\nYou pointed out that the reading lamps in our rooms are placed so that a guest who reads keeps the other one awake. Our electrician tried your idea in Room 12, and the guests who stayed there last week described the lighting as perfect. We will therefore move the lamps in all 46 rooms before the summer. — [2] —.\n\nYou also mentioned breakfast. — [3] —. I am sorry to say that we cannot open the kitchen before 6:30 A.M., as our cook lives an hour away. We can, however, leave a tray outside the door of any guest who asks the evening before.\n\nTo thank you, we would like to offer you two nights in Room 12. — [4] —. The offer is valid until the end of next year, and you need only mention this letter when you book. We hope that you will bring a book.\n\nWith kind regards,\nMateo Ferrante\nHotel Miramar"
+    }
+   ]
+  },
+  {
+   "id": "p7h",
+   "passages": [
+    {
+     "kind": "online chat discussion",
+     "body": "Renske Smit (9:30 A.M.)\nWe have a problem with the new tea. The label on the mint boxes says that it contains caffeine. It doesn't.\n\nIdris Kamara (9:31 A.M.)\nHow many boxes are we talking about?\n\nRenske Smit (9:32 A.M.)\nTwo thousand. They're due at the Fairmont stores on Thursday, and the printer needs a week to make new ones.\n\nPilar Montes (9:36 A.M.)\nWe could put a sticker over the line. We did that with the soup a few years ago.\n\nRenske Smit (9:37 A.M.)\nI remember. It took four people two days.\n\nPilar Montes (9:38 A.M.)\nWe have two days.\n\nIdris Kamara (9:40 A.M.)\nTrue. And I can lend you a few people from packing.\n\nRenske Smit (9:41 A.M.)\nWonderful. Where would we get the stickers, though?\n\nPilar Montes (9:42 A.M.)\nThe machine in the mail room can print them. I just need to know exactly what they should say.\n\nIdris Kamara (9:44 A.M.)\n\"Naturally free of caffeine,\" I suppose. But I'd check that with the legal team first.\n\nRenske Smit (9:45 A.M.)\nI'll call them now. Pilar, hold off until you hear from me."
+    }
+   ]
+  },
+  {
+   "id": "p7i",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "No Hurry Here",
+     "body": "Supermarkets spend fortunes on making their checkouts faster. Last spring, the manager of a Bellweather store in Carrow did the opposite. Femke Drost put up a sign above one of her twelve checkouts: Slow Lane. No Hurry Here. — [1] —.\n\nThe idea came from the cashiers. They had noticed that certain customers, many of them elderly, came in every day for just one or two items. — [2] —. \"They weren't short of milk,\" says Drost. \"They were short of conversation.\" In the Slow Lane, cashiers are told to ignore the clock, and a chair is provided for anyone who needs it.\n\nHead office was skeptical. It judges each store by the number of items that are scanned per minute, and by that yardstick, Drost's figures were bound to suffer. They did. — [3] —. Yet sales rose by 6 percent in the first three months, and not one cashier resigned. Head office has since introduced the lane in thirty other stores and is looking for a new way to measure success.\n\nNot everyone is convinced. A rival chain points out that its self-service machines save customers an average of four minutes per visit. — [4] —. Drost does not argue. \"Some people want those four minutes back,\" she says. \"Others would like to give them away.\""
+    }
+   ]
+  },
+  {
+   "id": "p7j",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "The water bill",
+     "body": "To: Rosalind Achterberg, Hotel Manager\nFrom: Tomasz Zielinski, Maintenance\nDate: August 14\nSubject: The water bill\n\nDear Rosalind,\n\nOur water bill for July was 40 percent higher than a year ago, although we had fewer guests. You asked me to look into it.\n\nLike everyone else, I first suspected the swimming pool. I marked the water level with tape on a Monday evening, and by Thursday it had barely moved. The pool is not to blame. I then read the meter at midnight and again at five in the morning, when nobody should be using water. In those five hours, it had counted 900 liters.\n\nIt took me two evenings to find the cause. The sprinklers behind the tennis courts are controlled by a timer, which was replaced in June. The new one had been set to water the grass every two hours, day and night. Since nobody plays tennis at three in the morning, nobody saw it. I have corrected the timer, and last night the meter did not move at all.\n\nThat leaves the bill itself. The company that installed the timer should have checked the settings, and I have written to ask them to pay part of the extra cost, which comes to about $1,100. I am hopeful, because they have looked after our equipment for years and would like to go on doing so.\n\nIn future, I suggest that we read the meter on the first of every month rather than wait for the bill. It takes five minutes, and I am happy to do it.\n\nOn a brighter note, the grass has never looked better.\n\nTomasz"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 147,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7a",
+   "prompt": "What does Ms. Lund need?",
+   "choices": [
+    "A surface for some food",
+    "More food for the guests",
+    "A list of guests' names",
+    "A person to play the piano"
+   ],
+   "correct": 0,
+   "explanation": "There's nowhere to put the food. Bàn có đủ sáu cái nhưng đã bày kín đồ khác."
+  },
+  {
+   "number": 148,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7a",
+   "prompt": "At 11:07 A.M., what does Ms. Lund mean when she writes, \"You can't be serious\"?",
+   "choices": [
+    "She is amused by a story.",
+    "She thinks that an event is too formal.",
+    "She does not believe that some tables are missing.",
+    "She objects to a suggestion."
+   ],
+   "correct": 3,
+   "explanation": "Ông Pinto bảo đặt đồ ăn lên đàn piano. Đàn là của bảo tàng nên cô phản đối."
+  },
+  {
+   "number": 149,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7b",
+   "prompt": "What are guests asked to bring?",
+   "choices": [
+    "Food for the animals",
+    "A mat for the floor",
+    "Something to sleep in",
+    "A ticket for the parking area"
+   ],
+   "correct": 2,
+   "explanation": "Bring your own sleeping bag and pillow. Thảm lót thì thuỷ cung có sẵn."
+  },
+  {
+   "number": 150,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7b",
+   "prompt": "What is indicated about the ocean tunnel?",
+   "choices": [
+    "It is open every Friday night.",
+    "It is never completely dark.",
+    "It is too narrow for thirty people.",
+    "It was built for young children."
+   ],
+   "correct": 1,
+   "explanation": "The lights are turned down but never switched off: chỉ vặn nhỏ, không tắt hẳn."
+  },
+  {
+   "number": 151,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7c",
+   "prompt": "What is suggested about employees who are vaccinated?",
+   "choices": [
+    "They must come during their lunch break.",
+    "They will be charged a fee of $25.",
+    "They have to bring a letter from a doctor.",
+    "They will be paid for the time it takes."
+   ],
+   "correct": 3,
+   "explanation": "The time counts as work. 25 đô là tiền thu của người nhà."
+  },
+  {
+   "number": 152,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7c",
+   "prompt": "What could cause a third day to be added?",
+   "choices": [
+    "The absence of a nurse",
+    "A request from a relative",
+    "A long waiting list",
+    "The closing of a room"
+   ],
+   "correct": 2,
+   "explanation": "If at least twenty people are on it, it là waiting list."
+  },
+  {
+   "number": 153,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7d",
+   "prompt": "What is the main purpose of the e-mail?",
+   "choices": [
+    "To request a copy of some slides",
+    "To cancel a talk that is not popular",
+    "To suggest a change of location",
+    "To thank a speaker for a recent lecture"
+   ],
+   "correct": 2,
+   "explanation": "We would like to move you from the Lecture Room to the Dome Theater."
+  },
+  {
+   "number": 154,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7d",
+   "prompt": "What problem with the Dome Theater is mentioned?",
+   "choices": [
+    "Some images may look distorted.",
+    "The seats are uncomfortable.",
+    "The sound is hard to control.",
+    "It is too large for the audience expected."
+   ],
+   "correct": 0,
+   "explanation": "Màn hình cong nên đường thẳng trông bị cong."
+  },
+  {
+   "number": 155,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7e",
+   "prompt": "What is indicated about customers whose units are too large?",
+   "choices": [
+    "They must wait until the end of the month.",
+    "They will receive a night pass.",
+    "They can switch to a smaller one.",
+    "They have to pay an additional charge."
+   ],
+   "correct": 2,
+   "explanation": "You may change to another unit at any time, và tiền được tính lại từ ngày đó."
+  },
+  {
+   "number": 156,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7e",
+   "prompt": "What must customers do before they receive a key?",
+   "choices": [
+    "Remove their batteries",
+    "Rent a unit for three months",
+    "Pay a month in advance",
+    "Insure their belongings"
+   ],
+   "correct": 3,
+   "explanation": "Phải đưa giấy bảo hiểm của mình hoặc mua của công ty. Tháo pin chỉ áp dụng với xe và dụng cụ."
+  },
+  {
+   "number": 157,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7e",
+   "prompt": "What will most likely happen if a bill is not paid for more than a month?",
+   "choices": [
+    "The customer will be charged a late fee.",
+    "The unit will be cleaned out.",
+    "The belongings will be sold.",
+    "The customer will be unable to enter."
+   ],
+   "correct": 3,
+   "explanation": "After thirty days, your code will stop working: mã cổng hết tác dụng."
+  },
+  {
+   "number": 158,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7f",
+   "prompt": "Why did Mr. Reuter buy so many cabins?",
+   "choices": [
+    "He was planning to open a business.",
+    "The resort refused to sell just one.",
+    "He had received orders from customers.",
+    "His neighbor offered him a field."
+   ],
+   "correct": 1,
+   "explanation": "The resort would sell all of them or none. Việc kinh doanh chỉ đến sau đó, never planned."
+  },
+  {
+   "number": 159,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7f",
+   "prompt": "In the article, the word \"covers\" in paragraph 3 is closest in meaning to",
+   "choices": [
+    "hides",
+    "protects",
+    "includes",
+    "reports"
+   ],
+   "correct": 2,
+   "explanation": "The price covers insulation, wiring: giá đã gồm. Hides và protects là nghĩa che phủ."
+  },
+  {
+   "number": 160,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7f",
+   "prompt": "What is suggested about Mr. Reuter's daughters?",
+   "choices": [
+    "They work for their father's company.",
+    "They have not been given a cabin yet.",
+    "They took a photograph of the cabins.",
+    "They are no longer interested in skiing."
+   ],
+   "correct": 1,
+   "explanation": "Still waiting for theirs, theirs là chiếc cabin mà ông định mua cho hai con lúc đầu."
+  },
+  {
+   "number": 161,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7g",
+   "prompt": "Why was the letter written?",
+   "choices": [
+    "To apologize for an error in a bill",
+    "To respond to a guest's suggestions",
+    "To advertise a newly built hotel",
+    "To invite a guest to an official opening"
+   ],
+   "correct": 1,
+   "explanation": "Cảm ơn góp ý về đèn và bữa sáng, rồi báo khách sạn làm được gì."
+  },
+  {
+   "number": 162,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7g",
+   "prompt": "What is suggested about the new position of the lamps?",
+   "choices": [
+    "It was tested before it was adopted.",
+    "It was chosen by the hotel's electrician.",
+    "It has already been used in 46 rooms.",
+    "It was suggested by several guests."
+   ],
+   "correct": 0,
+   "explanation": "Thử ở Room 12 trước, khách khen rồi mới định đổi cả 46 phòng."
+  },
+  {
+   "number": 163,
+   "part": 7,
+   "skill": "readSentencePlacement",
+   "stimulus": "p7g",
+   "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"You wished that it could be served earlier for those with a train to catch.\"",
+   "choices": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "correct": 2,
+   "explanation": "It là bữa sáng, vừa nhắc ngay trước vị trí [3]. Câu sau trả lời đúng chuyện giờ giấc: không mở bếp trước 6:30 được."
+  },
+  {
+   "number": 164,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "What is wrong with the boxes?",
+   "choices": [
+    "They show incorrect information.",
+    "They are the wrong size.",
+    "They were sent to the wrong stores.",
+    "They contain the wrong kind of tea."
+   ],
+   "correct": 0,
+   "explanation": "Nhãn ghi có caffeine trong khi trà bạc hà không có."
+  },
+  {
+   "number": 165,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7h",
+   "prompt": "At 9:38 A.M., what does Ms. Montes imply when she writes, \"We have two days\"?",
+   "choices": [
+    "A method could still work.",
+    "A deadline should be extended.",
+    "A delivery has been postponed.",
+    "A task will take longer than expected."
+   ],
+   "correct": 0,
+   "explanation": "Lần trước dán nhãn mất hai ngày, mà từ giờ đến thứ Năm vẫn còn hai ngày."
+  },
+  {
+   "number": 166,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "What does Mr. Kamara offer to provide?",
+   "choices": [
+    "A printing machine",
+    "Some additional workers",
+    "A sample of a label",
+    "Some soup for the staff"
+   ],
+   "correct": 1,
+   "explanation": "I can lend you a few people from packing."
+  },
+  {
+   "number": 167,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "What will Ms. Smit most likely do next?",
+   "choices": [
+    "Print some stickers",
+    "Visit the Fairmont stores",
+    "Repack the tea",
+    "Contact the legal team"
+   ],
+   "correct": 3,
+   "explanation": "I'll call them now, them là legal team. In nhãn là việc của Pilar, và phải chờ."
+  },
+  {
+   "number": 168,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7i",
+   "prompt": "What is the article mainly about?",
+   "choices": [
+    "An unusual service in a store",
+    "A shortage of cashiers in supermarkets",
+    "A machine that speeds up payment",
+    "A competition between two managers"
+   ],
+   "correct": 0,
+   "explanation": "Quầy tính tiền chậm để khách trò chuyện. Máy tự thanh toán là của chuỗi đối thủ."
+  },
+  {
+   "number": 169,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7i",
+   "prompt": "In the article, the word \"yardstick\" in paragraph 3 is closest in meaning to",
+   "choices": [
+    "tool",
+    "distance",
+    "limit",
+    "standard"
+   ],
+   "correct": 3,
+   "explanation": "By that yardstick: xét theo tiêu chuẩn đó, tức số món quét mỗi phút. Tool và distance là nghĩa đen của cây thước."
+  },
+  {
+   "number": 170,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7i",
+   "prompt": "What was one result of the change?",
+   "choices": [
+    "More items were scanned per minute.",
+    "Employees stayed in their jobs.",
+    "Customers came to the store less often.",
+    "Several checkouts were closed."
+   ],
+   "correct": 1,
+   "explanation": "Not one cashier resigned. Số món quét mỗi phút thì giảm."
+  },
+  {
+   "number": 171,
+   "part": 7,
+   "skill": "readSentencePlacement",
+   "stimulus": "p7i",
+   "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"It would have been easier for them to buy everything at once.\"",
+   "choices": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "correct": 1,
+   "explanation": "Them là những khách ngày nào cũng đến mua một hai món. Câu sau giải thích vì sao họ vẫn đến: thiếu người trò chuyện."
+  },
+  {
+   "number": 172,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7j",
+   "prompt": "Why did Mr. Zielinski write the e-mail?",
+   "choices": [
+    "To request a larger maintenance budget",
+    "To recommend closing a swimming pool",
+    "To explain the cause of an expense",
+    "To report the theft of some equipment"
+   ],
+   "correct": 2,
+   "explanation": "Bà Achterberg nhờ tìm lý do tiền nước tăng, ông báo thủ phạm là bộ hẹn giờ tưới cỏ."
+  },
+  {
+   "number": 173,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7j",
+   "prompt": "How did Mr. Zielinski find out that the pool was not the problem?",
+   "choices": [
+    "By checking the height of the water",
+    "By emptying the pool over a weekend",
+    "By reading a meter at midnight",
+    "By comparing two monthly bills"
+   ],
+   "correct": 0,
+   "explanation": "Dán băng đánh dấu mực nước, ba ngày sau gần như không đổi. Đọc đồng hồ nửa đêm là bước sau đó."
+  },
+  {
+   "number": 174,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7j",
+   "prompt": "What is suggested about the company that installed the timer?",
+   "choices": [
+    "It has refused to share the cost.",
+    "It wants to keep the hotel as a client.",
+    "It was hired for the first time in June.",
+    "It makes its own equipment."
+   ],
+   "correct": 1,
+   "explanation": "They have looked after our equipment for years and would like to go on doing so."
+  },
+  {
+   "number": 175,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7j",
+   "prompt": "What does Mr. Zielinski recommend?",
+   "choices": [
+    "Planting a different kind of grass",
+    "Buying another timer",
+    "Limiting the use of the tennis courts",
+    "Checking water use every month"
+   ],
+   "correct": 3,
+   "explanation": "Read the meter on the first of every month."
+  }
+ ]
+}

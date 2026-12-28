@@ -1,0 +1,475 @@
+{
+ "id": "part7-multi-05",
+ "title": "Part 7 · Đoạn kép và ba · Bộ 5",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p7k",
+   "passages": [
+    {
+     "kind": "letter",
+     "heading": "Marlow Eye Clinic",
+     "body": "Dear Mr. Hobbs,\n\nYour appointment with Dr. Celia Brandao has been booked for Tuesday, October 7, at 10:20 A.M. Please arrive fifteen minutes early to fill out a form, and bring your current glasses.\n\nDuring the examination, we will put drops in your eyes. These will make your vision blurred for up to four hours, so you must not drive yourself home. The visit takes about ninety minutes.\n\nIf you need to change the date, please let us know at least two working days beforehand. Patients who cancel later than that are charged $40.\n\nMarlow Eye Clinic"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Appointment on Tuesday",
+     "body": "To: Marlow Eye Clinic\nFrom: Desmond Hobbs\nDate: Thursday, October 2\nSubject: Appointment on Tuesday\n\nHello,\n\nI have tried to call three times, but the line is always busy, so I hope that an e-mail will do.\n\nI have an appointment with Dr. Brandao on Tuesday. My daughter had promised to drive me, but she now has to be in court that morning. (She is a lawyer.) She is free on Wednesday and Thursday. Is there anything on either day? If not, I will keep the appointment on Tuesday and take the bus, although it is a fifty-minute ride each way.\n\nI should also mention that I stepped on my glasses last week and have been wearing an old pair from 2015. Should I bring those, the broken ones, or both?\n\nDesmond Hobbs"
+    }
+   ]
+  },
+  {
+   "id": "p7l",
+   "passages": [
+    {
+     "kind": "minutes",
+     "heading": "Larkhill Street Residents' Association: June 11",
+     "body": "Fourteen residents were present. Philippa Nwosu led the meeting.\n\n1. Street party. This will be held on Saturday, July 19. Duncan Ames will ask the city for permission to close the street.\n\n2. Trees. The city has offered us twelve trees at no charge if we water them for the first two years. The offer was accepted by eleven votes to three. Sabine Koch will draw up a watering schedule.\n\n3. Speeding cars. Several residents would like speed bumps. Mr. Ames pointed out that the city considers these only if at least 60 percent of households sign a petition. Ms. Nwosu will take one from door to door.\n\n4. The next meeting will be held on July 9 at 7:00 P.M."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Three things",
+     "body": "To: Philippa Nwosu\nFrom: Duncan Ames\nDate: June 27\nSubject: Three things\n\nHi, Philippa,\n\nFirst, the city called about the party. Because of roadworks on Mill Lane, buses will be using our street on the day that we chose. They suggested the Saturday after that instead, and I said yes. Would you let everyone know?\n\nSecond, I hear that 41 of our 60 households have signed. That is more than enough, so I would hand it in right away. The council meets on July 3 and then not again until September.\n\nThird, I will be in Norway when we meet on the ninth, so Sabine will speak for me. She asked me to tell you that three people have missed their watering days and that the two trees outside number 40 look rather sad.\n\nDuncan"
+    }
+   ]
+  },
+  {
+   "id": "p7m",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "Canopy Hire: Our Tents",
+     "body": "Small, up to 40 guests: $280\nMedium, up to 80 guests: $450\nLarge, up to 150 guests: $720\nGrand, up to 250 guests: $1,100\n\nThese prices are for one day and include setting up and taking down. Each additional day costs half of the first.\n\nExtras: lights $60, floor $2 per guest, heaters $35 each.\n\nOur truck needs a path at least two meters wide.\n\nFor your safety, we will not put up a tent if the wind is stronger than 50 kilometers per hour. In that case, you will receive a full refund."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Tent for June 14",
+     "body": "To: Canopy Hire\nFrom: Ottoline Price\nDate: April 3\nSubject: Tent for June 14\n\nHello,\n\nMy firm is turning fifty, and we would like to celebrate in our garden on Saturday, June 14. We are inviting 120 people. We would like to keep the tent on Sunday as well for a family lunch.\n\nThe party will go on after dark, so we will need lights. The grass is soft, and several of our guests use walking sticks, so a floor would be wise. We should not need any heaters in June.\n\nThe only way into the garden is through a gate that is 1.8 meters wide. Is that a problem?\n\nOttoline Price"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "RE: Tent for June 14",
+     "body": "To: Ottoline Price\nFrom: Kasper Lindholm, Canopy Hire\nDate: April 4\nSubject: RE: Tent for June 14\n\nDear Ms. Price,\n\nThank you for your message, and congratulations. We can carry everything in by hand, but we would need three more workers, for which I would have to add $90. I have attached a full quote. If you are happy with it, please send a deposit by April 20, as June is our busiest month.\n\nYou wrote that you would not need heaters. I grew up in your valley, and I remember wearing a coat to parties in June. I could bring two and charge you for them only if you turn them on.\n\nKasper Lindholm"
+    }
+   ]
+  },
+  {
+   "id": "p7n",
+   "passages": [
+    {
+     "kind": "program guide",
+     "heading": "Radio Calder 92.4: Weekday Evenings",
+     "body": "6:00 News and Traffic, with Joel Stone\n7:00 Money Matters, with Anika Rowe. Experts answer your questions about saving and taxes.\n8:00 Calder Voices, with Sunil Perera. Conversations with people who live here.\n9:00 Jazz Till Late, with Marguerite Dell\n\nYou can hear our programs again on our Web site for fourteen days, except those that consist mainly of music."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Swimming at eighty",
+     "body": "To: Radio Calder\nFrom: Tobias Wren\nDate: March 19\nSubject: Swimming at eighty\n\nDear Radio Calder,\n\nLast Thursday, March 13, I was driving home a little after eight when I heard a woman describe how she had taught her eighty-year-old father to swim. I was laughing so hard that I had to pull over. Then I got home and missed the ending. I would love to hear it, but I know neither the name of the program nor the name of the guest.\n\nAlso, is Ms. Dell's show available online? I start work at nine in the evening, five nights a week, and it is the one thing that I miss.\n\nTobias Wren"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "RE: Swimming at eighty",
+     "body": "To: Tobias Wren\nFrom: Sunil Perera\nDate: March 20\nSubject: RE: Swimming at eighty\n\nDear Mr. Wren,\n\nThe guest was Greta Lomax, who runs the swimming school on Harbor Street. You will be glad to know that her father is now learning to dive. You have one more week to listen to the program online.\n\nI passed your other question on to Marguerite. She is sorry that the rule cannot be changed, but for listeners who work at night, she sends out a weekly e-mail with everything that she has played. Shall I add you to the list?\n\nFinally, we are always looking for guests. A man who works while the rest of us are asleep must have some stories to tell. Would you consider joining me one evening?\n\nSunil Perera"
+    }
+   ]
+  },
+  {
+   "id": "p7o",
+   "passages": [
+    {
+     "kind": "policy summary",
+     "heading": "Trailsafe Travel Insurance",
+     "body": "Plans\nWeekend (up to 4 days): $18\nStandard (up to 21 days): $45\nExplorer (up to 60 days): $95\n\nWhat we cover\nLate arrival: $60 if you arrive more than six hours late, $150 if more than twelve\nLost bags: up to $1,000. Cameras and computers are covered only by the Explorer plan.\nIllness: the full cost of your trip if you have to cancel\n\nBusiness trips are not covered by any plan.\nClaims must be sent within 30 days of your return."
+    },
+    {
+     "kind": "claim form",
+     "heading": "Trailsafe: Claim 20518",
+     "body": "Name: Ramona Ilic\nPlan: Explorer\nTrip: Lima, April 2 to May 10\n\nReasons for claim\n1. My flight to Lima on April 2 arrived eight hours late.\n2. My bag was lost on the flight home. It contained a camera ($640) and hiking boots ($120).\n\nEnclosed: letter from the airline, boarding pass, receipt for the camera\nDate: May 28"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Claim 20518",
+     "body": "To: Ramona Ilic\nFrom: Trailsafe Claims Department\nDate: June 5\nSubject: Claim 20518\n\nDear Ms. Ilic,\n\nThe payment for your late arrival has been approved and will reach you within a week.\n\nAs for the bag, the airline confirms that it was lost, and we have your receipt for the camera. We have nothing for the boots. If you no longer have the receipt, a bank statement or even a photograph of you wearing them would be enough.\n\nOne further question. According to your boarding pass, your ticket was bought by a company, Andes Textiles. Could you tell us about the purpose of your trip? I am sure that there is a simple explanation, but we have to ask.\n\nPlease reply by June 19.\n\nGideon Marsh"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 176,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7k",
+   "prompt": "What is Mr. Hobbs asked to do when he arrives?",
+   "choices": [
+    "Pay a fee",
+    "Remove his glasses",
+    "Complete a form",
+    "Call the clinic"
+   ],
+   "correct": 2,
+   "explanation": "Arrive fifteen minutes early to fill out a form."
+  },
+  {
+   "number": 177,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "Why does Mr. Hobbs need someone to drive him?",
+   "choices": [
+    "He will not be able to see clearly.",
+    "His car is being repaired.",
+    "He has never learned to drive.",
+    "There is no bus to the clinic."
+   ],
+   "correct": 0,
+   "explanation": "Thuốc nhỏ mắt làm mờ mắt đến bốn tiếng. Xe buýt thì có, chỉ là lâu."
+  },
+  {
+   "number": 178,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "What is most likely true about Mr. Hobbs's request to change the date?",
+   "choices": [
+    "It will cost him $40.",
+    "It was made by telephone.",
+    "It was made in time.",
+    "It has already been refused."
+   ],
+   "correct": 2,
+   "explanation": "Viết thứ Năm 2/10 cho lịch thứ Ba 7/10: còn thứ Sáu và thứ Hai, đủ hai ngày làm việc."
+  },
+  {
+   "number": 179,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7k",
+   "prompt": "What does Mr. Hobbs indicate about his glasses?",
+   "choices": [
+    "He left them on a bus.",
+    "He bought them last week.",
+    "He needs them only for driving.",
+    "The pair he usually wears is broken."
+   ],
+   "correct": 3,
+   "explanation": "I stepped on my glasses last week. Đang đeo tạm cặp kính năm 2015."
+  },
+  {
+   "number": 180,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7k",
+   "prompt": "What will Mr. Hobbs do if no other day is available?",
+   "choices": [
+    "Ask his daughter to come",
+    "Cancel the appointment",
+    "Drive himself home",
+    "Use public transportation"
+   ],
+   "correct": 3,
+   "explanation": "I will keep the appointment on Tuesday and take the bus."
+  },
+  {
+   "number": 181,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7l",
+   "prompt": "What is indicated about the trees?",
+   "choices": [
+    "They were provided by the city.",
+    "They were paid for by residents.",
+    "They will be planted in two years.",
+    "They were rejected by most residents."
+   ],
+   "correct": 0,
+   "explanation": "The city has offered us twelve trees at no charge."
+  },
+  {
+   "number": 182,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "When will the street party most likely be held?",
+   "choices": [
+    "On July 3",
+    "On July 9",
+    "On July 19",
+    "On July 26"
+   ],
+   "correct": 3,
+   "explanation": "Lịch cũ là thứ Bảy 19/7, dời sang thứ Bảy kế tiếp: 26/7."
+  },
+  {
+   "number": 183,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "What does Mr. Ames advise Ms. Nwosu to submit right away?",
+   "choices": [
+    "A request for speed bumps",
+    "A plan for some roadworks",
+    "A schedule for watering trees",
+    "An application for a party"
+   ],
+   "correct": 0,
+   "explanation": "41 trên 60 hộ đã ký, vượt mức 60 phần trăm. Thứ cần chữ ký là đơn xin gờ giảm tốc."
+  },
+  {
+   "number": 184,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "What is suggested about the schedule that Ms. Koch prepared?",
+   "choices": [
+    "It has not been completed yet.",
+    "Some residents have not followed it.",
+    "It will be changed in September.",
+    "It covers only two trees."
+   ],
+   "correct": 1,
+   "explanation": "Sabine Koch lập lịch tưới, và ba người đã bỏ phiên của mình."
+  },
+  {
+   "number": 185,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7l",
+   "prompt": "Why will Mr. Ames miss the next meeting?",
+   "choices": [
+    "He will be abroad.",
+    "He will be moving to another street.",
+    "He has to meet with the council.",
+    "He will be watering some trees."
+   ],
+   "correct": 0,
+   "explanation": "I will be in Norway when we meet on the ninth."
+  },
+  {
+   "number": 186,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7m",
+   "prompt": "What is included in the price of a tent?",
+   "choices": [
+    "Lights",
+    "A floor",
+    "Setting it up",
+    "Heating"
+   ],
+   "correct": 2,
+   "explanation": "Include setting up and taking down. Ba thứ kia đều nằm trong mục Extras."
+  },
+  {
+   "number": 187,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "How much will Ms. Price most likely pay for the tent itself?",
+   "choices": [
+    "$720",
+    "$1,080",
+    "$1,100",
+    "$1,440"
+   ],
+   "correct": 1,
+   "explanation": "120 khách nên cần cỡ Large, 720 đô. Ngày thứ hai tính một nửa là 360, tổng 1.080 đô."
+  },
+  {
+   "number": 188,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "Why does Mr. Lindholm need more workers?",
+   "choices": [
+    "The ground in the garden is too soft.",
+    "The tent has to be put up overnight.",
+    "Some of his staff will be on vacation.",
+    "His truck cannot enter the garden."
+   ],
+   "correct": 3,
+   "explanation": "Cổng rộng 1,8 mét, xe tải cần hai mét, nên phải khiêng tay."
+  },
+  {
+   "number": 189,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7m",
+   "prompt": "What does Mr. Lindholm imply about June evenings in the valley?",
+   "choices": [
+    "They are often windy.",
+    "They can be cold.",
+    "They are popular for weddings.",
+    "They are lighter than in the city."
+   ],
+   "correct": 1,
+   "explanation": "I remember wearing a coat to parties in June, rồi đề nghị mang sẵn máy sưởi."
+  },
+  {
+   "number": 190,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "What will most likely happen if there is a very strong wind on June 14?",
+   "choices": [
+    "The party will be moved to Sunday.",
+    "A smaller tent will be put up.",
+    "Ms. Price will get her money back.",
+    "The deposit will be kept."
+   ],
+   "correct": 2,
+   "explanation": "Gió trên 50 km/h thì không dựng lều và hoàn tiền toàn bộ."
+  },
+  {
+   "number": 191,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "What program was Mr. Wren listening to on March 13?",
+   "choices": [
+    "News and Traffic",
+    "Money Matters",
+    "Calder Voices",
+    "Jazz Till Late"
+   ],
+   "correct": 2,
+   "explanation": "A little after eight, và người trả lời thư là Sunil Perera, người dẫn chương trình lúc 8 giờ."
+  },
+  {
+   "number": 192,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7n",
+   "prompt": "Why did Mr. Wren stop his car?",
+   "choices": [
+    "He wanted to call the station.",
+    "He had arrived at his workplace.",
+    "He needed to write down a name.",
+    "He was laughing too much to drive."
+   ],
+   "correct": 3,
+   "explanation": "I was laughing so hard that I had to pull over."
+  },
+  {
+   "number": 193,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "Why is Ms. Dell's program not available online?",
+   "choices": [
+    "It is longer than the others.",
+    "It is broadcast too late at night.",
+    "It is made up mostly of music.",
+    "It has not been recorded."
+   ],
+   "correct": 2,
+   "explanation": "Jazz Till Late là chương trình nhạc, thuộc diện except those that consist mainly of music."
+  },
+  {
+   "number": 194,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7n",
+   "prompt": "What does Ms. Dell offer to people who work at night?",
+   "choices": [
+    "A recording of her program",
+    "A list of what she has played",
+    "An earlier broadcast",
+    "A visit to the station"
+   ],
+   "correct": 1,
+   "explanation": "A weekly e-mail with everything that she has played."
+  },
+  {
+   "number": 195,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7n",
+   "prompt": "What does Mr. Perera invite Mr. Wren to do?",
+   "choices": [
+    "Attend a swimming class",
+    "Apply for a job at the station",
+    "Recommend another listener",
+    "Appear on a program"
+   ],
+   "correct": 3,
+   "explanation": "We are always looking for guests ... Would you consider joining me one evening?"
+  },
+  {
+   "number": 196,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "How much will Ms. Ilic receive for her late arrival?",
+   "choices": [
+    "$45",
+    "$60",
+    "$95",
+    "$150"
+   ],
+   "correct": 1,
+   "explanation": "Trễ tám tiếng: hơn sáu nhưng chưa đến mười hai tiếng nên được 60 đô."
+  },
+  {
+   "number": 197,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "What is suggested about Ms. Ilic's camera?",
+   "choices": [
+    "It was found by the airline.",
+    "It is covered by her plan.",
+    "It was a gift from a company.",
+    "It was bought in Lima."
+   ],
+   "correct": 1,
+   "explanation": "Máy ảnh chỉ được bảo hiểm trong gói Explorer, đúng gói cô mua."
+  },
+  {
+   "number": 198,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "What is indicated about Ms. Ilic's claim?",
+   "choices": [
+    "It was sent without a boarding pass.",
+    "It was made before she returned.",
+    "It was submitted on time.",
+    "It has been rejected in full."
+   ],
+   "correct": 2,
+   "explanation": "Về ngày 10/5, gửi ngày 28/5, trong hạn 30 ngày."
+  },
+  {
+   "number": 199,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7o",
+   "prompt": "What is Ms. Ilic asked to provide?",
+   "choices": [
+    "Evidence that she owned some boots",
+    "A second letter from the airline",
+    "A photograph of her camera",
+    "The number of her bank account"
+   ],
+   "correct": 0,
+   "explanation": "Sao kê hoặc ảnh cô đang đi đôi giày đó đều được."
+  },
+  {
+   "number": 200,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "Why does Mr. Marsh most likely ask about the purpose of the trip?",
+   "choices": [
+    "Some trips are not insured.",
+    "The trip was longer than allowed.",
+    "The ticket was unusually expensive.",
+    "The airline asked for more details."
+   ],
+   "correct": 0,
+   "explanation": "Vé do công ty mua, mà quy định ghi không gói nào bảo hiểm cho chuyến công tác."
+  }
+ ]
+}

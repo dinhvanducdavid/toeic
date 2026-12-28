@@ -1,0 +1,542 @@
+{
+ "id": "part7-single-05",
+ "title": "Part 7 · Đoạn đơn · Bộ 5",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p7a",
+   "passages": [
+    {
+     "kind": "text message chain",
+     "body": "Linnea Holm (6:45 P.M.)\nI'm at the airport, and there's no sign of Mr. Takeda. The arrivals hall is almost empty.\n\nSamir Rao (6:46 P.M.)\nHis flight landed at 5:50. Are you holding up the board with his name?\n\nLinnea Holm (6:47 P.M.)\nI've been holding it for forty minutes. People have started to feel sorry for me.\n\nSamir Rao (6:49 P.M.)\nWhich terminal are you in?\n\nLinnea Holm (6:50 P.M.)\nTerminal 1.\n\nSamir Rao (6:51 P.M.)\nAh.\n\nLinnea Holm (6:52 P.M.)\nOh, no. Don't tell me.\n\nSamir Rao (6:53 P.M.)\nFlights from Osaka come into Terminal 3. I should have written it down for you. There's a shuttle every five minutes.\n\nLinnea Holm (6:54 P.M.)\nCould you call him and ask him to wait in the café there? I'll be as quick as I can.\n\nSamir Rao (6:55 P.M.)\nDoing it now."
+    }
+   ]
+  },
+  {
+   "id": "p7b",
+   "passages": [
+    {
+     "kind": "advertisement",
+     "heading": "Wednesdays at the Copper Door",
+     "body": "Every Wednesday, the Copper Door seats twenty-four strangers at one long table. You choose the time, 6:00 or 8:30. We choose everything else: the menu, the music, and the person beside you.\n\nThree courses cost $38. Drinks are extra. Please tell us about any allergies when you book, because we cannot change dishes on the night.\n\nCome alone or with one other person. Larger groups will be split up. That is the whole point!\n\nPlaces can be booked on our Web site from noon each Thursday for the following week, and they are usually gone within an hour. If you cannot come after all, pass your place on to a friend. We do not give refunds."
+    }
+   ]
+  },
+  {
+   "id": "p7c",
+   "passages": [
+    {
+     "kind": "notice",
+     "heading": "Bees on the roof",
+     "body": "To All Tenants of the Ashgrove Building:\n\nFrom April 12, four beehives will stand on the roof of our building. They belong to Rooftop Honey, a company that looks after hives on thirty buildings in the city. The bees fly upward and feed in the parks, so you are unlikely to notice them.\n\nThe terrace on the eighth floor will stay open. The door to the roof itself, however, will be locked from now on. Only the beekeeper, Anton Weiss, and our caretaker have keys.\n\nIf you are allergic to bee stings, please tell the building office so that a medical kit can be kept on your floor.\n\nIn September, every tenant will receive a jar of honey. Should you wish to buy more, Mr. Weiss will have a stand in the lobby on the last Friday of that month."
+    }
+   ]
+  },
+  {
+   "id": "p7d",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Your Aldgate coat",
+     "body": "To: Isolde Marchetti\nFrom: Fenwick & Rowe Customer Care\nDate: November 12\nSubject: Your Aldgate coat\n\nDear Ms. Marchetti,\n\nThank you for the photograph. We can tell that your coat is an Aldgate, a model that we made between 2004 and 2007. Sadly, we no longer have the original buttons, but we can suggest two solutions.\n\nOur workshop could make a copy of the missing one. This would cost $15 and take ten days, and you would need to lend us one of the others. Or we could send you a full set of six in a similar style, at no charge, which any tailor could sew on.\n\nIt is a pleasure to see one of our coats still in use after so many years. Would you allow us to show your photograph on our Web site? If so, we would be glad to send you a $50 voucher.\n\nKind regards,\nPiers Calloway"
+    }
+   ]
+  },
+  {
+   "id": "p7e",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "Stonebridge Auctions: Selling with Us",
+     "body": "1. Show us your item. Bring it to our free valuation day, on the first Tuesday of each month, or send us three photographs. Our experts will suggest a starting price.\n\n2. Agree on terms. We keep 15 percent of the final price. If your item does not sell, you pay nothing, but it must be collected within fourteen days. After that, we charge $5 per day for storage.\n\n3. Set a reserve. You may name a secret price below which we will not sell. We advise against setting it too high. An item that has failed to sell once is usually harder to sell a second time.\n\n4. Watch the sale. Auctions are held every second Saturday and are shown live on our Web site. You are welcome to attend, but you may not bid on your own item.\n\n5. Get paid. We will transfer the money 21 days after the sale."
+    }
+   ]
+  },
+  {
+   "id": "p7f",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "The Slow Way to Marlhaven",
+     "body": "MARLHAVEN (March 17)—The coffee that came ashore in Marlhaven on Sunday had been at sea for 41 days. A container ship would have brought it in twelve. Its buyers are delighted.\n\nThe coffee crossed the Atlantic aboard the Petrel, a sailing ship that was built in 1921 and restored by its captain, Eleni Vassos. It holds 35 tons of cargo, less than two large trucks, and burns almost no fuel. \"We're not trying to replace container ships,\" Vassos says. \"We're trying to make people curious about them.\"\n\nCuriosity, it seems, has a price. A bag of Petrel coffee costs $19, nearly twice the usual amount, yet the last cargo sold out in nine days. Each bag carries a number. Customers who type it into a Web site can see where the ship was on any day of the crossing and read the crew's diary.\n\nThe Petrel will sail again in May, this time with olive oil. There is also room for eight paying passengers, who are expected to help with the work. The waiting list, Vassos admits, is longer than the ship."
+    }
+   ]
+  },
+  {
+   "id": "p7g",
+   "passages": [
+    {
+     "kind": "letter",
+     "body": "Dear Ms. Nakagawa,\n\nOn behalf of Brightwater Hospital, I would like to invite you to paint a mural in our children's ward. — [1] —. Our young patients walk along it on their way to the X-ray room, and many of them are frightened. We saw the whale that you painted at the Fenton swimming pool last year, and we would love to have something in the same spirit. — [2] —.\n\nThe paint must have no strong odor, and the work would have to be done between 7:00 P.M. and 6:00 A.M. We realize that these conditions are unusual. — [3] —. We can offer a fee of $4,000 and will, of course, pay for all materials.\n\nOne of our nurses has suggested that the children might help to choose the animals. — [4] —. If the project appeals to you, please call me, and I will arrange for you to visit. The ward is at its quietest on Sunday afternoons.\n\nSincerely,\nDr. Abel Hartwig"
+    }
+   ]
+  },
+  {
+   "id": "p7h",
+   "passages": [
+    {
+     "kind": "online chat discussion",
+     "body": "Beatriz Luna (8:15 A.M.)\nMorning. The forecast for Saturday's outdoor concert has changed. There's now a 70 percent chance of rain after four.\n\nCormac Daly (8:16 A.M.)\nIt was 20 percent yesterday!\n\nBeatriz Luna (8:17 A.M.)\nI know. We have until noon to tell the Grain Hall whether we want it. After that, they'll offer it to someone else.\n\nCormac Daly (8:18 A.M.)\nWe've sold 640 tickets, and the hall holds 500. So that's that.\n\nHiromi Abe (8:20 A.M.)\nNot necessarily. The orchestra could play twice, at two and at five.\n\nBeatriz Luna (8:22 A.M.)\nWould they agree?\n\nHiromi Abe (8:23 A.M.)\nTheir contract allows for two performances a day, as long as there's an hour between them.\n\nCormac Daly (8:25 A.M.)\nAnd the ticket holders? They'd need to choose a time. I could send out an e-mail with a link.\n\nBeatriz Luna (8:26 A.M.)\nGood, but not before we've heard from the orchestra. Hiromi, can you reach them this morning?\n\nHiromi Abe (8:27 A.M.)\nThe manager's always up early. I'll call now."
+    }
+   ]
+  },
+  {
+   "id": "p7i",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "Stamps Are the Easy Part",
+     "body": "When the post office in Nethercombe (population 312) closed in 2017, the nearest place to mail a parcel was 26 kilometers away. — [1] —. Villagers wrote letters of protest. \"Which we then had to drive 26 kilometers to post,\" notes Hilary Stroud, a retired accountant.\n\nStroud had a better idea. She persuaded 140 households to put in $200 each and bought the building. The counter reopened in 2018, but nobody expected stamps to pay the bills. — [2] —. So the villagers added a café, then a shop selling local cheese, then a room with fast Internet where people could work. Last year, stamps brought in just 8 percent of the income.\n\nThe staff consists of one paid manager and 31 volunteers, each of whom works half a day a week. The arrangement has had an effect that no one foresaw. \"Before, I knew perhaps thirty people here,\" says volunteer Gus Prewitt. \"Now I can't walk my dog in under an hour.\" — [3] —.\n\nOther villages have taken note. Stroud has spoken in nineteen of them, always with the same warning. Do not begin with the building, she says. Begin with a list of the people who have promised to help. — [4] —. \"Walls are easy,\" she says. \"It's Tuesday mornings that are hard.\""
+    }
+   ]
+  },
+  {
+   "id": "p7j",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Three days in your station",
+     "body": "To: Ingrid Falk, Manager, Tolland Station\nFrom: Marcus Oduya\nDate: May 7\nSubject: Three days in your station\n\nDear Ms. Falk,\n\nThank you for letting me spend three days in your station. As you requested, I looked at why so many passengers ask your staff for directions, about 900 a day by my count.\n\nYou told me that you believed there were too few signs. I would say that there are too many. Between the main entrance and Platform 1, I counted 64. Two arrows to the restrooms point in opposite directions. Both are correct, as it happens, but travelers do not know that. People in a hurry do not read. They follow the first thing that looks certain.\n\nOn the second day, with your permission, I covered forty of the signs with brown paper. The number of questions fell by a third. On the third day, I added a yellow line on the floor from the entrance to the platforms, and it fell by half again.\n\nI would therefore remove about two-thirds of the signs and make the yellow line permanent. The total would come to around $18,000. I know that your board is also considering digital screens, which would cost a good deal more. I would wait with those. They may turn out to be unnecessary.\n\nThere is one group that a yellow line does not help. Visitors with poor eyesight need something that they can feel or hear. I would like to discuss this with the local association for the blind before I write my final report, which you will have by June 1.\n\nWith best wishes,\nMarcus Oduya"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 147,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7a",
+   "prompt": "Why is Ms. Holm at the airport?",
+   "choices": [
+    "To catch a flight",
+    "To meet a visitor",
+    "To collect a package",
+    "To pick up a rental car"
+   ],
+   "correct": 1,
+   "explanation": "Cầm bảng tên đứng ở sảnh đến: đón ông Takeda."
+  },
+  {
+   "number": 148,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7a",
+   "prompt": "At 6:52 P.M., what does Ms. Holm mean when she writes, \"Don't tell me\"?",
+   "choices": [
+    "She would like to keep some news secret.",
+    "She already knows Mr. Takeda very well.",
+    "She does not need any directions.",
+    "She realizes that a mistake has been made."
+   ],
+   "correct": 3,
+   "explanation": "Cô đoán ra mình đứng nhầm nhà ga ngay khi ông Rao viết Ah."
+  },
+  {
+   "number": 149,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7b",
+   "prompt": "What is suggested about the purpose of the event?",
+   "choices": [
+    "It raises money for a charity.",
+    "It introduces a new chef.",
+    "It helps people to meet each other.",
+    "It is meant for large families."
+   ],
+   "correct": 2,
+   "explanation": "Người lạ ngồi chung một bàn, nhóm đông thì bị tách ra: That is the whole point."
+  },
+  {
+   "number": 150,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7b",
+   "prompt": "What should guests who have allergies do?",
+   "choices": [
+    "Mention them in advance",
+    "Bring their own food",
+    "Choose from a special menu",
+    "Call on Wednesday morning"
+   ],
+   "correct": 0,
+   "explanation": "Please tell us about any allergies when you book."
+  },
+  {
+   "number": 151,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7c",
+   "prompt": "What will change for tenants?",
+   "choices": [
+    "They will pay slightly more for their apartments.",
+    "They will no longer be able to go onto the roof.",
+    "They will have to share a terrace with a company.",
+    "They will enter the building through another door."
+   ],
+   "correct": 1,
+   "explanation": "Cửa lên mái bị khoá, chỉ người nuôi ong và người trông nhà có chìa. Sân thượng tầng tám vẫn mở."
+  },
+  {
+   "number": 152,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7c",
+   "prompt": "Why might a tenant contact the building office?",
+   "choices": [
+    "To report an allergy",
+    "To order extra honey",
+    "To borrow a key",
+    "To complain about noise"
+   ],
+   "correct": 0,
+   "explanation": "If you are allergic to bee stings, please tell the building office. Mua thêm mật thì gặp ông Weiss."
+  },
+  {
+   "number": 153,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7d",
+   "prompt": "What is wrong with Ms. Marchetti's coat?",
+   "choices": [
+    "It has changed color.",
+    "It has lost a button.",
+    "It does not fit her.",
+    "It has not been delivered."
+   ],
+   "correct": 1,
+   "explanation": "A copy of the missing one, one là button."
+  },
+  {
+   "number": 154,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7d",
+   "prompt": "What would Ms. Marchetti receive in return for the use of a photograph?",
+   "choices": [
+    "A set of buttons",
+    "A new coat",
+    "A gift voucher",
+    "A free repair"
+   ],
+   "correct": 2,
+   "explanation": "We would be glad to send you a $50 voucher. Bộ cúc là một phương án sửa áo, không liên quan đến ảnh."
+  },
+  {
+   "number": 155,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7e",
+   "prompt": "What is indicated about the valuation of items?",
+   "choices": [
+    "It does not cost anything.",
+    "It is done at the seller's home.",
+    "It takes place every second Saturday.",
+    "It requires a written application."
+   ],
+   "correct": 0,
+   "explanation": "Free valuation day. Thứ Bảy cách tuần là ngày đấu giá."
+  },
+  {
+   "number": 156,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7e",
+   "prompt": "Why does the Web page advise against a high reserve?",
+   "choices": [
+    "Buyers are told about it before the sale.",
+    "An unsold item is difficult to sell later.",
+    "The company charges more for expensive items.",
+    "It delays the payment to the seller."
+   ],
+   "correct": 1,
+   "explanation": "An item that has failed to sell once is usually harder to sell a second time."
+  },
+  {
+   "number": 157,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7e",
+   "prompt": "What could lead to an additional charge?",
+   "choices": [
+    "Sending photographs by mail",
+    "Leaving an unsold item for too long",
+    "Attending an auction in person",
+    "Changing the starting price of an item"
+   ],
+   "correct": 1,
+   "explanation": "Quá mười bốn ngày không đến lấy thì mất 5 đô mỗi ngày tiền gửi kho."
+  },
+  {
+   "number": 158,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7f",
+   "prompt": "What is indicated about the voyage?",
+   "choices": [
+    "It was the first one that the ship had made.",
+    "It ended earlier than the captain expected.",
+    "It was slower than most deliveries of its kind.",
+    "It was made in unusually bad weather."
+   ],
+   "correct": 2,
+   "explanation": "41 ngày so với 12 ngày của tàu container."
+  },
+  {
+   "number": 159,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7f",
+   "prompt": "In the article, the word \"carries\" in paragraph 3 is closest in meaning to",
+   "choices": [
+    "transports",
+    "supports",
+    "delivers",
+    "displays"
+   ],
+   "correct": 3,
+   "explanation": "Each bag carries a number: trên túi có in số. Transports là nghĩa chở hàng, bẫy vì cả bài nói về tàu."
+  },
+  {
+   "number": 160,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7f",
+   "prompt": "What is suggested about the passengers?",
+   "choices": [
+    "There are more applicants than places.",
+    "They travel free of charge.",
+    "They do not have to work.",
+    "They are mostly coffee buyers."
+   ],
+   "correct": 0,
+   "explanation": "Chỉ tám chỗ mà danh sách chờ dài hơn cả con tàu."
+  },
+  {
+   "number": 161,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7g",
+   "prompt": "Why did Dr. Hartwig write to Ms. Nakagawa?",
+   "choices": [
+    "To thank her for a donation",
+    "To offer her some work",
+    "To ask her to visit a patient",
+    "To describe a new swimming pool"
+   ],
+   "correct": 1,
+   "explanation": "Mời vẽ tranh tường, có thù lao 4.000 đô. Bức cá voi ở hồ bơi là tác phẩm cũ."
+  },
+  {
+   "number": 162,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7g",
+   "prompt": "What is one condition of the project?",
+   "choices": [
+    "It must be finished by Sunday.",
+    "It must include a whale.",
+    "It must be done at night.",
+    "It must be approved by the children."
+   ],
+   "correct": 2,
+   "explanation": "Between 7:00 P.M. and 6:00 A.M."
+  },
+  {
+   "number": 163,
+   "part": 7,
+   "skill": "readSentencePlacement",
+   "stimulus": "p7g",
+   "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The corridor there is thirty meters long and, at present, entirely gray.\"",
+   "choices": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "correct": 0,
+   "explanation": "Câu sau viết walk along it, it phải là hành lang. There là khoa nhi vừa nhắc ở câu đầu."
+  },
+  {
+   "number": 164,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7h",
+   "prompt": "What must the writers decide by noon?",
+   "choices": [
+    "How much to charge for tickets",
+    "Which orchestra to hire",
+    "When to print a program",
+    "Where to hold a concert"
+   ],
+   "correct": 3,
+   "explanation": "Có chuyển vào Grain Hall hay không, vì trời có thể mưa."
+  },
+  {
+   "number": 165,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7h",
+   "prompt": "At 8:18 A.M., what does Mr. Daly most likely mean when he writes, \"So that's that\"?",
+   "choices": [
+    "He is satisfied with the ticket sales.",
+    "He believes that the weather will improve.",
+    "He has already signed a contract.",
+    "He thinks that the hall is not an option."
+   ],
+   "correct": 3,
+   "explanation": "640 vé mà hội trường chỉ 500 chỗ. Ms. Abe đáp Not necessarily, tức là phản bác ý đó."
+  },
+  {
+   "number": 166,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "What does Ms. Abe propose?",
+   "choices": [
+    "Holding two performances",
+    "Selling fewer tickets",
+    "Renting a larger hall",
+    "Moving the event to Sunday"
+   ],
+   "correct": 0,
+   "explanation": "The orchestra could play twice, at two and at five."
+  },
+  {
+   "number": 167,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "What does Ms. Luna ask Mr. Daly to wait to do?",
+   "choices": [
+    "Sign a contract",
+    "Call the orchestra",
+    "Write to ticket holders",
+    "Check the forecast"
+   ],
+   "correct": 2,
+   "explanation": "Good, but not before we've heard from the orchestra: chờ dàn nhạc đồng ý rồi mới gửi e-mail."
+  },
+  {
+   "number": 168,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7i",
+   "prompt": "What is the article mainly about?",
+   "choices": [
+    "Why fewer people are sending letters",
+    "How a village attracted more tourists",
+    "How a community saved a local service",
+    "Why an accountant changed her career"
+   ],
+   "correct": 2,
+   "explanation": "Dân làng góp tiền mua lại bưu điện và tự vận hành."
+  },
+  {
+   "number": 169,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7i",
+   "prompt": "In the article, the word \"foresaw\" in paragraph 3 is closest in meaning to",
+   "choices": [
+    "supervised",
+    "preferred",
+    "noticed",
+    "anticipated"
+   ],
+   "correct": 3,
+   "explanation": "An effect that no one foresaw: không ai lường trước. Noticed là nhận thấy sau khi việc đã xảy ra."
+  },
+  {
+   "number": 170,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7i",
+   "prompt": "What is indicated about the income of the post office?",
+   "choices": [
+    "Most of it comes from other activities.",
+    "It is shared among 140 households.",
+    "It is used to pay 31 employees.",
+    "It has fallen since 2018."
+   ],
+   "correct": 0,
+   "explanation": "Tem chỉ mang về 8 phần trăm, còn lại là quán cà phê, cửa hàng và phòng làm việc."
+  },
+  {
+   "number": 171,
+   "part": 7,
+   "skill": "readSentencePlacement",
+   "stimulus": "p7i",
+   "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"If it is shorter than two pages, she tells them to wait a year.\"",
+   "choices": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "correct": 3,
+   "explanation": "It là danh sách người hứa giúp, vừa nhắc ngay trước vị trí [4]. Them là các làng khác."
+  },
+  {
+   "number": 172,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7j",
+   "prompt": "What was Mr. Oduya asked to find out?",
+   "choices": [
+    "How to attract more passengers",
+    "Where to build a platform",
+    "How staff members spend their time",
+    "Why travelers need help"
+   ],
+   "correct": 3,
+   "explanation": "I looked at why so many passengers ask your staff for directions."
+  },
+  {
+   "number": 173,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7j",
+   "prompt": "What does Mr. Oduya say about the signs?",
+   "choices": [
+    "They are covered with paper.",
+    "Most of them are incorrect.",
+    "There are more than necessary.",
+    "They are too small to read."
+   ],
+   "correct": 2,
+   "explanation": "I would say that there are too many. Che giấy chỉ là thử nghiệm ngày thứ hai."
+  },
+  {
+   "number": 174,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7j",
+   "prompt": "What does Mr. Oduya suggest about digital screens?",
+   "choices": [
+    "They would cost about $18,000.",
+    "The board should not buy them yet.",
+    "They should replace the yellow line.",
+    "They are popular with travelers."
+   ],
+   "correct": 1,
+   "explanation": "I would wait with those. 18.000 đô là chi phí gỡ biển và kẻ vạch vàng."
+  },
+  {
+   "number": 175,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7j",
+   "prompt": "What will Mr. Oduya most likely do before June 1?",
+   "choices": [
+    "Repaint the platforms",
+    "Train some staff members",
+    "Consult a local organization",
+    "Speak at a board meeting"
+   ],
+   "correct": 2,
+   "explanation": "Discuss this with the local association for the blind before I write my final report."
+  }
+ ]
+}

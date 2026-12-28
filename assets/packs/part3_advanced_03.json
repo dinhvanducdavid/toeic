@@ -1,0 +1,1211 @@
+{
+ "id": "part3-advanced-03",
+ "title": "Part 3 · Hội thoại · Bộ 3",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "c01",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Brookside Animal Clinic, this is Fiona."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Hi. It's Aaron Pell. My dog Biscuit has an appointment at four for his yearly checkup, but he's been limping since this morning. Could the doctor take a look at that at the same time?"
+    },
+    {
+     "speaker": "W-GB",
+     "text": "She could, but a checkup is only fifteen minutes. If he needs an X-ray, that takes much longer. Let me see. Dr. Moss has had a cancellation at two. Could you make it then?"
+    },
+    {
+     "speaker": "M-US",
+     "text": "I'm at work until three, but my wife's at home. I'll see whether she can bring him."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "All right. I'll hold the two o'clock for the next ten minutes. And please don't feed him before he comes, just in case."
+    },
+    {
+     "speaker": "M-US",
+     "text": "He won't like that, but I'll pass it on."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    },
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Here's your bike, Ms. Duval. The brakes are as good as new."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Thanks. That was quick. Oh, the total's sixty-five dollars. I was told forty on the phone."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "That's right, forty for the brakes. But when I took the bike for a test ride, the chain kept slipping, so I put on a new one. It's all listed at the bottom."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "I see. The thing is, nobody asked me."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "No, and we should have. I'm new here, and I didn't know that we're supposed to call first. Look, I'll charge you for just the brakes today."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "That's kind of you, but the chain did need changing. How about we split the difference?"
+    },
+    {
+     "speaker": "M-CA",
+     "text": "That's very fair. And I'll throw in a free tune-up in the spring."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    },
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Hello, this is Renata from Swift Movers. You filled out our online form about moving an office on the thirtieth."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Yes, that's right. Thanks for getting back to me so soon. It's about twenty desks, some filing cabinets, and a very old printing press."
+    },
+    {
+     "speaker": "W-US",
+     "text": "A printing press? How heavy would that be?"
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Close to a ton. It doesn't work anymore, but it was the first thing the company ever bought, so it goes wherever we go."
+    },
+    {
+     "speaker": "W-US",
+     "text": "In that case, I'd have to send someone to look at it before I can give you a price. Is it on the ground floor?"
+    },
+    {
+     "speaker": "M-GB",
+     "text": "It is now. But the new office is on the third."
+    },
+    {
+     "speaker": "W-US",
+     "text": "Then we'd better look at both buildings. Would Thursday morning suit you?"
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Thursday's fine. I'll ask the new landlord to let you in."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    },
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    },
+    "M2-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Thanks for joining me. We gave the new version of the banking app to thirty customers last week, and I've been through their comments."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "And? Do they like the new colors?"
+    },
+    {
+     "speaker": "W-GB",
+     "text": "They do. But over half of them couldn't find the button for paying bills."
+    },
+    {
+     "speaker": "M2-US",
+     "text": "It's in the menu at the top left, isn't it?"
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Yes, and that's the trouble. People don't open the menu. They expect to see it on the first screen."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "We could move it there, but something else would have to go. What about the currency converter?"
+    },
+    {
+     "speaker": "M2-US",
+     "text": "Hardly anyone uses that. I can have a new layout ready by Wednesday."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Great. I'll invite the same group back, then, so that we can compare."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    },
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Hi, I'm here to pick up a prescription. The name's Grant Ellery."
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Let me see. Yes, Dr. Shah sent it over this morning, but we're out of that one. I can have it here by noon tomorrow."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Oh. I'm flying to Chicago at nine in the morning, and I'll be gone all week."
+    },
+    {
+     "speaker": "W-CA",
+     "text": "We do have another branch in Union Square, and the computer says that they've got two boxes left. They're open until ten tonight."
+    },
+    {
+     "speaker": "M-US",
+     "text": "That's on my way home. Could you ask them to put one aside?"
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Of course. I'll send the prescription across as well. Just take some identification with you, because they don't know you there."
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    },
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Dmitri, the river cleanup is a week from Saturday, and only nine people have signed up. Last year we had forty."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "I'm not surprised. The notice went out on the same day as the announcement about bonuses. I doubt that anyone read it."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "That explains it. Should I just send it again?"
+    },
+    {
+     "speaker": "M-GB",
+     "text": "I'd do something different. Do you remember the picture from last year, with everybody standing around that old bathtub they'd pulled out of the water?"
+    },
+    {
+     "speaker": "W-AU",
+     "text": "How could I forget? I was the one sitting in it."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Put that on the screen in the lobby. People will want to know what it's about."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "I like that. And I'll ask the cafeteria whether they'd make sandwiches for everyone, too."
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    },
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "Hello, Ms. Farouk. It's Neil from the trade office. You interpreted for us in the spring, and our visitors from Cairo have asked for you again."
+    },
+    {
+     "speaker": "W-US",
+     "text": "That's very nice to hear. When are they coming?"
+    },
+    {
+     "speaker": "M-AU",
+     "text": "From the second to the fifth of June. There'd be meetings in the mornings and factory tours after lunch."
+    },
+    {
+     "speaker": "W-US",
+     "text": "I'm free on all four days. What sort of factories?"
+    },
+    {
+     "speaker": "M-AU",
+     "text": "They make medical pumps, mostly."
+    },
+    {
+     "speaker": "W-US",
+     "text": "That's quite specialized. I'd want to read up on it beforehand. Could you send me some brochures, or a list of technical terms?"
+    },
+    {
+     "speaker": "M-AU",
+     "text": "I'll have both for you by Friday. And the fee? It was three hundred a day last time."
+    },
+    {
+     "speaker": "W-US",
+     "text": "It's gone up a little since then. I'll e-mail you a quote tonight."
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    },
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    },
+    "W2-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Omar, this is Keiko Mori. She's taking over the Halloran account from you on Monday."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Welcome, Keiko. I've put everything into one folder. The contracts, the e-mails, and some notes on the people you'll be dealing with."
+    },
+    {
+     "speaker": "W2-GB",
+     "text": "Thank you. Is there anything I should know that isn't in the folder?"
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Well, Mr. Halloran likes to be telephoned. If you send him an e-mail, you might wait a week."
+    },
+    {
+     "speaker": "W-US",
+     "text": "That's true. And he's always at his desk by seven."
+    },
+    {
+     "speaker": "W2-GB",
+     "text": "Good thing I'm an early riser."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "I've arranged a call with him tomorrow morning so that I can introduce you."
+    },
+    {
+     "speaker": "W-US",
+     "text": "Perfect. Keiko, you'll need a password for the client files before that. Let's go down to the IT desk now, while it's quiet."
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    },
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Celia, the numbers for the folding desk came in. We've sold four thousand since January. That's twice what we'd planned."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "I saw. But have you looked at what we're earning on each one?"
+    },
+    {
+     "speaker": "M-US",
+     "text": "About six dollars. It's not much, I know. The price of steel keeps climbing."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "At this rate, we could sell ten thousand and still not pay for the new production line. I think that we should raise the price by fifteen dollars."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Won't we lose customers? There's a similar desk from Norvik that costs less than ours already."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Norvik's takes an hour to put together."
+    },
+    {
+     "speaker": "M-US",
+     "text": "True. Ours opens in ten seconds. People would probably pay for that."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Let's test it. We'll change the price in just two stores in September and see what happens."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    },
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "Excuse me. Do you work here? I'm looking for a curtain material that keeps the light out."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "The heavy ones are along the back wall. Is it for a bedroom?"
+    },
+    {
+     "speaker": "W-CA",
+     "text": "It's for my daughter's school play. There's a big window right behind the stage. I need about thirty meters."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Thirty? We don't usually have that much of one color in the store. Would it matter if it weren't all the same?"
+    },
+    {
+     "speaker": "W-CA",
+     "text": "It's going to be seen by four hundred parents."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Say no more. I can order a full roll in black, then. It'd be here on Wednesday."
+    },
+    {
+     "speaker": "W-CA",
+     "text": "The play isn't until the following week, so that would work. Do you give a discount to schools?"
+    },
+    {
+     "speaker": "M-AU",
+     "text": "We do, ten percent. I'd just need a letter with the school's name at the top."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Hello, I'd like to send this parcel to Glasgow. It's a set of samples for a client."
+    },
+    {
+     "speaker": "M-US",
+     "text": "All right, it's just under three kilos. How quickly does it have to be there?"
+    },
+    {
+     "speaker": "W-GB",
+     "text": "The presentation's on Friday morning, so they'll need it on Thursday at the latest."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Today's Monday, so you've got a choice. You could pay for next-day delivery, or there's a slower service that would still get it there on Thursday."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "The slower one, please, as long as you're sure."
+    },
+    {
+     "speaker": "M-US",
+     "text": "It's guaranteed. If it's late, you get your money back. Is there anything breakable inside?"
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Glass tiles, actually."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Then let me put one of these red stickers on it, so that the drivers take care."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "price list",
+     "heading": "Marlin Couriers: Parcels up to 5 kg",
+     "body": "Economy   5 days   $12\nStandard   3 days   $19\nExpress   Next day   $34\nCity Rush   Same day   $58"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    },
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Ms. Quinn, we've finished the first coat in the lobby and the corridor. Before we go any further, I wanted to check something with you."
+    },
+    {
+     "speaker": "W-US",
+     "text": "Sure. It's looking lovely. What is it?"
+    },
+    {
+     "speaker": "M-GB",
+     "text": "The yellow you picked isn't made anymore. The closest thing they have is a bit more orange. I've painted some on this card."
+    },
+    {
+     "speaker": "W-US",
+     "text": "Hmm, it's rather strong. What if we used the same color as in the corridor? You must have some of that left over."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "We do, plenty. That'd save you a hundred dollars or so, too."
+    },
+    {
+     "speaker": "W-US",
+     "text": "Let's do that. Will you still be done by Thursday? We've got visitors from the head office on Friday."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "We'll be finished on Wednesday evening, as long as the conference room's empty when we get here tomorrow."
+    },
+    {
+     "speaker": "W-US",
+     "text": "I'll have the tables moved this afternoon."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "work order",
+     "heading": "Paint Schedule: Second Floor",
+     "body": "Lobby   Sand\nCorridor   Pale green\nStaff kitchen   Yellow\nConference room   Light gray"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    },
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Welcome to the Delacourt Museum. Are you a member?"
+    },
+    {
+     "speaker": "M-CA",
+     "text": "No, but I've got this coupon from my hotel."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "That's fine. It gives you half off the entrance fee. Would you like to join one of our tours? They're all free. The first one's already left, I'm afraid."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "I'd love to. But I'm meeting a friend for lunch at noon, and I won't be back until two. Then I've got a train at four."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "There's still one that would suit you. I'll put your name on the list."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Great. Can I leave this suitcase somewhere until then?"
+    },
+    {
+     "speaker": "W-AU",
+     "text": "The lockers are down the hall on the left. They take a one-dollar coin, but you get it back."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Could you change a five for me?"
+    }
+   ],
+   "passages": [
+    {
+     "kind": "tour schedule",
+     "heading": "Delacourt Museum: Today's Tours",
+     "body": "10:30   Ancient Coins (30 minutes)\n11:15   Modern Sculpture (60 minutes)\n1:00   Hidden Rooms (90 minutes)\n2:30   Portraits (45 minutes)"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 32,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c01",
+   "prompt": "Why is the man calling?",
+   "choices": [
+    "To cancel a yearly checkup for his pet",
+    "To dispute the cost of an X-ray",
+    "To find out the results of a test",
+    "To ask about an additional problem"
+   ],
+   "correct": 3,
+   "explanation": "Đã có lịch khám định kỳ, nay con chó đi khập khiễng nên muốn khám thêm."
+  },
+  {
+   "number": 33,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c01",
+   "prompt": "What does the woman offer the man?",
+   "choices": [
+    "An earlier appointment",
+    "A discount on a treatment",
+    "A visit to his home",
+    "A consultation by phone"
+   ],
+   "correct": 0,
+   "explanation": "Có người huỷ lúc hai giờ, trong khi lịch cũ của ông là bốn giờ."
+  },
+  {
+   "number": 34,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c01",
+   "prompt": "What will the man most likely do next?",
+   "choices": [
+    "Drive to a clinic",
+    "Feed his dog",
+    "Contact his wife",
+    "Leave work early"
+   ],
+   "correct": 2,
+   "explanation": "I'll see whether she can bring him, và chỗ chỉ được giữ mười phút nên phải gọi ngay."
+  },
+  {
+   "number": 35,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c02",
+   "prompt": "Why did the woman originally bring in her bicycle?",
+   "choices": [
+    "To have the brakes repaired",
+    "To have a chain replaced",
+    "To have a flat tire changed",
+    "To have a seasonal tune-up"
+   ],
+   "correct": 0,
+   "explanation": "Forty for the brakes là việc đã báo giá qua điện thoại. Dây xích là việc thợ tự làm thêm."
+  },
+  {
+   "number": 36,
+   "part": 3,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "c02",
+   "prompt": "What does the woman imply when she says, \"nobody asked me\"?",
+   "choices": [
+    "She did not agree to some work.",
+    "She was not told when to come.",
+    "She has some advice for the shop.",
+    "She was not given a receipt."
+   ],
+   "correct": 0,
+   "explanation": "Tiệm thay xích mà không hỏi trước. Người đàn ông hiểu ngay: we're supposed to call first."
+  },
+  {
+   "number": 37,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c02",
+   "prompt": "What does the woman offer to do?",
+   "choices": [
+    "Return for a tune-up in the spring",
+    "Pay part of an extra cost",
+    "Leave a positive review",
+    "Buy a new bicycle"
+   ],
+   "correct": 1,
+   "explanation": "Split the difference: mỗi bên chịu một nửa khoản chênh. Tune-up là quà của người đàn ông."
+  },
+  {
+   "number": 38,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c03",
+   "prompt": "Why is the woman calling?",
+   "choices": [
+    "To confirm the delivery of some desks",
+    "To offer a discount on printing",
+    "To discuss a request for a service",
+    "To explain a change of schedule"
+   ],
+   "correct": 2,
+   "explanation": "Cô gọi lại sau khi khách điền biểu mẫu nhờ chuyển văn phòng."
+  },
+  {
+   "number": 39,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c03",
+   "prompt": "What does the man suggest about the printing press?",
+   "choices": [
+    "It will be sold before the move takes place.",
+    "It was repaired not long ago.",
+    "It is still used for some orders.",
+    "It is important to his company's history."
+   ],
+   "correct": 3,
+   "explanation": "The first thing the company ever bought, so it goes wherever we go. Máy không chạy được nữa nhưng vẫn giữ."
+  },
+  {
+   "number": 40,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c03",
+   "prompt": "What does the woman want to do on Thursday?",
+   "choices": [
+    "Sign a lease",
+    "Inspect two locations",
+    "Move the lighter items",
+    "Test some equipment"
+   ],
+   "correct": 1,
+   "explanation": "We'd better look at both buildings: xem cả toà nhà cũ lẫn mới."
+  },
+  {
+   "number": 41,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c04",
+   "prompt": "What are the speakers discussing?",
+   "choices": [
+    "Fees for a new banking service",
+    "Colors for an office lobby",
+    "A survey of the employees of a bank",
+    "Feedback on a mobile application"
+   ],
+   "correct": 3,
+   "explanation": "Ba mươi khách hàng dùng thử ứng dụng ngân hàng và để lại nhận xét."
+  },
+  {
+   "number": 42,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c04",
+   "prompt": "What problem did some customers have?",
+   "choices": [
+    "A feature was hard to find.",
+    "A payment was made twice.",
+    "The text on a screen was too small.",
+    "The colors were hard to tell apart."
+   ],
+   "correct": 0,
+   "explanation": "Over half of them couldn't find the button for paying bills. Màu sắc thì khách thích."
+  },
+  {
+   "number": 43,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c04",
+   "prompt": "What does the woman say she will do?",
+   "choices": [
+    "Design a new layout",
+    "Remove a converter",
+    "Arrange another test",
+    "Open some accounts"
+   ],
+   "correct": 2,
+   "explanation": "I'll invite the same group back ... so that we can compare. Làm bố cục mới là việc của một trong hai người đàn ông."
+  },
+  {
+   "number": 44,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c05",
+   "prompt": "Who most likely is the woman?",
+   "choices": [
+    "A doctor",
+    "A pharmacist",
+    "A travel agent",
+    "A bank clerk"
+   ],
+   "correct": 1,
+   "explanation": "Pick up a prescription, we're out of that one: hiệu thuốc hết loại thuốc đó. Bác sĩ là Dr. Shah."
+  },
+  {
+   "number": 45,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c05",
+   "prompt": "Why is the man unable to return tomorrow at noon?",
+   "choices": [
+    "He will be out of town.",
+    "He has a doctor's appointment.",
+    "He will be working at another branch.",
+    "He has to meet a client for lunch."
+   ],
+   "correct": 0,
+   "explanation": "Chín giờ sáng mai ông bay đi Chicago và vắng cả tuần."
+  },
+  {
+   "number": 46,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c05",
+   "prompt": "What does the woman tell the man to bring?",
+   "choices": [
+    "A paper prescription",
+    "An empty box",
+    "Proof of identity",
+    "A method of payment"
+   ],
+   "correct": 2,
+   "explanation": "Take some identification with you. Đơn thuốc thì cô sẽ tự chuyển sang."
+  },
+  {
+   "number": 47,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c06",
+   "prompt": "What problem are the speakers discussing?",
+   "choices": [
+    "A river has become too dangerous to enter.",
+    "Few people have volunteered for an event.",
+    "A date was announced incorrectly.",
+    "Some bonuses have not been paid yet."
+   ],
+   "correct": 1,
+   "explanation": "Only nine people have signed up, năm ngoái có bốn mươi."
+  },
+  {
+   "number": 48,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c06",
+   "prompt": "According to the man, why was a notice overlooked?",
+   "choices": [
+    "It was written in a confusing way.",
+    "It was posted in the wrong place.",
+    "It was sent at a bad time.",
+    "It was sent to managers only."
+   ],
+   "correct": 2,
+   "explanation": "Gửi cùng ngày với thông báo thưởng nên chẳng ai để ý."
+  },
+  {
+   "number": 49,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c06",
+   "prompt": "What does the man suggest?",
+   "choices": [
+    "Offering free sandwiches",
+    "Choosing another location",
+    "Sending a notice again",
+    "Displaying a photograph"
+   ],
+   "correct": 3,
+   "explanation": "Put that on the screen in the lobby. Bánh mì và gửi lại thông báo đều là ý của người phụ nữ."
+  },
+  {
+   "number": 50,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c07",
+   "prompt": "What is the purpose of the man's call?",
+   "choices": [
+    "To thank the woman for a brochure",
+    "To invite the woman to visit Cairo",
+    "To complain about a factory tour",
+    "To offer the woman some work"
+   ],
+   "correct": 3,
+   "explanation": "Khách từ Cairo muốn cô phiên dịch lần nữa."
+  },
+  {
+   "number": 51,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c07",
+   "prompt": "What does the woman ask for?",
+   "choices": [
+    "An advance payment",
+    "A ride to a factory",
+    "Some background material",
+    "A later starting time"
+   ],
+   "correct": 2,
+   "explanation": "Some brochures, or a list of technical terms để đọc trước."
+  },
+  {
+   "number": 52,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c07",
+   "prompt": "What is suggested about the woman's fee?",
+   "choices": [
+    "It does not include her travel expenses.",
+    "It is calculated by the hour.",
+    "It has to be paid by Friday.",
+    "It is higher than it was in the spring."
+   ],
+   "correct": 3,
+   "explanation": "It's gone up a little since then, mà lần trước là mùa xuân."
+  },
+  {
+   "number": 53,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c08",
+   "prompt": "What is the conversation mainly about?",
+   "choices": [
+    "Preparing for a series of job interviews",
+    "Organizing files in a new office",
+    "Passing a client on to a colleague",
+    "Settling a disagreement over a contract"
+   ],
+   "correct": 2,
+   "explanation": "She's taking over the Halloran account from you: bàn giao khách hàng."
+  },
+  {
+   "number": 54,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c08",
+   "prompt": "What does the man say about Mr. Halloran?",
+   "choices": [
+    "He will retire on Monday.",
+    "He often arrives late for meetings.",
+    "He prefers to talk by phone.",
+    "He writes very long e-mails."
+   ],
+   "correct": 2,
+   "explanation": "Mr. Halloran likes to be telephoned, còn e-mail thì cả tuần mới trả lời."
+  },
+  {
+   "number": 55,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c08",
+   "prompt": "What will the women do next?",
+   "choices": [
+    "Call a client",
+    "Visit the IT desk",
+    "Read some contracts",
+    "Have breakfast"
+   ],
+   "correct": 1,
+   "explanation": "Let's go down to the IT desk now. Cuộc gọi cho khách là sáng mai."
+  },
+  {
+   "number": 56,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c09",
+   "prompt": "What is the woman concerned about?",
+   "choices": [
+    "A product's low profit",
+    "A drop in the number of sales",
+    "A delay in steel deliveries",
+    "A fault in a desk's design"
+   ],
+   "correct": 0,
+   "explanation": "What we're earning on each one: mỗi chiếc chỉ lãi sáu đô. Doanh số thì gấp đôi kế hoạch."
+  },
+  {
+   "number": 57,
+   "part": 3,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "c09",
+   "prompt": "Why does the woman say, \"Norvik's takes an hour to put together\"?",
+   "choices": [
+    "To recommend that a customer buy a different desk",
+    "To point out an advantage of their own product",
+    "To explain why an order has not been delivered yet",
+    "To suggest that some instructions should be rewritten"
+   ],
+   "correct": 1,
+   "explanation": "Bàn của đối thủ rẻ hơn nhưng lắp mất một tiếng, còn bàn của họ mở ra trong mười giây."
+  },
+  {
+   "number": 58,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c09",
+   "prompt": "What will happen in September?",
+   "choices": [
+    "A production line will be shut down.",
+    "A new folding desk will be introduced.",
+    "Two additional stores will be opened.",
+    "A price will be tested in some stores."
+   ],
+   "correct": 3,
+   "explanation": "We'll change the price in just two stores in September. Two stores là nơi thử giá, không phải cửa hàng mới mở."
+  },
+  {
+   "number": 59,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c10",
+   "prompt": "Where does the conversation most likely take place?",
+   "choices": [
+    "At a school",
+    "At a theater",
+    "At a fabric store",
+    "At a hotel"
+   ],
+   "correct": 2,
+   "explanation": "Curtain material, thirty meters, a full roll: cửa hàng vải. Trường học và sân khấu chỉ là nơi dùng vải."
+  },
+  {
+   "number": 60,
+   "part": 3,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "c10",
+   "prompt": "What does the woman mean when she says, \"It's going to be seen by four hundred parents\"?",
+   "choices": [
+    "She wants all of the material to match.",
+    "She needs more than thirty meters.",
+    "She is nervous about giving a performance.",
+    "She expects tickets to sell out soon."
+   ],
+   "correct": 0,
+   "explanation": "Trả lời câu hỏi khác màu có sao không: nhiều người xem nên phải cùng một màu."
+  },
+  {
+   "number": 61,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c10",
+   "prompt": "What must the woman provide to receive a discount?",
+   "choices": [
+    "A letter from a school",
+    "A membership number",
+    "A copy of a ticket",
+    "A deposit on an order"
+   ],
+   "correct": 0,
+   "explanation": "A letter with the school's name at the top."
+  },
+  {
+   "number": 62,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c11",
+   "prompt": "What will happen on Friday?",
+   "choices": [
+    "A parcel will be sent back.",
+    "A shipping rate will change.",
+    "A client will travel to Glasgow.",
+    "A presentation will be given."
+   ],
+   "correct": 3,
+   "explanation": "The presentation's on Friday morning. Khách đã ở sẵn Glasgow."
+  },
+  {
+   "number": 63,
+   "part": 3,
+   "skill": "listenGraphic",
+   "stimulus": "c11",
+   "prompt": "Look at the graphic. How much will the woman most likely pay?",
+   "choices": [
+    "$12",
+    "$19",
+    "$34",
+    "$58"
+   ],
+   "correct": 1,
+   "explanation": "Gửi thứ Hai, đến thứ Năm là ba ngày: Standard, 19 đô. Gói năm ngày rẻ hơn nhưng đến thứ Bảy thì trễ."
+  },
+  {
+   "number": 64,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c11",
+   "prompt": "What will the man most likely do next?",
+   "choices": [
+    "Weigh a package",
+    "Attach a label",
+    "Print a receipt",
+    "Call a driver"
+   ],
+   "correct": 1,
+   "explanation": "Put one of these red stickers on it. Cân thì đã cân rồi."
+  },
+  {
+   "number": 65,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c12",
+   "prompt": "Why does the man want to speak with the woman?",
+   "choices": [
+    "A color is not available.",
+    "A room is still locked.",
+    "A paint can was damaged.",
+    "A bill has not been paid."
+   ],
+   "correct": 0,
+   "explanation": "The yellow you picked isn't made anymore."
+  },
+  {
+   "number": 66,
+   "part": 3,
+   "skill": "listenGraphic",
+   "stimulus": "c12",
+   "prompt": "Look at the graphic. Which room will not be painted in the color listed?",
+   "choices": [
+    "The lobby",
+    "The corridor",
+    "The staff kitchen",
+    "The conference room"
+   ],
+   "correct": 2,
+   "explanation": "Màu vàng ghi cho bếp nhân viên, nay đổi sang xanh nhạt giống hành lang. Hành lang được nhắc đến nhưng không đổi màu."
+  },
+  {
+   "number": 67,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c12",
+   "prompt": "What does the woman say she will do this afternoon?",
+   "choices": [
+    "Have some furniture moved",
+    "Choose another shade of orange",
+    "Meet with some visitors",
+    "Order more paint"
+   ],
+   "correct": 0,
+   "explanation": "I'll have the tables moved this afternoon. Khách đến vào thứ Sáu."
+  },
+  {
+   "number": 68,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c13",
+   "prompt": "What does the man show the woman?",
+   "choices": [
+    "A membership card",
+    "A coupon",
+    "A hotel key",
+    "A train ticket"
+   ],
+   "correct": 1,
+   "explanation": "I've got this coupon from my hotel. Tàu lúc bốn giờ chỉ được nhắc đến."
+  },
+  {
+   "number": 69,
+   "part": 3,
+   "skill": "listenGraphic",
+   "stimulus": "c13",
+   "prompt": "Look at the graphic. Which tour will the man most likely join?",
+   "choices": [
+    "Ancient Coins",
+    "Modern Sculpture",
+    "Hidden Rooms",
+    "Portraits"
+   ],
+   "correct": 3,
+   "explanation": "Tour đầu đã đi, tour 11:15 kéo dài đến 12:15 thì trễ bữa trưa, tour 1:00 thì ông chưa về. Còn 2:30, xong lúc 3:15, vẫn kịp tàu."
+  },
+  {
+   "number": 70,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c13",
+   "prompt": "Why does the man most likely want some change?",
+   "choices": [
+    "To buy a souvenir",
+    "To use a locker",
+    "To pay for parking",
+    "To make a donation"
+   ],
+   "correct": 1,
+   "explanation": "Tủ cần đồng một đô, mà ông chỉ có tờ năm đô."
+  }
+ ]
+}

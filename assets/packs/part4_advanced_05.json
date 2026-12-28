@@ -1,0 +1,631 @@
+{
+ "id": "part4-advanced-05",
+ "title": "Part 4 · Bài nói · Bộ 5",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "t01",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Hello, Ms. Bergström. This is Raymond Cho from Keystone Recruiting. I've got some good news about the position at Halberd Logistics. They liked you very much, and they'd like to make you an offer. The salary's a little lower than the one we'd talked about. On the other hand, you'd be able to work from home three days a week, and they'd pay for the evening course that you mentioned. I know that you've got a second interview with another company on Thursday, so I've asked Halberd to wait until Friday for an answer. If you'd like to see the contract before then, I can send it over tonight. Just text me, because I'll be in meetings until six."
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Good evening, and welcome aboard the eighteen forty to Edinburgh. This train has nine coaches, but the platforms at Alder and Finley are short. If you're leaving us at either of those stations, please make your way to the front five coaches before we arrive. The quiet coach is coach B. That means no phone calls, and it also means no singing, as we learned last Saturday. The café's in the middle of the train. It's out of hot food tonight, I'm afraid, but there are sandwiches, cakes, and cold drinks. We're expecting to arrive on time at twenty-two fifty-five. If you see anything that doesn't look right, please tell a member of the crew. And do take a moment to find your ticket. We'll be coming through in about ten minutes."
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Rain doesn't read the forecast. That's why the Skerry jacket folds up small enough to fit in your pocket. It weighs less than an apple, and it'll keep you dry for six hours in the heaviest storm. We know, because we tested it on fishermen in the North Sea. We sent them fifty jackets and, as an extra, fifty of our new hats. They returned the jackets with some helpful comments. They kept the hats. Each Skerry is sewn from recycled sails, so no two look exactly the same. If yours ever lets in water, send it back, and we'll mend it, however old it is. You won't find Skerry in department stores. Order online, and we'll send you two sizes, so that you can keep the one that fits."
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "And finally, a book that I nearly didn't finish. Its title is The Salt Road, and it's six hundred pages long. The author, Nadine Okoro, used to drive trucks across the Sahara for a mining company, and this is her first novel. It tells the story of two sisters who inherit a truck and a very large debt. The first fifty pages are slow. Stay with it. By the end, I was reading under the table during a staff meeting. What I loved most was the humor, which turns up exactly when you least expect it. If you'd like to hear the author read from it herself, she'll be at the Kingsley Bookshop on Saturday at three. We've also got five signed copies to give away. Just call us in the next ten minutes."
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "This is Studio Four, where the Breakfast Show is filmed. Smaller than you expected, isn't it? Everybody says so. The kitchen over there is real, by the way. The water runs, and the oven works. The window isn't. What looks like the harbor behind the presenters is a screen, and that's why the sun always shines on the Breakfast Show. In a moment, two of you will get to sit on the sofa and read the news. I'll be looking for volunteers, so think about it while we watch a short film. Please don't touch the cameras. They've been set up for tomorrow morning, and moving one by a centimeter means an hour's work for someone. After this, we'll see the costume department, and then you'll be free to explore the shop."
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "You've reached the Passport Office in Wellford. Because of high demand before the summer, new passports are currently taking six weeks rather than three. If you're traveling within the next fourteen days, you can use our express service, but you'll have to come in person and show your ticket. Appointments for that are released every morning at eight on our Web site, and they go within minutes. For all other applications, please use the post. Don't send your old passport by ordinary mail. Use the registered service, so that it can be traced. We're often asked about photographs. They must be less than six months old, and you may not smile. To hear this message in another language, press the star key."
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Before you take your first calls this afternoon, here's something that isn't in the handbook. When people ring an insurance company, it's usually because something's gone wrong. Their kitchen's flooded, or someone's driven into their car. The form on your screen begins with the policy number. Don't start there. Ask them whether they're all right. It takes ten seconds, and you'll be amazed at the difference. We compared two teams last year. The one that asked first had shorter calls, not longer ones, because people who feel listened to explain things more clearly. Now, find yourself a partner. One of you's had a small fire in the garage. The other one's just picked up the phone. You've got five minutes, and then we'll change over."
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Welcome to the autumn open evening. You'll find all four courses on the sheet in your hand. I've got two pieces of news. First, the writing course is already full, but we're keeping a waiting list, because somebody always drops out. Second, the course on Tuesday will begin a week later than planned. Our teacher, Mr. Dunstan, is waiting for his new tools to arrive from Denmark. Everything else starts next week. If you're thinking of taking the baking course, do talk to Pauline at the table by the window. She's brought four kinds of bread with her, and there isn't much left. Fees can be paid today or at the first class. And if you're over sixty-five, you pay only half."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "course list",
+     "heading": "Evening Courses: Autumn",
+     "body": "Monday   Photography\nTuesday   Furniture repair\nWednesday   Creative writing\nThursday   Bread baking"
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Thanks for joining at such short notice. I've just come from the test lab. The new headphones sound wonderful, but they don't survive being dropped. In four out of ten cases, the hinge snaps. That's not something we can sell. The good news is that the lab's already suggested a steel pin instead of a plastic one. It'll add thirty cents to each pair, and I've agreed to it. It does mean, though, that we'll have to repeat the testing, and that'll take the whole of May. Everything after that moves back by a month. I've spoken to marketing, and they're not worried, because July's a better month for travelers anyway. Sam, please let the factory know about the new dates today. They'll need to plan their shifts."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "timeline",
+     "heading": "Project Schedule: New Headphones",
+     "body": "March   Final design\nApril   Testing\nMay   Production\nJune   Launch"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Good evening. As you know, the town has to save a hundred thousand dollars next year, and tonight we'd like your opinion on how to do it. The four suggestions are on the board. I'll be honest with you about my own view. I won't vote for anything that closes the library earlier. It's the only warm place that some of our older residents have. The biggest saving on the list would be the easiest to make, but after last summer, I think we all know what the streets would look like. So there's no perfect answer. You each have three green stickers. In the break, please put them beside the ideas that you could live with. We'll count them at nine and discuss the result."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "table",
+     "heading": "Town Budget: Proposed Savings",
+     "body": "Fewer flowers in the park   $25,000\nNo fireworks   $35,000\nShorter library hours   $40,000\nLess street cleaning   $60,000"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 71,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t01",
+   "prompt": "Why is the speaker calling?",
+   "choices": [
+    "To arrange a first interview",
+    "To request a résumé",
+    "To advertise an evening course",
+    "To pass on a job offer"
+   ],
+   "correct": 3,
+   "explanation": "They'd like to make you an offer. Khoá học buổi tối là một quyền lợi kèm theo."
+  },
+  {
+   "number": 72,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t01",
+   "prompt": "What disadvantage does the speaker mention?",
+   "choices": [
+    "The office is far away.",
+    "The hours are long.",
+    "The contract is short.",
+    "The pay is lower than expected."
+   ],
+   "correct": 3,
+   "explanation": "The salary's a little lower than the one we'd talked about."
+  },
+  {
+   "number": 73,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t01",
+   "prompt": "How should the listener contact the speaker?",
+   "choices": [
+    "By e-mail",
+    "By telephone",
+    "By text message",
+    "In person"
+   ],
+   "correct": 2,
+   "explanation": "Just text me, vì ông họp đến sáu giờ."
+  },
+  {
+   "number": 74,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t02",
+   "prompt": "Why must some passengers move to the front of the train?",
+   "choices": [
+    "Some platforms are short.",
+    "Some coaches will be removed.",
+    "The heating is broken at the back.",
+    "The café is located there."
+   ],
+   "correct": 0,
+   "explanation": "Sân ga Alder và Finley ngắn nên chỉ năm toa đầu mở cửa được."
+  },
+  {
+   "number": 75,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t02",
+   "prompt": "What does the speaker say about the café?",
+   "choices": [
+    "It is in the front coach.",
+    "It closes before Edinburgh.",
+    "It is reserved for groups.",
+    "It is not serving hot meals."
+   ],
+   "correct": 3,
+   "explanation": "It's out of hot food tonight. Quán ở giữa tàu."
+  },
+  {
+   "number": 76,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t02",
+   "prompt": "What will most likely happen in about ten minutes?",
+   "choices": [
+    "The train will stop at Alder.",
+    "Tickets will be checked.",
+    "The café will open.",
+    "A singer will perform."
+   ],
+   "correct": 1,
+   "explanation": "Nhắc khách tìm vé sẵn, We'll be coming through in about ten minutes."
+  },
+  {
+   "number": 77,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t03",
+   "prompt": "What is being advertised?",
+   "choices": [
+    "Fishing equipment",
+    "Waterproof clothing",
+    "Sailing lessons",
+    "Weather reports"
+   ],
+   "correct": 1,
+   "explanation": "Áo khoác giữ khô sáu tiếng trong bão. Ngư dân chỉ là người dùng thử."
+  },
+  {
+   "number": 78,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t03",
+   "prompt": "What does the speaker imply when she says, \"They kept the hats\"?",
+   "choices": [
+    "Some items were lost at sea.",
+    "The jackets did not fit.",
+    "The test took longer than planned.",
+    "The hats were well liked."
+   ],
+   "correct": 3,
+   "explanation": "Áo thì trả lại, mũ thì giữ luôn vì quá thích."
+  },
+  {
+   "number": 79,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t03",
+   "prompt": "What does the company promise to do?",
+   "choices": [
+    "Repair faulty items",
+    "Deliver within a day",
+    "Match any price",
+    "Open more stores"
+   ],
+   "correct": 0,
+   "explanation": "If yours ever lets in water, send it back, and we'll mend it."
+  },
+  {
+   "number": 80,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t04",
+   "prompt": "What did Ms. Okoro do before she became a novelist?",
+   "choices": [
+    "She hosted a radio show.",
+    "She owned a bookshop.",
+    "She drove trucks.",
+    "She taught history."
+   ],
+   "correct": 2,
+   "explanation": "Used to drive trucks across the Sahara."
+  },
+  {
+   "number": 81,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t04",
+   "prompt": "What does the speaker mean when he says, \"Stay with it\"?",
+   "choices": [
+    "The book is difficult to find.",
+    "The book becomes more interesting.",
+    "The listeners should not change the station.",
+    "The listeners should remember a title."
+   ],
+   "correct": 1,
+   "explanation": "Năm mươi trang đầu chậm, nhưng về cuối ông đọc lén cả trong giờ họp."
+  },
+  {
+   "number": 82,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t04",
+   "prompt": "How can listeners receive a free book?",
+   "choices": [
+    "By attending a reading",
+    "By writing a review",
+    "By making a phone call",
+    "By visiting a Web site"
+   ],
+   "correct": 2,
+   "explanation": "Just call us in the next ten minutes."
+  },
+  {
+   "number": 83,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t05",
+   "prompt": "Who most likely are the listeners?",
+   "choices": [
+    "Visitors on a tour",
+    "News presenters",
+    "Camera operators",
+    "Applicants for a job"
+   ],
+   "correct": 0,
+   "explanation": "Đi hết phòng quay, xưởng phục trang rồi đến cửa hàng: khách tham quan."
+  },
+  {
+   "number": 84,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t05",
+   "prompt": "What is suggested about the window in the studio?",
+   "choices": [
+    "It was damaged by the sun.",
+    "It is a screen.",
+    "It cannot be opened.",
+    "It is above the kitchen."
+   ],
+   "correct": 1,
+   "explanation": "The window isn't (real). What looks like the harbor is a screen."
+  },
+  {
+   "number": 85,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t05",
+   "prompt": "What are the listeners asked not to do?",
+   "choices": [
+    "Move some equipment",
+    "Sit on a sofa",
+    "Leave the group",
+    "Use the kitchen"
+   ],
+   "correct": 0,
+   "explanation": "Please don't touch the cameras."
+  },
+  {
+   "number": 86,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t06",
+   "prompt": "What does the message say about new passports?",
+   "choices": [
+    "They have become more expensive.",
+    "They are taking longer than usual.",
+    "They can only be ordered online.",
+    "They are valid for a shorter time."
+   ],
+   "correct": 1,
+   "explanation": "Sáu tuần thay vì ba tuần."
+  },
+  {
+   "number": 87,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t06",
+   "prompt": "What must people who use the express service bring?",
+   "choices": [
+    "Proof of travel",
+    "A letter from an employer",
+    "A registered envelope",
+    "A copy of the message"
+   ],
+   "correct": 0,
+   "explanation": "Come in person and show your ticket."
+  },
+  {
+   "number": 88,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t06",
+   "prompt": "According to the speaker, how should an old passport be sent?",
+   "choices": [
+    "By ordinary mail in a large envelope",
+    "By courier before eight o'clock",
+    "By a friend who lives near the office",
+    "By a service that can be tracked"
+   ],
+   "correct": 3,
+   "explanation": "Use the registered service, so that it can be traced: traced được nói thành tracked."
+  },
+  {
+   "number": 89,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t07",
+   "prompt": "Who most likely are the listeners?",
+   "choices": [
+    "Drivers who have had an accident",
+    "New insurance company employees",
+    "Workers at a repair garage",
+    "Customers who have a complaint"
+   ],
+   "correct": 1,
+   "explanation": "Your first calls, the handbook, ring an insurance company: nhân viên tổng đài mới."
+  },
+  {
+   "number": 90,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t07",
+   "prompt": "What did the company learn by comparing two teams?",
+   "choices": [
+    "Longer calls are more useful.",
+    "Forms contain too many questions.",
+    "Showing concern saves time.",
+    "Experienced workers are faster."
+   ],
+   "correct": 2,
+   "explanation": "Nhóm hỏi thăm trước có cuộc gọi ngắn hơn."
+  },
+  {
+   "number": 91,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t07",
+   "prompt": "What will the listeners do next?",
+   "choices": [
+    "Practice a conversation",
+    "Fill out a form",
+    "Answer real calls",
+    "Read a handbook"
+   ],
+   "correct": 0,
+   "explanation": "Bắt cặp, một người đóng vai khách bị cháy ga-ra. Gọi thật là buổi chiều."
+  },
+  {
+   "number": 92,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t08",
+   "prompt": "What does the speaker say about the writing course?",
+   "choices": [
+    "It has been canceled.",
+    "No places are available right now.",
+    "It has a new teacher.",
+    "It costs more than the others."
+   ],
+   "correct": 1,
+   "explanation": "Already full, chỉ còn danh sách chờ."
+  },
+  {
+   "number": 93,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t08",
+   "prompt": "Look at the graphic. Which course will start later than planned?",
+   "choices": [
+    "Photography",
+    "Furniture repair",
+    "Creative writing",
+    "Bread baking"
+   ],
+   "correct": 1,
+   "explanation": "The course on Tuesday: tra bảng là Furniture repair."
+  },
+  {
+   "number": 94,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t08",
+   "prompt": "Why does the speaker say, \"there isn't much left\"?",
+   "choices": [
+    "To encourage the listeners to hurry",
+    "To apologize for a small room",
+    "To ask someone to buy more bread",
+    "To explain why a fee was raised"
+   ],
+   "correct": 0,
+   "explanation": "Bánh mì mời thử sắp hết, ai muốn thì ra bàn cô Pauline ngay."
+  },
+  {
+   "number": 95,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t09",
+   "prompt": "What is the problem with the headphones?",
+   "choices": [
+    "They are uncomfortable.",
+    "They are too heavy.",
+    "They break too easily.",
+    "They sound unclear."
+   ],
+   "correct": 2,
+   "explanation": "They don't survive being dropped, bản lề gãy. Âm thanh thì tuyệt vời."
+  },
+  {
+   "number": 96,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t09",
+   "prompt": "Look at the graphic. When will production now take place?",
+   "choices": [
+    "In April",
+    "In May",
+    "In June",
+    "In July"
+   ],
+   "correct": 2,
+   "explanation": "Lịch cũ sản xuất tháng Năm, nay thử lại suốt tháng Năm nên mọi thứ lùi một tháng: tháng Sáu."
+  },
+  {
+   "number": 97,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t09",
+   "prompt": "What is Sam asked to do?",
+   "choices": [
+    "Repeat a test",
+    "Design an advertisement",
+    "Order some plastic pins",
+    "Notify a factory"
+   ],
+   "correct": 3,
+   "explanation": "Please let the factory know about the new dates today."
+  },
+  {
+   "number": 98,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t10",
+   "prompt": "What is the purpose of the meeting?",
+   "choices": [
+    "To announce a new tax",
+    "To elect a council member",
+    "To open a library",
+    "To hear residents' opinions"
+   ],
+   "correct": 3,
+   "explanation": "Tonight we'd like your opinion on how to do it."
+  },
+  {
+   "number": 99,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t10",
+   "prompt": "Look at the graphic. How much would be saved by the idea that the speaker refuses to support?",
+   "choices": [
+    "$25,000",
+    "$35,000",
+    "$40,000",
+    "$60,000"
+   ],
+   "correct": 2,
+   "explanation": "I won't vote for anything that closes the library earlier: giảm giờ thư viện, 40.000 đô."
+  },
+  {
+   "number": 100,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t10",
+   "prompt": "What will the listeners do during the break?",
+   "choices": [
+    "Indicate their preferences",
+    "Clean a room",
+    "Sign a letter",
+    "Count some stickers"
+   ],
+   "correct": 0,
+   "explanation": "Dán sticker xanh cạnh ý mình chấp nhận được. Đếm là việc của ban tổ chức."
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "id": "part5-advanced-05",
+ "title": "Part 5 nâng cao · Bộ 5",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "questions": [
+  {
+   "number": 101,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The mayor will ------- over the opening ceremony of the new concert hall.",
+   "choices": [
+    "preside",
+    "persist",
+    "provide",
+    "precede"
+   ],
+   "correct": 0,
+   "explanation": "Preside over: chủ trì. Precede là đi trước, không cần giới từ."
+  },
+  {
+   "number": 102,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- the museum is popular with tourists, local residents rarely visit it.",
+   "choices": [
+    "Despite",
+    "Because of",
+    "While",
+    "So that"
+   ],
+   "correct": 2,
+   "explanation": "While ở đây nghĩa là tuy, đối chiếu hai vế. Despite và Because of không đi với mệnh đề."
+  },
+  {
+   "number": 103,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The factory has become ------- dependent on imported parts.",
+   "choices": [
+    "increasing",
+    "increasingly",
+    "increased",
+    "increase"
+   ],
+   "correct": 1,
+   "explanation": "Bổ nghĩa cho tính từ dependent nên cần trạng từ."
+  },
+  {
+   "number": 104,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The software allows managers to ------- the progress of several projects at once.",
+   "choices": [
+    "remark",
+    "witness",
+    "monitor",
+    "overhear"
+   ],
+   "correct": 2,
+   "explanation": "Monitor progress: theo dõi tiến độ. Witness là tận mắt chứng kiến một sự việc."
+  },
+  {
+   "number": 105,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "By next June, Ms. Olsen ------- the branch for ten years.",
+   "choices": [
+    "has managed",
+    "manages",
+    "will have managed",
+    "had managed"
+   ],
+   "correct": 2,
+   "explanation": "By + mốc tương lai kèm for ten years: tương lai hoàn thành."
+  },
+  {
+   "number": 106,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The new policy was introduced ------- response to complaints from customers.",
+   "choices": [
+    "on",
+    "in",
+    "by",
+    "with"
+   ],
+   "correct": 1,
+   "explanation": "Cụm cố định: in response to."
+  },
+  {
+   "number": 107,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The guest speaker was unable to attend owing to ------- circumstances.",
+   "choices": [
+    "uninformed",
+    "unforeseen",
+    "unfinished",
+    "unspoken"
+   ],
+   "correct": 1,
+   "explanation": "Unforeseen circumstances: việc ngoài dự tính. Uninformed tả người thiếu thông tin."
+  },
+  {
+   "number": 108,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "The prize will be given to ------- submits the best design.",
+   "choices": [
+    "whomever",
+    "anyone",
+    "whoever",
+    "who"
+   ],
+   "correct": 2,
+   "explanation": "Từ cần điền là chủ ngữ của submits nên dùng whoever, dù đứng sau to. Anyone thì phải có thêm who."
+  },
+  {
+   "number": 109,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The ------- between the two airlines came to an end last year.",
+   "choices": [
+    "partner",
+    "partnership",
+    "partnered",
+    "partnering"
+   ],
+   "correct": 1,
+   "explanation": "Cần danh từ chỉ quan hệ hợp tác. Partner là người hoặc công ty đối tác, không đi với between."
+  },
+  {
+   "number": 110,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The bank has decided to ------- its fees for customers under the age of eighteen.",
+   "choices": [
+    "wave",
+    "resign",
+    "forgive",
+    "waive"
+   ],
+   "correct": 3,
+   "explanation": "Waive a fee: miễn phí. Wave là vẫy tay, đồng âm. Forgive đi với người hoặc khoản nợ."
+  },
+  {
+   "number": 111,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "While the elevator -------, visitors should use the stairs beside the café.",
+   "choices": [
+    "is repairing",
+    "has repaired",
+    "repairs",
+    "is being repaired"
+   ],
+   "correct": 3,
+   "explanation": "Thang máy đang được sửa: bị động tiếp diễn."
+  },
+  {
+   "number": 112,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "Your order will be shipped ------- payment has been received.",
+   "choices": [
+    "during",
+    "once",
+    "despite",
+    "soon"
+   ],
+   "correct": 1,
+   "explanation": "Once + mệnh đề: ngay khi. Soon là trạng từ, phải là as soon as mới nối được mệnh đề."
+  },
+  {
+   "number": 113,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The bridge was designed to ------- strong winds and heavy traffic.",
+   "choices": [
+    "withhold",
+    "withdraw",
+    "understand",
+    "withstand"
+   ],
+   "correct": 3,
+   "explanation": "Withstand: chịu được. Withhold là giữ lại, withdraw là rút, chỉ giống mặt chữ."
+  },
+  {
+   "number": 114,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The bookshop is located directly ------- the main entrance of the train station.",
+   "choices": [
+    "opposite",
+    "toward",
+    "between",
+    "along"
+   ],
+   "correct": 0,
+   "explanation": "Đối diện: opposite, không cần thêm to. Between cần hai địa điểm."
+  },
+  {
+   "number": 115,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The architect presented several ------- solutions to the parking problem.",
+   "choices": [
+    "creatively",
+    "creation",
+    "creativity",
+    "creative"
+   ],
+   "correct": 3,
+   "explanation": "Đứng trước danh từ solutions nên cần tính từ."
+  },
+  {
+   "number": 116,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The results of the survey will remain ------- until the report is published.",
+   "choices": [
+    "confidential",
+    "confident",
+    "considerate",
+    "reluctant"
+   ],
+   "correct": 0,
+   "explanation": "Remain confidential: được giữ kín. Confident là tự tin, bẫy vì chỉ khác phần đuôi."
+  },
+  {
+   "number": 117,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "All employees were asked ------- their computers before leaving the building.",
+   "choices": [
+    "turn off",
+    "to turn off",
+    "turned off",
+    "turning off"
+   ],
+   "correct": 1,
+   "explanation": "Be asked to do something: được yêu cầu làm gì."
+  },
+  {
+   "number": 118,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "Fuel prices have risen sharply; -------, delivery charges will increase next month.",
+   "choices": [
+    "consequently",
+    "nevertheless",
+    "otherwise",
+    "similarly"
+   ],
+   "correct": 0,
+   "explanation": "Giá nhiên liệu tăng dẫn đến phí giao hàng tăng: quan hệ kết quả."
+  },
+  {
+   "number": 119,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Passengers with connecting flights should allow ------- time for security checks.",
+   "choices": [
+    "ample",
+    "vast",
+    "plural",
+    "heavy"
+   ],
+   "correct": 0,
+   "explanation": "Ample time: dư dả thời gian. Vast tả không gian hoặc số lượng rất lớn, không đi với time ở đây."
+  },
+  {
+   "number": 120,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "------- to popular belief, the tower was not built by the Romans.",
+   "choices": [
+    "Opposite",
+    "Against",
+    "Contrary",
+    "Unlike"
+   ],
+   "correct": 2,
+   "explanation": "Cụm cố định: contrary to popular belief, trái với điều nhiều người nghĩ. Against và unlike không đi với to."
+  },
+  {
+   "number": 121,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "We were ------- by the number of applications that we received for the post.",
+   "choices": [
+    "overwhelming",
+    "overwhelm",
+    "overwhelmingly",
+    "overwhelmed"
+   ],
+   "correct": 3,
+   "explanation": "Chúng tôi bị choáng ngợp nên dùng quá khứ phân từ, có by theo sau."
+  },
+  {
+   "number": 122,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "Mr. Lund's remarks were shorter than ------- of the other speakers.",
+   "choices": [
+    "them",
+    "they",
+    "which",
+    "those"
+   ],
+   "correct": 3,
+   "explanation": "Those thay cho remarks để khỏi lặp lại. Them và they không có of theo sau."
+  },
+  {
+   "number": 123,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Donations to the museum have declined ------- since the tax rules were changed.",
+   "choices": [
+    "loudly",
+    "strictly",
+    "sharply",
+    "closely"
+   ],
+   "correct": 2,
+   "explanation": "Decline sharply: giảm mạnh. Ba từ kia không tả mức độ tăng giảm."
+  },
+  {
+   "number": 124,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "It is essential that every visitor ------- a badge while in the laboratory.",
+   "choices": [
+    "wears",
+    "wear",
+    "wore",
+    "is wearing"
+   ],
+   "correct": 1,
+   "explanation": "Sau It is essential that dùng động từ nguyên mẫu (thể giả định), không thêm s."
+  },
+  {
+   "number": 125,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The committee found the proposal ------- interesting and practical.",
+   "choices": [
+    "both",
+    "either",
+    "neither",
+    "whether"
+   ],
+   "correct": 0,
+   "explanation": "Cặp cố định: both A and B. Either đi với or, neither đi với nor."
+  },
+  {
+   "number": 126,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "After a long discussion, the board ------- to increase the training budget.",
+   "choices": [
+    "voted",
+    "admitted",
+    "suggested",
+    "considered"
+   ],
+   "correct": 0,
+   "explanation": "Chỉ vote đi với to + động từ nguyên mẫu. Admit, suggest và consider đi với V-ing."
+  },
+  {
+   "number": 127,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The new manager is highly ------- of her team's ideas.",
+   "choices": [
+    "supporting",
+    "support",
+    "supporter",
+    "supportive"
+   ],
+   "correct": 3,
+   "explanation": "Be supportive of: ủng hộ. Highly cần một tính từ theo sau."
+  },
+  {
+   "number": 128,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "Only after the tests had been repeated ------- the results.",
+   "choices": [
+    "the team published",
+    "the team did publish",
+    "did the team publish",
+    "published the team"
+   ],
+   "correct": 2,
+   "explanation": "Only after ... đứng đầu câu thì vế chính phải đảo trợ động từ lên trước chủ ngữ."
+  },
+  {
+   "number": 129,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The apartment comes with a parking space ------- no extra cost.",
+   "choices": [
+    "in",
+    "at",
+    "by",
+    "on"
+   ],
+   "correct": 1,
+   "explanation": "Cụm cố định: at no extra cost."
+  },
+  {
+   "number": 130,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The shop will stay open late in December ------- customers can finish their holiday shopping.",
+   "choices": [
+    "in order to",
+    "as a result of",
+    "so that",
+    "due to"
+   ],
+   "correct": 2,
+   "explanation": "Phía sau là mệnh đề có can, chỉ mục đích. In order to đi với động từ, hai cụm còn lại đi với danh từ."
+  }
+ ]
+}

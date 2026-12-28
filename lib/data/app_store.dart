@@ -89,27 +89,18 @@ class AppStore extends ChangeNotifier {
   static const _kTest = 'test';
 
   /// The packs that make up each bundled test, in the order they are listed.
-  static const bundled = [
-    [
-      'part5_advanced_01',
-      'part6_advanced_01',
-      'part7_single_01',
-      'part7_multi_01',
-      'part1_advanced_01',
-      'part2_advanced_01',
-      'part3_advanced_01',
-      'part4_advanced_01',
-    ],
-    [
-      'part5_advanced_02',
-      'part6_advanced_02',
-      'part7_single_02',
-      'part7_multi_02',
-      'part1_advanced_02',
-      'part2_advanced_02',
-      'part3_advanced_02',
-      'part4_advanced_02',
-    ],
+  static final bundled = [
+    for (final test in ['01', '02', '03', '04', '05'])
+      [
+        'part5_advanced_$test',
+        'part6_advanced_$test',
+        'part7_single_$test',
+        'part7_multi_$test',
+        'part1_advanced_$test',
+        'part2_advanced_$test',
+        'part3_advanced_$test',
+        'part4_advanced_$test',
+      ],
   ];
 
   final SharedPreferences _prefs;

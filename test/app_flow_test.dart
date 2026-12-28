@@ -584,7 +584,7 @@ void main() {
     tester,
   ) async {
     final store = await open(tester);
-    final [one, two] = store.tests;
+    final [one, two, ...] = store.tests;
     expect(find.text(one.full.title), findsOneWidget);
     await tester.scrollUntilVisible(find.text('Đề 2'), 200);
     await tester.tap(find.text('Đề 2'));

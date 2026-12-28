@@ -1,0 +1,290 @@
+{
+ "id": "part6-advanced-03",
+ "title": "Part 6 nâng cao · Bộ 3",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p6a",
+   "passages": [
+    {
+     "kind": "memo",
+     "heading": "Quiet rooms",
+     "body": "To: All Employees\nFrom: Beatriz Salgado, Facilities\nDate: August 3\n\nTwo former storage rooms on the second floor have been turned into quiet rooms. They are intended for work that requires concentration, such as writing or checking figures, and ___(131)___ for up to two hours at a time.\n\nReservations can be made on the company calendar. ___(132)___. If you finish early, please cancel the remaining time so that a colleague can use the room.\n\nTelephone calls and meetings are not permitted in either room, ___(133)___ brief. The small booths beside the elevators are available for that ___(134)___."
+    }
+   ]
+  },
+  {
+   "id": "p6b",
+   "passages": [
+    {
+     "kind": "advertisement",
+     "heading": "Harbor Street Cinema: Rent a Screen",
+     "body": "Planning a birthday or a company celebration? Harbor Street Cinema now rents out its smallest theater for private events. The room ___(135)___ forty guests in comfortable armchairs, and the screen can show anything from a classic film to your own home videos.\n\nThe basic price covers three hours and a member of staff ___(136)___ the equipment. ___(137)___. Popcorn and soft drinks can be added for $6 per person.\n\nWeekend dates fill up quickly, so we recommend booking at least a month ahead. If you stop by on a weekday morning, one of our managers ___(138)___ you around."
+    }
+   ]
+  },
+  {
+   "id": "p6c",
+   "passages": [
+    {
+     "kind": "instructions",
+     "heading": "Caring for Your Oak Table",
+     "body": "Thank you for choosing a Brandvold oak table. ___(139)___ proper care, it will remain in your family for generations.\n\nWipe the surface with a soft, damp cloth and dry it immediately. ___(140)___ cleaning products that contain alcohol, as these can remove the protective finish. Always place a mat under hot dishes.\n\nBecause oak is a natural material, it reacts to changes in the air. In a heated room, small gaps may appear between the boards. ___(141)___. They usually close again in the spring.\n\nWe suggest oiling the table once a year. Apply a thin layer, wait for ten minutes, and wipe away ___(142)___ has not been absorbed."
+    }
+   ]
+  },
+  {
+   "id": "p6d",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Your journey on January 15",
+     "body": "To: Adaeze Obi\nFrom: Summit Rail Customer Relations\nDate: January 22\nSubject: Your journey on January 15\n\nDear Ms. Obi,\n\nWe were sorry to hear about your journey from Carrick to Dunmore. Our records show that the train left on time but was held outside Dunmore for seventy minutes ___(143)___ a signal failure.\n\nPassengers who are delayed by more than an hour are ___(144)___ to a refund of half the fare. We have sent $31 to the card that you used for your booking. ___(145)___.\n\nYou also mentioned that no announcements were made on board. This should not have happened, and we ___(146)___ the matter with the crew. Thank you for bringing it to our attention.\n\nSincerely,\nEdmund Rask"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 131,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "may be reserved",
+    "may reserve",
+    "reserving",
+    "had been reserved"
+   ],
+   "correct": 0,
+   "explanation": "They là hai căn phòng, tức là được đặt nên cần bị động. Phòng đang dùng được nên không lùi về quá khứ hoàn thành."
+  },
+  {
+   "number": 132,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "The old storage rooms will be cleared out next month",
+    "Each of the calls lasted no longer than five minutes",
+    "The calendar for next year has not been printed yet",
+    "No one may hold more than one booking at a time"
+   ],
+   "correct": 3,
+   "explanation": "Câu trước nói về đặt phòng, câu chèn thêm quy định đặt phòng. Phòng kho thì đã sửa xong rồi."
+  },
+  {
+   "number": 133,
+   "part": 6,
+   "skill": "grammarConjunction",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "despite",
+    "whatever",
+    "however",
+    "so"
+   ],
+   "correct": 2,
+   "explanation": "However + tính từ: dù ngắn đến đâu. Despite cần danh từ, còn whatever đi với danh từ hoặc mệnh đề."
+  },
+  {
+   "number": 134,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "purpose",
+    "reason",
+    "cause",
+    "result"
+   ],
+   "correct": 0,
+   "explanation": "Available for that purpose: dùng cho mục đích đó, tức gọi điện và họp. For that reason nghĩa là vì lý do đó."
+  },
+  {
+   "number": 135,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "sits",
+    "seats",
+    "fills",
+    "settles"
+   ],
+   "correct": 1,
+   "explanation": "Seat làm ngoại động từ: có đủ chỗ ngồi cho. Sit không đi với tân ngữ chỉ số khách."
+  },
+  {
+   "number": 136,
+   "part": 6,
+   "skill": "grammarWordForm",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "operates",
+    "operated",
+    "operate",
+    "to operate"
+   ],
+   "correct": 3,
+   "explanation": "Covers đã là động từ chính. A member of staff to operate: một nhân viên để vận hành máy."
+  },
+  {
+   "number": 137,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "The theater was closed for repairs last winter",
+    "You are welcome to bring your own cake as well",
+    "Tickets for tonight's film are sold at the door",
+    "Our armchairs can be delivered to your home"
+   ],
+   "correct": 1,
+   "explanation": "Câu sau nói về bỏng ngô và nước uống mua thêm, nên câu chèn cùng chủ đề đồ ăn trong tiệc."
+  },
+  {
+   "number": 138,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "would have gladly shown",
+    "gladly showed",
+    "will gladly show",
+    "is gladly shown"
+   ],
+   "correct": 2,
+   "explanation": "If you stop by là điều kiện loại một, vế chính dùng will. Quản lý là người dẫn đi xem nên dùng chủ động."
+  },
+  {
+   "number": 139,
+   "part": 6,
+   "skill": "grammarPreposition",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "By",
+    "With",
+    "Despite",
+    "Toward"
+   ],
+   "correct": 1,
+   "explanation": "With proper care: nếu được chăm sóc đúng cách. By cần V-ing, ví dụ by caring."
+  },
+  {
+   "number": 140,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "Refuse",
+    "Prevent",
+    "Deny",
+    "Avoid"
+   ],
+   "correct": 3,
+   "explanation": "Avoid + danh từ: tránh dùng. Refuse là từ chối điều được mời, prevent là ngăn một sự việc xảy ra."
+  },
+  {
+   "number": 141,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "The gaps must be filled by a professional at once",
+    "This is normal and should not worry you",
+    "Oak is also used to make floors and doors",
+    "The table was delivered in several boxes"
+   ],
+   "correct": 1,
+   "explanation": "This là việc xuất hiện khe hở, they ở câu sau là các khe đó. Khe tự khép lại nên không cần thợ trám."
+  },
+  {
+   "number": 142,
+   "part": 6,
+   "skill": "grammarPronoun",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "which",
+    "that",
+    "whatever",
+    "anything"
+   ],
+   "correct": 2,
+   "explanation": "Whatever vừa là tân ngữ của wipe away vừa là chủ ngữ của has not been absorbed. Anything thì phải có thêm that."
+  },
+  {
+   "number": 143,
+   "part": 6,
+   "skill": "grammarConjunction",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "because",
+    "in case of",
+    "in addition to",
+    "because of"
+   ],
+   "correct": 3,
+   "explanation": "A signal failure là cụm danh từ, nên loại because. In case of nghĩa là phòng khi, chỉ việc chưa xảy ra."
+  },
+  {
+   "number": 144,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "entitled",
+    "allowed",
+    "deserved",
+    "authorized"
+   ],
+   "correct": 0,
+   "explanation": "Be entitled to + danh từ: có quyền được hưởng. Allowed và authorized đi với to + động từ."
+  },
+  {
+   "number": 145,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "It should appear in your account within five days",
+    "Please tell us which card you would like to use",
+    "Your train is expected to depart at 9:15",
+    "Unfortunately, no refund can be given for delays"
+   ],
+   "correct": 0,
+   "explanation": "It là khoản 31 đô vừa chuyển. Tiền đã gửi vào thẻ dùng lúc đặt vé nên không cần hỏi thẻ nào."
+  },
+  {
+   "number": 146,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "were raised",
+    "will have been raised",
+    "have raised",
+    "raising"
+   ],
+   "correct": 2,
+   "explanation": "Có tân ngữ the matter nên cần chủ động, và việc đã làm xong tính đến lúc viết thư. Raise a matter with: nêu vấn đề với ai."
+  }
+ ]
+}

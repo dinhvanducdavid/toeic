@@ -1,0 +1,428 @@
+{
+ "id": "part5-advanced-03",
+ "title": "Part 5 nâng cao · Bộ 3",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "questions": [
+  {
+   "number": 101,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Ferry service to the island has been ------- until further notice because of high winds.",
+   "choices": [
+    "expired",
+    "suspended",
+    "prevented",
+    "resigned"
+   ],
+   "correct": 1,
+   "explanation": "Suspend a service: tạm ngừng. Cụm until further notice (cho đến khi có thông báo mới) cho thấy chỉ là tạm thời."
+  },
+  {
+   "number": 102,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The ------- route would cut the journey between the two cities by twenty minutes.",
+   "choices": [
+    "proposing",
+    "proposed",
+    "proposal",
+    "proposes"
+   ],
+   "correct": 1,
+   "explanation": "Tuyến đường được đề xuất nên dùng quá khứ phân từ làm tính từ. Would cho thấy tuyến này chưa có."
+  },
+  {
+   "number": 103,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- having worked abroad for a decade, Mr. Ono is not comfortable speaking English.",
+   "choices": [
+    "Despite",
+    "Although",
+    "Because",
+    "Even"
+   ],
+   "correct": 0,
+   "explanation": "Having worked là danh động từ nên cần giới từ. Although phải có chủ ngữ và động từ chia thì theo sau."
+  },
+  {
+   "number": 104,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "By the time the inspectors arrived, the staff ------- the entire kitchen.",
+   "choices": [
+    "has cleaned",
+    "will have cleaned",
+    "cleans",
+    "had cleaned"
+   ],
+   "correct": 3,
+   "explanation": "By the time + quá khứ đơn: việc xong trước đó dùng quá khứ hoàn thành."
+  },
+  {
+   "number": 105,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The company has earned a ------- for responding to complaints within the hour.",
+   "choices": [
+    "popularity",
+    "reputation",
+    "publicity",
+    "regard"
+   ],
+   "correct": 1,
+   "explanation": "Earn a reputation for something: có tiếng về điều gì. Popularity đi với among hoặc with."
+  },
+  {
+   "number": 106,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "Production is running two weeks ------- schedule because of a shortage of parts.",
+   "choices": [
+    "below",
+    "after",
+    "behind",
+    "under"
+   ],
+   "correct": 2,
+   "explanation": "Cụm cố định: behind schedule, trái nghĩa với ahead of schedule."
+  },
+  {
+   "number": 107,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "The two printers look alike, but one is considerably faster than -------.",
+   "choices": [
+    "another",
+    "others",
+    "each other",
+    "the other"
+   ],
+   "correct": 3,
+   "explanation": "Chỉ có hai chiếc, nên chiếc còn lại là the other. Another dùng khi còn từ hai cái trở lên."
+  },
+  {
+   "number": 108,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Please ------- from using mobile phones while the recording is in progress.",
+   "choices": [
+    "avoid",
+    "resist",
+    "refrain",
+    "restrict"
+   ],
+   "correct": 2,
+   "explanation": "Chỉ refrain đi với from + V-ing. Avoid và resist đi thẳng với V-ing, không có from."
+  },
+  {
+   "number": 109,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "Keep your receipt ------- you need to return the item.",
+   "choices": [
+    "in spite of",
+    "so as to",
+    "in case",
+    "rather than"
+   ],
+   "correct": 2,
+   "explanation": "In case + mệnh đề: phòng khi. In spite of đi với danh từ, so as to đi với động từ nguyên mẫu."
+  },
+  {
+   "number": 110,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "Ms. Sato's ------- in the negotiations was crucial to their success.",
+   "choices": [
+    "involved",
+    "involvement",
+    "involve",
+    "involving"
+   ],
+   "correct": 1,
+   "explanation": "Sau sở hữu cách cần danh từ làm chủ ngữ của was."
+  },
+  {
+   "number": 111,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Any changes to the itinerary will be ------- to all participants by e-mail.",
+   "choices": [
+    "informed",
+    "communicated",
+    "notified",
+    "advised"
+   ],
+   "correct": 1,
+   "explanation": "Communicate something to someone. Ba từ kia lấy người làm tân ngữ: inform someone of something."
+  },
+  {
+   "number": 112,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "The documents ------- by the legal department are now ready to be signed.",
+   "choices": [
+    "were reviewed",
+    "have reviewed",
+    "reviewed",
+    "reviewing"
+   ],
+   "correct": 2,
+   "explanation": "Động từ chính là are nên chỗ trống là mệnh đề quan hệ rút gọn dạng bị động: (which were) reviewed. Were reviewed sẽ thành hai động từ chính."
+  },
+  {
+   "number": 113,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The seminar was canceled not because enrollment was low ------- because the speaker was ill.",
+   "choices": [
+    "or",
+    "and",
+    "so",
+    "but"
+   ],
+   "correct": 3,
+   "explanation": "Cấu trúc not A but B: không phải vì A mà vì B."
+  },
+  {
+   "number": 114,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "------- request, the hotel will provide a crib at no additional charge.",
+   "choices": [
+    "Upon",
+    "Over",
+    "Through",
+    "Among"
+   ],
+   "correct": 0,
+   "explanation": "Cụm cố định: upon request, khi có yêu cầu."
+  },
+  {
+   "number": 115,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Demand for electric bicycles has grown ------- over the past two years.",
+   "choices": [
+    "tightly",
+    "firmly",
+    "steadily",
+    "densely"
+   ],
+   "correct": 2,
+   "explanation": "Grow steadily: tăng đều đặn. Firmly và tightly tả độ chắc, densely tả mật độ."
+  },
+  {
+   "number": 116,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "As a ------- of the award, Mr. Bielak will be invited to a ceremony in Geneva.",
+   "choices": [
+    "receipt",
+    "receiving",
+    "reception",
+    "recipient"
+   ],
+   "correct": 3,
+   "explanation": "Cần danh từ chỉ người: người nhận. Receipt là hoá đơn, reception là buổi tiếp đón hoặc quầy lễ tân."
+  },
+  {
+   "number": 117,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "------- who arrives after the doors have closed will be asked to wait in the lobby.",
+   "choices": [
+    "Anyone",
+    "Those",
+    "Whoever",
+    "They"
+   ],
+   "correct": 0,
+   "explanation": "Arrives số ít nên loại Those. Whoever đã gồm sẵn nghĩa anyone who, không đứng trước who nữa."
+  },
+  {
+   "number": 118,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The wording of the contract seems clear; -------, the two sides have interpreted it differently.",
+   "choices": [
+    "nevertheless",
+    "otherwise",
+    "therefore",
+    "moreover"
+   ],
+   "correct": 0,
+   "explanation": "Rõ ràng mà vẫn hiểu khác nhau: quan hệ tương phản. Therefore chỉ kết quả, moreover là bổ sung cùng chiều."
+  },
+  {
+   "number": 119,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "If the supplier ------- us sooner, we could have found another source.",
+   "choices": [
+    "notified",
+    "would notify",
+    "has notified",
+    "had notified"
+   ],
+   "correct": 3,
+   "explanation": "Vế chính could have found là câu điều kiện loại ba, nên vế if dùng quá khứ hoàn thành."
+  },
+  {
+   "number": 120,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The hotel is ------- located between the airport and the business district.",
+   "choices": [
+    "conveniently",
+    "eventually",
+    "mutually",
+    "respectively"
+   ],
+   "correct": 0,
+   "explanation": "Conveniently located: ở vị trí thuận tiện. Respectively là lần lượt theo thứ tự, cần hai danh sách tương ứng."
+  },
+  {
+   "number": 121,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The results of the latest trial are consistent ------- those of earlier studies.",
+   "choices": [
+    "to",
+    "for",
+    "as",
+    "with"
+   ],
+   "correct": 3,
+   "explanation": "Cụm cố định: consistent with, nhất quán với."
+  },
+  {
+   "number": 122,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The assembly instructions must be followed ------- to prevent damage to the device.",
+   "choices": [
+    "precise",
+    "precision",
+    "preciseness",
+    "precisely"
+   ],
+   "correct": 3,
+   "explanation": "Bổ nghĩa cho động từ bị động be followed nên cần trạng từ."
+  },
+  {
+   "number": 123,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- you register online or in person, the fee is the same.",
+   "choices": [
+    "Either",
+    "Whether",
+    "If",
+    "Neither"
+   ],
+   "correct": 1,
+   "explanation": "Whether A or B, + mệnh đề: dù A hay B. Either ... or không nối được một mệnh đề phụ với mệnh đề chính."
+  },
+  {
+   "number": 124,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Applicants for the position must have a thorough ------- of current safety regulations.",
+   "choices": [
+    "grasp",
+    "grip",
+    "catch",
+    "hold"
+   ],
+   "correct": 0,
+   "explanation": "A thorough grasp of: nắm vững, hiểu thấu đáo. Grip và hold là cầm nắm hoặc kiểm soát, không đi với thorough."
+  },
+  {
+   "number": 125,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The package was delivered to the wrong address ------- mistake.",
+   "choices": [
+    "in",
+    "by",
+    "for",
+    "with"
+   ],
+   "correct": 1,
+   "explanation": "Cụm cố định: by mistake, do nhầm lẫn."
+  },
+  {
+   "number": 126,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The lecture was so ------- that several people asked for a recording of it.",
+   "choices": [
+    "fascinated",
+    "fascination",
+    "fascinating",
+    "fascinate"
+   ],
+   "correct": 2,
+   "explanation": "Bài giảng gây ra cảm giác nên dùng đuôi -ing. Fascinated tả người nghe."
+  },
+  {
+   "number": 127,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "Neither the manager nor her assistants ------- aware of the change to the schedule.",
+   "choices": [
+    "were",
+    "was",
+    "is",
+    "has been"
+   ],
+   "correct": 0,
+   "explanation": "Neither A nor B: động từ chia theo danh từ gần nhất là assistants, số nhiều."
+  },
+  {
+   "number": 128,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "The company moved its headquarters to Leeds, ------- it already had a factory.",
+   "choices": [
+    "which",
+    "that",
+    "there",
+    "where"
+   ],
+   "correct": 3,
+   "explanation": "Mệnh đề sau đã đủ chủ ngữ và tân ngữ nên cần trạng từ quan hệ. There không nối được hai mệnh đề."
+  },
+  {
+   "number": 129,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- the new software was installed, the office has not experienced a single failure.",
+   "choices": [
+    "Until",
+    "While",
+    "Since",
+    "Unless"
+   ],
+   "correct": 2,
+   "explanation": "Has not experienced là hiện tại hoàn thành, đi với mốc bắt đầu: since + quá khứ đơn."
+  },
+  {
+   "number": 130,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The mayor thanked the volunteers for their ------- to the restoration project.",
+   "choices": [
+    "dedication",
+    "addiction",
+    "restriction",
+    "attraction"
+   ],
+   "correct": 0,
+   "explanation": "Dedication to: sự tận tâm. Addiction to là nghiện, attraction to là bị thu hút."
+  }
+ ]
+}

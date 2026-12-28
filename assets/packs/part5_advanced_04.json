@@ -1,0 +1,428 @@
+{
+ "id": "part5-advanced-04",
+ "title": "Part 5 nâng cao · Bộ 4",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "questions": [
+  {
+   "number": 101,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The new safety regulations will come into ------- on the first of July.",
+   "choices": [
+    "power",
+    "strength",
+    "energy",
+    "force"
+   ],
+   "correct": 3,
+   "explanation": "Cụm cố định: come into force, bắt đầu có hiệu lực. Ba từ kia cùng nghĩa sức mạnh nhưng không đi với cụm này."
+  },
+  {
+   "number": 102,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The board reacted ------- to the news that the merger had been approved.",
+   "choices": [
+    "favorably",
+    "favorable",
+    "favorite",
+    "favor"
+   ],
+   "correct": 0,
+   "explanation": "Bổ nghĩa cho động từ reacted nên cần trạng từ. Favorite là được yêu thích nhất."
+  },
+  {
+   "number": 103,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- the rain stopped, the crew resumed work on the roof.",
+   "choices": [
+    "As well as",
+    "As far as",
+    "As though",
+    "As soon as"
+   ],
+   "correct": 3,
+   "explanation": "Ngay khi mưa tạnh. As well as nối hai thành phần ngang hàng, as though nghĩa là như thể."
+  },
+  {
+   "number": 104,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Sales of umbrellas ------- from month to month, depending on the weather.",
+   "choices": [
+    "hesitate",
+    "fluctuate",
+    "circulate",
+    "migrate"
+   ],
+   "correct": 1,
+   "explanation": "Con số lên xuống thất thường: fluctuate. Circulate là lưu thông, migrate là di cư."
+  },
+  {
+   "number": 105,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "Mr. Abe ------- for the company for twenty years when he retired last spring.",
+   "choices": [
+    "had been working",
+    "has been working",
+    "works",
+    "will have worked"
+   ],
+   "correct": 0,
+   "explanation": "Việc kéo dài đến một mốc trong quá khứ (when he retired) nên dùng quá khứ hoàn thành tiếp diễn."
+  },
+  {
+   "number": 106,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "Passengers must check in at least two hours prior ------- departure.",
+   "choices": [
+    "of",
+    "from",
+    "to",
+    "than"
+   ],
+   "correct": 2,
+   "explanation": "Cụm cố định: prior to, trước khi. Than là bẫy vì nghĩa giống earlier than."
+  },
+  {
+   "number": 107,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Because of a scheduling -------, the interview was moved to Thursday.",
+   "choices": [
+    "argument",
+    "battle",
+    "conflict",
+    "quarrel"
+   ],
+   "correct": 2,
+   "explanation": "Scheduling conflict: trùng lịch. Ba từ kia là xung đột giữa người với người."
+  },
+  {
+   "number": 108,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "Applicants may submit their forms online or bring ------- to the office.",
+   "choices": [
+    "them",
+    "it",
+    "theirs",
+    "themselves"
+   ],
+   "correct": 0,
+   "explanation": "Thay cho forms, số nhiều, làm tân ngữ của bring. Theirs phải chỉ đồ của người khác."
+  },
+  {
+   "number": 109,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The ------- of the old bridge is expected to take at least six months.",
+   "choices": [
+    "restored",
+    "restore",
+    "restorable",
+    "restoration"
+   ],
+   "correct": 3,
+   "explanation": "Sau the và trước of cần danh từ, làm chủ ngữ của is expected."
+  },
+  {
+   "number": 110,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The speaker used simple examples to ------- her main points.",
+   "choices": [
+    "decorate",
+    "illustrate",
+    "imitate",
+    "elevate"
+   ],
+   "correct": 1,
+   "explanation": "Illustrate a point: minh hoạ một ý. Decorate là trang trí, bẫy vì illustrate cũng có nghĩa vẽ tranh."
+  },
+  {
+   "number": 111,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "Unless the payment ------- by Friday, the order will be canceled.",
+   "choices": [
+    "will be received",
+    "received",
+    "is received",
+    "receives"
+   ],
+   "correct": 2,
+   "explanation": "Sau unless không dùng will dù nói về tương lai. Tiền được nhận nên cần bị động."
+  },
+  {
+   "number": 112,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The hotel has neither a swimming pool ------- a fitness center.",
+   "choices": [
+    "or",
+    "and",
+    "but",
+    "nor"
+   ],
+   "correct": 3,
+   "explanation": "Cặp cố định: neither ... nor."
+  },
+  {
+   "number": 113,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "During the holiday season, the factory operates at full -------.",
+   "choices": [
+    "capacity",
+    "ability",
+    "possibility",
+    "quality"
+   ],
+   "correct": 0,
+   "explanation": "At full capacity: hết công suất. Ability là khả năng của người."
+  },
+  {
+   "number": 114,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "Thanks to good weather, the repairs were completed ahead ------- schedule.",
+   "choices": [
+    "to",
+    "from",
+    "by",
+    "of"
+   ],
+   "correct": 3,
+   "explanation": "Cụm cố định: ahead of schedule, sớm hơn kế hoạch."
+  },
+  {
+   "number": 115,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The new machine is easy to use and requires very little -------.",
+   "choices": [
+    "maintain",
+    "maintained",
+    "maintenance",
+    "maintainable"
+   ],
+   "correct": 2,
+   "explanation": "Very little cần một danh từ không đếm được theo sau."
+  },
+  {
+   "number": 116,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The architect has been ------- with redesigning the main entrance.",
+   "choices": [
+    "imposed",
+    "entrusted",
+    "demanded",
+    "obliged"
+   ],
+   "correct": 1,
+   "explanation": "Entrust someone with something: giao phó việc cho ai. Impose đi với on, oblige đi với to."
+  },
+  {
+   "number": 117,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "Rarely ------- such a positive response to a customer survey.",
+   "choices": [
+    "have we seen",
+    "we have seen",
+    "we saw",
+    "seen we have"
+   ],
+   "correct": 0,
+   "explanation": "Trạng từ phủ định Rarely đứng đầu câu nên phải đảo trợ động từ lên trước chủ ngữ."
+  },
+  {
+   "number": 118,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The first flight was delayed by an hour; -------, all of the passengers made their connections.",
+   "choices": [
+    "as a result",
+    "in addition",
+    "even so",
+    "for example"
+   ],
+   "correct": 2,
+   "explanation": "Trễ một tiếng mà vẫn kịp nối chuyến: quan hệ tương phản. As a result chỉ kết quả thuận chiều."
+  },
+  {
+   "number": 119,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Employees are encouraged to take ------- of the free language courses.",
+   "choices": [
+    "benefit",
+    "profit",
+    "advantage",
+    "interest"
+   ],
+   "correct": 2,
+   "explanation": "Take advantage of: tận dụng. Benefit và profit dùng làm động từ thì đi với from."
+  },
+  {
+   "number": 120,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The company specializes ------- equipment for dairy farms.",
+   "choices": [
+    "on",
+    "in",
+    "at",
+    "for"
+   ],
+   "correct": 1,
+   "explanation": "Cụm cố định: specialize in."
+  },
+  {
+   "number": 121,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "Customers found the revised instructions far less ------- than the original ones.",
+   "choices": [
+    "confusing",
+    "confused",
+    "confusion",
+    "confusedly"
+   ],
+   "correct": 0,
+   "explanation": "Bản hướng dẫn gây bối rối nên dùng đuôi -ing. Confused tả người đọc."
+  },
+  {
+   "number": 122,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "The company owns two factories, ------- of which is located near a port.",
+   "choices": [
+    "both",
+    "all",
+    "many",
+    "one"
+   ],
+   "correct": 3,
+   "explanation": "Is số ít nên loại cả ba từ số nhiều. Both of which phải đi với are."
+  },
+  {
+   "number": 123,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "A signature is required to ------- that the package has been received.",
+   "choices": [
+    "convince",
+    "confirm",
+    "persuade",
+    "remind"
+   ],
+   "correct": 1,
+   "explanation": "Confirm that: xác nhận. Ba từ kia cần một người làm tân ngữ trước that."
+  },
+  {
+   "number": 124,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "The manager had the old files ------- before the office moved.",
+   "choices": [
+    "shredded",
+    "shredding",
+    "to shred",
+    "shreds"
+   ],
+   "correct": 0,
+   "explanation": "Have something done: nhờ hoặc cho người khác làm. Hồ sơ bị huỷ nên dùng quá khứ phân từ."
+  },
+  {
+   "number": 125,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The device is small ------- to fit in a shirt pocket.",
+   "choices": [
+    "so",
+    "too",
+    "enough",
+    "such"
+   ],
+   "correct": 2,
+   "explanation": "Tính từ + enough + to: đủ nhỏ để. Too phải đứng trước tính từ và mang nghĩa quá đến mức không thể."
+  },
+  {
+   "number": 126,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "Please respond to the invitation ------- the end of the week.",
+   "choices": [
+    "until",
+    "since",
+    "among",
+    "by"
+   ],
+   "correct": 3,
+   "explanation": "Hạn chót cho một hành động làm một lần: by. Until dùng cho việc kéo dài liên tục đến lúc đó."
+  },
+  {
+   "number": 127,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "After the success of the campaign, Ms. Albrecht was ------- promoted to regional director.",
+   "choices": [
+    "formerly",
+    "promptly",
+    "scarcely",
+    "loosely"
+   ],
+   "correct": 1,
+   "explanation": "Được thăng chức ngay: promptly. Formerly là trước kia, scarcely là hầu như không."
+  },
+  {
+   "number": 128,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The trainees completed the course more ------- than we had expected.",
+   "choices": [
+    "quickly",
+    "quick",
+    "quicker",
+    "quickness"
+   ],
+   "correct": 0,
+   "explanation": "Bổ nghĩa cho completed nên cần trạng từ. Đã có more nên không dùng quicker."
+  },
+  {
+   "number": 129,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "The contract ------- next month unless both parties agree to extend it.",
+   "choices": [
+    "expired",
+    "will expire",
+    "had expired",
+    "expiring"
+   ],
+   "correct": 1,
+   "explanation": "Next month là tương lai, và vế unless ở hiện tại đơn."
+  },
+  {
+   "number": 130,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The restaurant offers a ------- range of dishes for people with food allergies.",
+   "choices": [
+    "thick",
+    "distant",
+    "steep",
+    "broad"
+   ],
+   "correct": 3,
+   "explanation": "Broad range: nhiều loại đa dạng, giống wide range. Ba từ kia không đi với range."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 """Writes the original Part 1, 2, 3 and 4 packs of every test to assets/packs/.
 
-Test 1 is written out below, test 2 in test02_listening.py.
+Test 1 is written out below, the others in test02_listening.py and so on.
 
 Run: python3 tool/make_listening_packs.py
 Scripts are read on the phone by its own voices. Speakers are a gender and an
@@ -10,6 +10,9 @@ import json, pathlib, random
 from collections import Counter
 
 import test02_listening as two
+import test03_listening as three
+import test04_listening as four
+import test05_listening as five
 
 # (photo, skill, speaker, correct, [three distractors], explanation)
 PART1 = [
@@ -367,7 +370,8 @@ def sets(pack_id, title, part, first, data, seed):
     words = [sum(len(t.split()) for _, t in s) for _, _, s, _ in data]
     print(f"đáp án dài nhất: {longest}/{len(questions)}, số từ mỗi bài: {min(words)}-{max(words)}")
 
-for test, (p1, p2, p3, p4) in enumerate([(PART1, PART2, PART3, PART4), (two.PART1, two.PART2, two.PART3, two.PART4)], 1):
+for test, (p1, p2, p3, p4) in enumerate([(PART1, PART2, PART3, PART4)] + [
+        (t.PART1, t.PART2, t.PART3, t.PART4) for t in (two, three, four, five)], 1):
     seed = 10 * (test - 1)
     part1(p1, test)
     part2(p2, test)

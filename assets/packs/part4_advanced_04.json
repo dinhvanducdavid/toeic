@@ -1,0 +1,631 @@
+{
+ "id": "part4-advanced-04",
+ "title": "Part 4 · Bài nói · Bộ 4",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "t01",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Hello, Mr. Sorensen, it's Abigail Frost from Frost and Lane Architects. I've got the city's answer about your house, and it's mostly good news. They've approved the new kitchen and the larger windows. What they won't allow is the balcony, because it would look straight into your neighbor's garden. We could appeal, but that takes at least four months, and I doubt that we'd win. What I'd suggest is a flat roof with plants on it instead. You'd still have something green to look at from the bedroom. I've made a quick drawing and put it in the mail to you today. Once you've had a look, give me a call, and if you're happy, the builders can start on the first of the month."
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Attention, shoppers. If you've bought a loaf of Golden Field raisin bread here since Tuesday, please check it before you eat it. Some loaves of walnut bread were put into the wrong bags, and they could be dangerous for anyone who's allergic to nuts. You can tell the difference by looking at the number on the clip. If it begins with a seven, bring the loaf back to the service desk. You'll get your money back, and you don't need a receipt. We'd also like to give you another loaf of your choice, free of charge. And while you're at the desk, why not pick up our new recipe booklet? It's full of ideas for quick summer meals."
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "When did you last enjoy a meeting? At Short and Clear, we teach managers to say in ten minutes what used to take an hour. Our course lasts four weeks, and everything's online, so you can study whenever it suits you. You'll watch a short lesson each day, then record yourself giving a summary. A real coach, not a computer, will send you comments by the next morning. Nine out of ten of last year's students say that their meetings are now half as long. We can't promise that your colleagues will thank you, but they might get home in time for dinner. Join before the thirtieth, and you can bring a colleague for nothing. Visit our Web site today. That's it. We're done."
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "In business news, the old Harmon shoe factory on Dock Street is going to be busy again after eleven empty years. The building was bought last month by Verdant, a company that grows lettuce and herbs indoors under electric lights. Verdant chose the site, it says, because the walls are thick enough to keep the temperature steady all year round. The company plans to hire seventy people by the autumn, and it's promised to give priority to former Harmon employees. Not everybody's pleased. Some residents are worried about the lights, which will be on all night. The company's answer is to invite them in. It's holding an open day this Sunday, from ten until four, and the first two hundred visitors will go home with a free salad."
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Good afternoon, and welcome to the Old Town bus tour. I'm Rupert, and our driver today is Ines. We'll be passing eleven sights in about seventy-five minutes, and you can get off at any stop you like and catch the next bus. They come every twenty minutes. On your left, you'll see the town hall, with its famous clock. It's been five minutes slow since 1952. The city once offered to repair it, and four thousand people signed a letter asking them not to. Now, the upper deck's the best place for photographs, but do please stay in your seats until we've gone under the railway bridge. It's lower than you think. And if you have any questions, don't wait until the end. I'd rather talk than listen to the engine."
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Thank you for calling the admissions office of Brantley College. The deadline for applications has been extended to March thirty-first. If you've already applied, please don't call to ask whether your documents have arrived. You can follow your application online with the number that we sent you. Decisions will be e-mailed during the first week of May. If you'd like to see the campus, student guides lead tours every Friday at two. There's no need to reserve, but do wear comfortable shoes, because the campus is built on a hill. The office will be closed on Monday for the holiday. To leave a message, please wait for the tone. Speak slowly, and repeat your phone number twice."
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "One last item before you go. Since January, we've been answering customer e-mails within four hours, and I know how hard you've worked to do it. So I was surprised by the latest survey. Customers weren't any happier than before. When we called some of them to find out why, nearly all of them said the same thing. Our answers are fast, but they don't solve the problem, so people have to write again. From Monday, then, we're going to stop counting hours. What I'll be counting instead is how many customers need to write to us only once. That may mean that you answer fewer messages in a day. That's fine with me. To help, Danielle has put together a guide to the twenty most common questions. She'll walk you through it now, so please don't rush off."
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Good morning, skiers, and welcome to Mount Alba. We had thirty centimeters of fresh snow overnight, so conditions are excellent. The lift to our expert slopes will stay closed until noon while our safety team checks the top of the mountain. All other lifts are running. If you've never skied before, group lessons start at ten beside the rental shop, and there are still a few places left. Please remember that the sun sets behind the mountain at half past three, and it gets cold very quickly after that. The last ride up on any lift is at three. Finally, a pair of red children's gloves was handed in yesterday. You can claim them at the information desk."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "sign",
+     "heading": "Mount Alba: Today's Lifts",
+     "body": "North Lift   Beginner slopes\nValley Lift   Intermediate slopes\nEagle Lift   Advanced slopes\nSummit Lift   Expert slopes"
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "Now for the streaming service. You can see last month's new subscribers up there. I'm not worried about the smallest number, because we only launched in that region on the twentieth. What I'd like to talk about is the top one. Nobody expected it. We spent almost nothing on advertising there. What happened is that a local teacher started using our nature films in class, and she told other teachers about them. Before long, the parents were signing up. I think that there's a lesson for us here. So instead of buying more billboards, I'd like to offer every school in the country free access for a year. Mei's worked out what it would cost. Take a look at page three."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "chart",
+     "heading": "New Subscribers Last Month",
+     "body": "North   1,200\nEast   2,900\nSouth   800\nWest   1,900"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "Hi, everyone. Thanks for giving up your Saturday to help with the community garden's tenth birthday party. You've all picked your shifts, and I've put the list on the wall. There's just one gap. We've got only two people for the last shift, and we'll need at least five. If you could stay on for it, I'd be very grateful. There'll be cake. A word about lunch. The soup's being made by our neighbors at the Thai restaurant, and they'll bring it at half past eleven. Please don't put it out before noon, or it'll be gone before the speeches are over. Oh, and wear something you don't mind getting dirty. The children will be planting trees all morning, and they'll want to show you."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "schedule",
+     "heading": "Garden Party: Volunteer Shifts",
+     "body": "8:00–10:00   Set up tables\n10:00–12:00   Welcome guests\n12:00–2:00   Serve lunch\n2:00–4:00   Clean up"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 71,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t01",
+   "prompt": "What did the city not approve?",
+   "choices": [
+    "A balcony",
+    "A kitchen",
+    "Some windows",
+    "A garden"
+   ],
+   "correct": 0,
+   "explanation": "What they won't allow is the balcony. Bếp và cửa sổ đều được duyệt."
+  },
+  {
+   "number": 72,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t01",
+   "prompt": "Why does the speaker not recommend an appeal?",
+   "choices": [
+    "It would be too expensive.",
+    "It would upset the neighbors.",
+    "It would probably fail.",
+    "The deadline has passed."
+   ],
+   "correct": 2,
+   "explanation": "Mất ít nhất bốn tháng, and I doubt that we'd win."
+  },
+  {
+   "number": 73,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t01",
+   "prompt": "What has the speaker sent to the listener?",
+   "choices": [
+    "A bill",
+    "A permit",
+    "A list of builders",
+    "A drawing"
+   ],
+   "correct": 3,
+   "explanation": "I've made a quick drawing and put it in the mail."
+  },
+  {
+   "number": 74,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t02",
+   "prompt": "What is the problem with some of the bread?",
+   "choices": [
+    "It was baked for too long.",
+    "It was packaged incorrectly.",
+    "It was sold at the wrong price.",
+    "It was made without any nuts."
+   ],
+   "correct": 1,
+   "explanation": "Bánh óc chó bị cho vào túi bánh nho khô."
+  },
+  {
+   "number": 75,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t02",
+   "prompt": "How can the listeners identify the bread?",
+   "choices": [
+    "By tasting it",
+    "By looking at its color",
+    "By checking a number",
+    "By reading a receipt"
+   ],
+   "correct": 2,
+   "explanation": "The number on the clip, bắt đầu bằng số bảy."
+  },
+  {
+   "number": 76,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t02",
+   "prompt": "What will customers who return a loaf receive besides a refund?",
+   "choices": [
+    "A cooking lesson",
+    "A shopping bag",
+    "A discount card",
+    "A free product"
+   ],
+   "correct": 3,
+   "explanation": "Another loaf of your choice, free of charge."
+  },
+  {
+   "number": 77,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t03",
+   "prompt": "What does the course teach?",
+   "choices": [
+    "How to use a computer program",
+    "How to speak more briefly",
+    "How to cook quick dinners",
+    "How to write longer reports"
+   ],
+   "correct": 1,
+   "explanation": "Say in ten minutes what used to take an hour."
+  },
+  {
+   "number": 78,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t03",
+   "prompt": "What will students receive from a coach?",
+   "choices": [
+    "A daily schedule",
+    "A printed certificate",
+    "Feedback on a recording",
+    "A list of topics for a meeting"
+   ],
+   "correct": 2,
+   "explanation": "Học viên tự quay phần tóm tắt, rồi a real coach will send you comments."
+  },
+  {
+   "number": 79,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t03",
+   "prompt": "Why does the speaker say, \"That's it. We're done\"?",
+   "choices": [
+    "To show that he follows his own advice",
+    "To apologize for a technical problem",
+    "To announce that a course has ended",
+    "To ask the listeners to leave a room"
+   ],
+   "correct": 0,
+   "explanation": "Quảng cáo khoá học nói ngắn gọn thì kết thúc cũng thật ngắn gọn."
+  },
+  {
+   "number": 80,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t04",
+   "prompt": "What will the building be used for?",
+   "choices": [
+    "Making shoes",
+    "Producing lamps",
+    "Growing vegetables",
+    "Storing furniture"
+   ],
+   "correct": 2,
+   "explanation": "Grows lettuce and herbs indoors. Đóng giày là việc của nhà máy cũ."
+  },
+  {
+   "number": 81,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t04",
+   "prompt": "Why did the company choose the building?",
+   "choices": [
+    "It stays at an even temperature.",
+    "It is close to a harbor.",
+    "It was sold at a low price.",
+    "It has a large number of windows."
+   ],
+   "correct": 0,
+   "explanation": "The walls are thick enough to keep the temperature steady."
+  },
+  {
+   "number": 82,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t04",
+   "prompt": "How is the company responding to residents' concerns?",
+   "choices": [
+    "By turning off its lights",
+    "By letting them visit",
+    "By offering them jobs",
+    "By lowering its prices"
+   ],
+   "correct": 1,
+   "explanation": "The company's answer is to invite them in, mở cửa cho tham quan Chủ nhật."
+  },
+  {
+   "number": 83,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t05",
+   "prompt": "What does the speaker say the listeners can do?",
+   "choices": [
+    "Climb up to a famous clock",
+    "Leave the bus and take a later one",
+    "Sign a letter to the city",
+    "Ask the driver for a map"
+   ],
+   "correct": 1,
+   "explanation": "Get off at any stop you like and catch the next bus."
+  },
+  {
+   "number": 84,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t05",
+   "prompt": "What is suggested about the town hall clock?",
+   "choices": [
+    "Residents like it as it is.",
+    "It will be repaired this year.",
+    "It was built in 1952.",
+    "It can be seen from a bridge."
+   ],
+   "correct": 0,
+   "explanation": "Bốn nghìn người ký thư xin đừng sửa, dù đồng hồ chậm năm phút."
+  },
+  {
+   "number": 85,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t05",
+   "prompt": "What does the speaker mean when he says, \"It's lower than you think\"?",
+   "choices": [
+    "A ticket is not very expensive.",
+    "A building looks bigger in photographs.",
+    "The bus is running behind schedule.",
+    "Standing up could be dangerous."
+   ],
+   "correct": 3,
+   "explanation": "It là cây cầu đường sắt. Đứng ở tầng trên khi chui qua cầu có thể đụng đầu."
+  },
+  {
+   "number": 86,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t06",
+   "prompt": "What has been changed?",
+   "choices": [
+    "The final date for applying",
+    "The location of an office",
+    "The cost of a course",
+    "The time of a campus tour"
+   ],
+   "correct": 0,
+   "explanation": "The deadline for applications has been extended."
+  },
+  {
+   "number": 87,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t06",
+   "prompt": "How can applicants check on their documents?",
+   "choices": [
+    "By calling the office",
+    "By using a Web site",
+    "By sending an e-mail",
+    "By visiting on a Friday"
+   ],
+   "correct": 1,
+   "explanation": "You can follow your application online. Gọi điện là điều họ yêu cầu đừng làm."
+  },
+  {
+   "number": 88,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t06",
+   "prompt": "What is suggested about the campus tours?",
+   "choices": [
+    "They are led by professors.",
+    "They involve some climbing.",
+    "They must be booked in advance.",
+    "They are held twice a week."
+   ],
+   "correct": 1,
+   "explanation": "Nên đi giày thoải mái because the campus is built on a hill. Người dẫn là sinh viên, và không cần đặt trước."
+  },
+  {
+   "number": 89,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t07",
+   "prompt": "What surprised the speaker?",
+   "choices": [
+    "The results of a survey",
+    "The number of new customers",
+    "The cost of a service",
+    "The length of a guide"
+   ],
+   "correct": 0,
+   "explanation": "I was surprised by the latest survey: trả lời nhanh mà khách không hài lòng hơn."
+  },
+  {
+   "number": 90,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t07",
+   "prompt": "What does the speaker want to improve?",
+   "choices": [
+    "The speed of replies",
+    "The number of messages sent",
+    "The design of a survey",
+    "The usefulness of replies"
+   ],
+   "correct": 3,
+   "explanation": "Our answers are fast, but they don't solve the problem. Từ thứ Hai ông thôi đếm giờ."
+  },
+  {
+   "number": 91,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t07",
+   "prompt": "What will happen next?",
+   "choices": [
+    "A colleague will explain a guide.",
+    "Some customers will be called.",
+    "The listeners will go home early.",
+    "A list of questions will be written."
+   ],
+   "correct": 0,
+   "explanation": "Danielle ... will walk you through it now. Danh sách câu hỏi thì cô đã soạn xong."
+  },
+  {
+   "number": 92,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t08",
+   "prompt": "Look at the graphic. Which lift is not running this morning?",
+   "choices": [
+    "North Lift",
+    "Valley Lift",
+    "Eagle Lift",
+    "Summit Lift"
+   ],
+   "correct": 3,
+   "explanation": "The lift to our expert slopes đóng đến trưa: Summit Lift. Eagle Lift là cấp advanced."
+  },
+  {
+   "number": 93,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t08",
+   "prompt": "What is mentioned about the group lessons?",
+   "choices": [
+    "Some places are still available.",
+    "They begin at noon.",
+    "They are only for children.",
+    "They have been moved indoors."
+   ],
+   "correct": 0,
+   "explanation": "There are still a few places left, bắt đầu lúc mười giờ."
+  },
+  {
+   "number": 94,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t08",
+   "prompt": "What can be collected at the information desk?",
+   "choices": [
+    "A trail map",
+    "A weather report",
+    "Rental equipment",
+    "A lost item"
+   ],
+   "correct": 3,
+   "explanation": "Đôi găng tay trẻ em có người nhặt được."
+  },
+  {
+   "number": 95,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t09",
+   "prompt": "Look at the graphic. In which region did a teacher recommend the service?",
+   "choices": [
+    "North",
+    "East",
+    "South",
+    "West"
+   ],
+   "correct": 1,
+   "explanation": "The top one là vùng có số cao nhất: East, 2.900."
+  },
+  {
+   "number": 96,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t09",
+   "prompt": "Why is the speaker not concerned about the lowest number?",
+   "choices": [
+    "An advertisement was canceled.",
+    "A service is still new in an area.",
+    "A figure was calculated incorrectly.",
+    "Few people live in a region."
+   ],
+   "correct": 1,
+   "explanation": "We only launched in that region on the twentieth: mới chạy được vài ngày trong tháng."
+  },
+  {
+   "number": 97,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t09",
+   "prompt": "What does the speaker propose?",
+   "choices": [
+    "Making more nature films",
+    "Hiring a team of teachers",
+    "Giving schools free access",
+    "Buying additional billboards"
+   ],
+   "correct": 2,
+   "explanation": "Offer every school in the country free access for a year, thay vì mua thêm biển quảng cáo."
+  },
+  {
+   "number": 98,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t10",
+   "prompt": "Look at the graphic. When are more volunteers needed?",
+   "choices": [
+    "8:00–10:00",
+    "10:00–12:00",
+    "12:00–2:00",
+    "2:00–4:00"
+   ],
+   "correct": 3,
+   "explanation": "The last shift chỉ có hai người, cần ít nhất năm."
+  },
+  {
+   "number": 99,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t10",
+   "prompt": "Why does the speaker say, \"There'll be cake\"?",
+   "choices": [
+    "To explain why a delivery is late",
+    "To correct a mistake on a list",
+    "To encourage people to stay longer",
+    "To describe what a restaurant will bring"
+   ],
+   "correct": 2,
+   "explanation": "Ngay sau lời nhờ ở lại ca cuối. Nhà hàng thì mang súp."
+  },
+  {
+   "number": 100,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t10",
+   "prompt": "What does the speaker recommend wearing?",
+   "choices": [
+    "Name badges",
+    "Warm jackets",
+    "Old clothes",
+    "Matching shirts"
+   ],
+   "correct": 2,
+   "explanation": "Something you don't mind getting dirty."
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "part1-advanced-05",
+ "title": "Part 1 · Mô tả ảnh · Bộ 5",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "photo1",
+   "image": "assets/photos/clothes.jpg",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "A woman is trying on a jacket.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-AU",
+     "text": "A woman is standing behind a rack of clothing.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-AU",
+     "text": "A woman is hanging a picture on a wall.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-AU",
+     "text": "A woman is paying for a purchase.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo2",
+   "image": "assets/photos/walkers.jpg",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "The women are walking side by side.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-CA",
+     "text": "The women are sitting on a low wall.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-CA",
+     "text": "One of the women is reaching into her handbag.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-CA",
+     "text": "One of the women is putting on a pair of sunglasses.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo3",
+   "image": "assets/photos/barber.jpg",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "A man is shaving in front of a mirror.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "A man is sweeping up some hair.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "A man is putting a comb into his pocket.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "A man is having his hair cut.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo4",
+   "image": "assets/photos/booth.jpg",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "The men are getting up from their seats.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "One of the men is carrying a laptop computer.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "The men are seated across from each other.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "The men are moving a table into a corner.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo5",
+   "image": "assets/photos/stairs.jpg",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "Some hikers are resting on the steps.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-CA",
+     "text": "A staircase leads up through a wooded area.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Some trees are being cut down.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-CA",
+     "text": "A path runs along the edge of a lake.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo6",
+   "image": "assets/photos/bench.jpg",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "Some leaves are being raked into a pile.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Some lights are being attached to a tree.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-AU",
+     "text": "A bench is being moved onto the grass.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Some leaves are scattered on the ground.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 1,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo1",
+   "correct": 1,
+   "explanation": "Cô đứng sau dãy quần áo treo. Tranh trên tường đã treo sẵn, và không thấy cô mặc thử món nào."
+  },
+  {
+   "number": 2,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo2",
+   "correct": 0,
+   "explanation": "Hai người đi cạnh nhau. Bức tường thấp và túi xách đều có trong ảnh, nhưng không ai ngồi hay mở túi."
+  },
+  {
+   "number": 3,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo3",
+   "correct": 3,
+   "explanation": "Have + vật + quá khứ phân từ: được người khác cắt tóc cho."
+  },
+  {
+   "number": 4,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo4",
+   "correct": 2,
+   "explanation": "Hai người ngồi đối diện nhau. Máy tính đặt trên bàn, không ai cầm đi."
+  },
+  {
+   "number": 5,
+   "part": 1,
+   "skill": "photoLocation",
+   "stimulus": "photo5",
+   "correct": 1,
+   "explanation": "Lead up tả hướng của cầu thang. Wooded area là khu rừng. Trong ảnh không có ai."
+  },
+  {
+   "number": 6,
+   "part": 1,
+   "skill": "photoObjectState",
+   "stimulus": "photo6",
+   "correct": 3,
+   "explanation": "Scattered là rải rác. Đèn trên cây đã mắc sẵn, và không có ai đang quét lá hay dời ghế."
+  }
+ ]
+}

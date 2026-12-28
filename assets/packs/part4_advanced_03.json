@@ -1,0 +1,631 @@
+{
+ "id": "part4-advanced-03",
+ "title": "Part 4 · Bài nói · Bộ 3",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "t01",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Hi, Mr. Banerjee. This is Lucy from Stem and Leaf, about the flowers for your company's anniversary dinner on Saturday. We've had some bad news from our grower. The white peonies that you chose were damaged in last night's frost, and nobody else in the area has enough of them. I can offer you roses in the same shade, or I can mix several kinds of white flowers, which is what I'd do if it were my party. I've made up one of each, and I've just sent you the pictures. The price stays the same either way. Could you let me know by noon tomorrow? That's when I place my order with the market."
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Good morning, guests. This is the front desk of the Harcourt Hotel. At eleven o'clock, we'll be testing our fire alarm. The test will last about five minutes, and you'll hear the bell on every floor. There's no need to leave your room. The elevators will stop during that time, however, so if you're checking out this morning, please come down before eleven or use the stairs. If you'd rather avoid the noise altogether, the garden café is offering free coffee to all guests until noon. Should the bell ring again after a quarter past eleven, it isn't a test, and you should follow the signs to the nearest exit. We're sorry for the disturbance."
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Do you lie awake counting the things that you didn't get done? Then let Tidy Hands do them for you. In spite of the name, we're not a cleaning company. Our helpers wait for the plumber, return the shoes that didn't fit, and stand in line at the post office. You tell us what you need through our app, and someone will be at your door in as little as an hour. Every helper is interviewed in person, and you'll always get the same one if you ask. You pay by the quarter hour, with no monthly fee. And if you book before the end of May, your first hour is on us. Tidy Hands. You've got better things to do."
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Welcome back to Second Act, the show about people who changed direction. My guest today, Yolanda Brito, spent fifteen years as an airline pilot. Then, in 2019, she bought a ruined windmill without ever having seen the inside. She'll tell us how she turned it into a hotel with just three rooms and a waiting list of almost two years. We'll also hear about the winter when the road was blocked by snow and she had to bring in her guests by tractor. Later in the show, Yolanda will be answering your questions. So if you've ever dreamed of doing something similar, send us a message now, using the address on our Web site. First, though, a short word from our sponsor."
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Good evening, everyone. We're here tonight for Walter Finch, who's leaving us after thirty-four years. When I joined the company as a nervous trainee, Walter was the person who showed me how the presses worked. He told me that a machine will always let you know when it's unhappy, if you listen. I thought he was joking. The following week, he walked past a press, stopped, and said that it had two days left. On the third morning, it wouldn't start. Now, Walter has asked us not to give him a gift. But I've seen his garden. So, Walter, if you'd look out of that window, you'll find a small greenhouse on the back of a truck. Before we go out to see it, please raise your glasses."
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "You have reached the Milford Recycling Office. Please note that from the first of February, glass will no longer be collected from homes. Broken bottles have been damaging the machines that sort paper. Instead, you can take your glass to any of the twelve green containers around the city. To find the one closest to you, visit our Web site and enter your street name. Paper and plastic will be collected on the same days as before. If you have a large item, such as a sofa or a refrigerator, press two to arrange a pickup. The first pickup each year is free. To speak with a member of our staff, please stay on the line."
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Hello, everyone, and welcome to Introduction to Pottery. I'm Marguerite. You've each got a ball of clay, a bowl of water, and an apron. By nine o'clock, you'll have made a small cup. Now, do you see the cups on the shelf behind me? The one that looks as though it melted is mine, from my first lesson. The wheel goes faster the harder you press the pedal, and most beginners press much too hard. So start slowly. When you've finished, leave your cup on the tray with your name beside it. It has to dry for a week before it goes into the oven. You can pick it up any time after the twentieth. All right, aprons on, please."
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "This is Greg Salter with the four o'clock traffic report. A truck has lost its load of oranges on Route 9, just past the airport exit, and only one lane is open. Crews expect to have it cleared by six. If you're heading north to the stadium for tonight's game, don't wait for your usual exit. Get off one exit before the airport, follow the river, and you'll come out right behind the parking lot. Better still, take the train. The city's running extra ones until midnight, and they're free for anyone who's holding a ticket to the game. I'll be back at four thirty, and by then we should know more about the delays on the bridge."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "road sign",
+     "heading": "Route 9 North: Next Exits",
+     "body": "Exit 3   Old Mill\nExit 4   Harbor Road\nExit 5   Airport\nExit 6   Stadium"
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Morning, team. We've got a busy week ahead, so I'll keep this short. The toy shipment that we expected on Friday is coming in today, and it's two containers instead of one. It won't all fit in its usual zone, so for now, we'll put the rest with the lawn mowers. There's plenty of room there at this time of year. Please mark every box with one of these red stickers, so that we can find them again. I'll need four people to help unload this afternoon. It'll mean staying an hour late, paid, of course. If you're willing, come and see me right after this. Everyone else, carry on with yesterday's orders."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "floor plan",
+     "heading": "Warehouse Zones",
+     "body": "Zone A   Furniture\nZone B   Kitchen goods\nZone C   Toys\nZone D   Garden tools"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Let's move on to the solar panels for our roof. You'll find the four offers on the screen. Our budget is fifty-six thousand, so that rules out one of them straight away. The cheapest looks tempting, but I called two of its customers, and both had waited months for repairs. That leaves us with two. The panels themselves are almost identical. What sets them apart is the warranty, and I'd like to go with the longer one. Before we sign, though, our roof has to be checked. It was built in 1974, and we can't be certain that it'll carry the weight. An engineer's coming on Tuesday. If you've got any drawings of the building in your files, please bring them to me by Monday."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "table",
+     "heading": "Solar Panels: Four Offers",
+     "body": "Nova Roof   $55,000   20-year warranty\nSunfield   $61,000   25-year warranty\nHelion   $52,000   25-year warranty\nBrightline   $48,000   10-year warranty"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 71,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t01",
+   "prompt": "What problem does the speaker mention?",
+   "choices": [
+    "Some flowers are not available.",
+    "A dinner has been canceled.",
+    "A price has gone up unexpectedly.",
+    "A delivery truck has broken down."
+   ],
+   "correct": 0,
+   "explanation": "Hoa mẫu đơn hỏng vì sương giá, và trong vùng không ai đủ hàng."
+  },
+  {
+   "number": 72,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t01",
+   "prompt": "What has the speaker sent to the listener?",
+   "choices": [
+    "An invoice",
+    "Some photographs",
+    "A guest list",
+    "A bunch of roses"
+   ],
+   "correct": 1,
+   "explanation": "I've just sent you the pictures. Hoa hồng chỉ là một phương án thay thế."
+  },
+  {
+   "number": 73,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t01",
+   "prompt": "What does the speaker recommend?",
+   "choices": [
+    "Combining different flowers",
+    "Changing the color scheme",
+    "Moving the date of an event",
+    "Ordering from another shop"
+   ],
+   "correct": 0,
+   "explanation": "Mix several kinds of white flowers, which is what I'd do if it were my party: cách khuyên gián tiếp."
+  },
+  {
+   "number": 74,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t02",
+   "prompt": "What is the purpose of the announcement?",
+   "choices": [
+    "To report a fire",
+    "To describe a renovation",
+    "To advertise a new café",
+    "To give notice of a test"
+   ],
+   "correct": 3,
+   "explanation": "We'll be testing our fire alarm: báo trước để khách không hoảng."
+  },
+  {
+   "number": 75,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t02",
+   "prompt": "What will happen at eleven o'clock?",
+   "choices": [
+    "Guests will be asked to leave their rooms.",
+    "The stairs will be closed for cleaning.",
+    "The front desk will be unattended.",
+    "The elevators will stop running."
+   ],
+   "correct": 3,
+   "explanation": "The elevators will stop during that time. Khách thì không cần rời phòng."
+  },
+  {
+   "number": 76,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t02",
+   "prompt": "What is offered to guests?",
+   "choices": [
+    "A free drink",
+    "A later checkout time",
+    "A discount on a room",
+    "A tour of a garden"
+   ],
+   "correct": 0,
+   "explanation": "Free coffee to all guests until noon."
+  },
+  {
+   "number": 77,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t03",
+   "prompt": "What type of service is being advertised?",
+   "choices": [
+    "Professional house cleaning",
+    "Help with everyday errands",
+    "Same-day plumbing repairs",
+    "Treatment for sleep problems"
+   ],
+   "correct": 1,
+   "explanation": "Chờ thợ, trả giày, xếp hàng ở bưu điện: việc vặt hằng ngày. Plumber chỉ là người họ chờ giúp."
+  },
+  {
+   "number": 78,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t03",
+   "prompt": "Why does the speaker say, \"we're not a cleaning company\"?",
+   "choices": [
+    "To criticize one of their competitors",
+    "To prevent a misunderstanding",
+    "To apologize for a mistake",
+    "To explain a recent price increase"
+   ],
+   "correct": 1,
+   "explanation": "In spite of the name: tên Tidy Hands dễ làm người ta tưởng là dịch vụ dọn nhà."
+  },
+  {
+   "number": 79,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t03",
+   "prompt": "How can customers receive a free hour?",
+   "choices": [
+    "By booking before a deadline",
+    "By paying a monthly fee",
+    "By recommending the service to a friend",
+    "By downloading an app"
+   ],
+   "correct": 0,
+   "explanation": "If you book before the end of May, your first hour is on us. On us: chúng tôi trả."
+  },
+  {
+   "number": 80,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t04",
+   "prompt": "What did Ms. Brito do in the past?",
+   "choices": [
+    "She repaired tractors.",
+    "She flew airplanes.",
+    "She hosted a radio show.",
+    "She managed a chain of hotels."
+   ],
+   "correct": 1,
+   "explanation": "Spent fifteen years as an airline pilot."
+  },
+  {
+   "number": 81,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t04",
+   "prompt": "What is suggested about the hotel?",
+   "choices": [
+    "It is closed during the winter months.",
+    "It was expensive to buy and repair.",
+    "It is difficult to get a room there.",
+    "It is a long way from the nearest road."
+   ],
+   "correct": 2,
+   "explanation": "Chỉ ba phòng và danh sách chờ gần hai năm. Mùa đông vẫn đón khách, bằng máy kéo."
+  },
+  {
+   "number": 82,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t04",
+   "prompt": "What are the listeners invited to do?",
+   "choices": [
+    "Visit a windmill",
+    "Enter a contest",
+    "Buy a sponsor's product",
+    "Submit some questions"
+   ],
+   "correct": 3,
+   "explanation": "Yolanda will be answering your questions ... send us a message now."
+  },
+  {
+   "number": 83,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t05",
+   "prompt": "What is the purpose of the speech?",
+   "choices": [
+    "To welcome a group of trainees",
+    "To announce the purchase of a printing press",
+    "To honor a retiring employee",
+    "To open a public garden"
+   ],
+   "correct": 2,
+   "explanation": "Who's leaving us after thirty-four years: tiệc chia tay người nghỉ hưu."
+  },
+  {
+   "number": 84,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t05",
+   "prompt": "Why does the speaker tell a story about a machine?",
+   "choices": [
+    "To explain why production was stopped",
+    "To warn the listeners about a danger",
+    "To show how skilled a colleague is",
+    "To describe a mistake that he once made"
+   ],
+   "correct": 2,
+   "explanation": "Walter chỉ nghe tiếng máy đã đoán đúng ngày hỏng."
+  },
+  {
+   "number": 85,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t05",
+   "prompt": "What does the speaker imply when he says, \"But I've seen his garden\"?",
+   "choices": [
+    "He thinks that Walter needs some help.",
+    "He would like to buy Walter's house.",
+    "He believes that Walter works too hard.",
+    "He knows what Walter would like."
+   ],
+   "correct": 3,
+   "explanation": "Walter bảo đừng tặng quà, nhưng thấy vườn của ông nên họ chọn nhà kính nhỏ."
+  },
+  {
+   "number": 86,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t06",
+   "prompt": "What change is being announced?",
+   "choices": [
+    "Collections will take place on different days of the week.",
+    "One material will not be collected from homes.",
+    "Residents will be given additional containers.",
+    "Paper will have to be sorted by residents."
+   ],
+   "correct": 1,
+   "explanation": "Glass will no longer be collected from homes. Giấy và nhựa vẫn thu đúng ngày cũ."
+  },
+  {
+   "number": 87,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t06",
+   "prompt": "According to the speaker, what caused the change?",
+   "choices": [
+    "A shortage of workers",
+    "Complaints about noise",
+    "An increase in costs",
+    "Damage to some equipment"
+   ],
+   "correct": 3,
+   "explanation": "Broken bottles have been damaging the machines that sort paper."
+  },
+  {
+   "number": 88,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t06",
+   "prompt": "Why should some listeners press two?",
+   "choices": [
+    "To speak with a staff member",
+    "To find the nearest container",
+    "To order a new refrigerator",
+    "To have a bulky item removed"
+   ],
+   "correct": 3,
+   "explanation": "A large item, such as a sofa or a refrigerator: large được nói thành bulky. Gặp nhân viên thì giữ máy."
+  },
+  {
+   "number": 89,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t07",
+   "prompt": "Why does the speaker say, \"The one that looks as though it melted is mine\"?",
+   "choices": [
+    "To ask for help with a broken oven",
+    "To make the listeners feel at ease",
+    "To warn the listeners not to touch a shelf",
+    "To advertise some items that are for sale"
+   ],
+   "correct": 1,
+   "explanation": "Khoe chiếc cốc méo trong buổi học đầu tiên của chính mình để người mới đỡ ngại."
+  },
+  {
+   "number": 90,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t07",
+   "prompt": "What does the speaker say about beginners?",
+   "choices": [
+    "They should not use a wheel.",
+    "They usually need several lessons.",
+    "They often use too much force.",
+    "They tend to add too much water."
+   ],
+   "correct": 2,
+   "explanation": "Most beginners press much too hard."
+  },
+  {
+   "number": 91,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t07",
+   "prompt": "What can the listeners do after the twentieth?",
+   "choices": [
+    "Collect their work",
+    "Register for another class",
+    "Use the oven themselves",
+    "Visit an exhibition"
+   ],
+   "correct": 0,
+   "explanation": "You can pick it up any time after the twentieth, it là chiếc cốc họ làm."
+  },
+  {
+   "number": 92,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t08",
+   "prompt": "What has caused a problem on Route 9?",
+   "choices": [
+    "Goods fell from a truck.",
+    "A bridge is being repaired.",
+    "Two cars collided near an airport.",
+    "A sports event has just ended."
+   ],
+   "correct": 0,
+   "explanation": "A truck has lost its load of oranges. Trận đấu tối nay mới diễn ra."
+  },
+  {
+   "number": 93,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t08",
+   "prompt": "Look at the graphic. Which exit does the speaker recommend for people going to the game?",
+   "choices": [
+    "Exit 3",
+    "Exit 4",
+    "Exit 5",
+    "Exit 6"
+   ],
+   "correct": 1,
+   "explanation": "One exit before the airport: sân bay là lối 5, trước nó một lối là 4. Lối 6 là lối quen dùng, nay phải tránh."
+  },
+  {
+   "number": 94,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t08",
+   "prompt": "What can ticket holders do tonight?",
+   "choices": [
+    "Park behind the stadium for free",
+    "Enter the stadium early",
+    "Exchange their tickets",
+    "Ride the train at no cost"
+   ],
+   "correct": 3,
+   "explanation": "They're free for anyone who's holding a ticket to the game, they là các chuyến tàu tăng cường."
+  },
+  {
+   "number": 95,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t09",
+   "prompt": "What does the speaker say about the shipment?",
+   "choices": [
+    "It is missing some boxes.",
+    "It was sent to the wrong warehouse.",
+    "It is larger than expected.",
+    "It will be returned on Friday."
+   ],
+   "correct": 2,
+   "explanation": "Two containers instead of one. Thứ Sáu là ngày dự kiến ban đầu."
+  },
+  {
+   "number": 96,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t09",
+   "prompt": "Look at the graphic. Where will some of the toys be stored temporarily?",
+   "choices": [
+    "In Zone A",
+    "In Zone B",
+    "In Zone C",
+    "In Zone D"
+   ],
+   "correct": 3,
+   "explanation": "Với máy cắt cỏ (lawn mowers), tức khu dụng cụ làm vườn, Zone D. Zone C là chỗ thường ngày, nay không đủ."
+  },
+  {
+   "number": 97,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t09",
+   "prompt": "Why should some listeners speak with the speaker?",
+   "choices": [
+    "To pick up some stickers",
+    "To report a damaged box",
+    "To volunteer for extra work",
+    "To request a day off"
+   ],
+   "correct": 2,
+   "explanation": "Staying an hour late, paid ... If you're willing, come and see me."
+  },
+  {
+   "number": 98,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t10",
+   "prompt": "Why does the speaker reject the lowest offer?",
+   "choices": [
+    "The panels are too heavy.",
+    "Repairs take too long.",
+    "The warranty cannot be extended.",
+    "The company is too far away."
+   ],
+   "correct": 1,
+   "explanation": "Both had waited months for repairs."
+  },
+  {
+   "number": 99,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t10",
+   "prompt": "Look at the graphic. Which company does the speaker prefer?",
+   "choices": [
+    "Nova Roof",
+    "Sunfield",
+    "Helion",
+    "Brightline"
+   ],
+   "correct": 2,
+   "explanation": "Loại Sunfield vì quá ngân sách 56.000, loại Brightline vì sửa chữa chậm. Còn Nova Roof và Helion, Helion bảo hành dài hơn."
+  },
+  {
+   "number": 100,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t10",
+   "prompt": "What are the listeners asked to bring?",
+   "choices": [
+    "Plans of a building",
+    "Lists of customers",
+    "Samples of a material",
+    "Signed copies of a contract"
+   ],
+   "correct": 0,
+   "explanation": "Any drawings of the building in your files."
+  }
+ ]
+}

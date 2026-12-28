@@ -1,0 +1,298 @@
+{
+ "id": "part1-advanced-04",
+ "title": "Part 1 · Mô tả ảnh · Bộ 4",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "photo1",
+   "image": "assets/photos/terminal.jpg",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Some travelers are lined up at a counter.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "Some travelers are walking through a corridor.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "One of the men is setting down his backpack.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "One of the men is opening a suitcase.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo2",
+   "image": "assets/photos/baker.jpg",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "A man is washing some metal trays.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "A man is putting on an apron.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "A man is reaching toward a counter.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "A man is closing the door of an oven.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo3",
+   "image": "assets/photos/hiker.jpg",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "She's taking off her backpack.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-AU",
+     "text": "She's zipping up her jacket.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-AU",
+     "text": "She's picking some leaves from a tree.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-AU",
+     "text": "She's taking a picture outdoors.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo4",
+   "image": "assets/photos/laundry.jpg",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "Some laundry has been hung outside a building.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Some clothes are being folded on a balcony.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Some window shutters are being painted.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-CA",
+     "text": "A rope is being tied to a chimney.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo5",
+   "image": "assets/photos/garden.jpg",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Some vegetables have been placed in baskets.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-GB",
+     "text": "A fence is being put up around a garden.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Some soil is being loaded into a cart.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Some plants are growing in wooden beds.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo6",
+   "image": "assets/photos/airplane.jpg",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "An airplane is taking off from a runway.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-US",
+     "text": "Some passengers are walking down some steps.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-US",
+     "text": "Some vehicles are positioned near an airplane.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-US",
+     "text": "An airplane is being towed into a building.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 1,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo1",
+   "correct": 1,
+   "explanation": "Hai người vừa đi vừa kéo vali trong hành lang sân bay. Ba lô vẫn đeo trên lưng, vali vẫn đóng."
+  },
+  {
+   "number": 2,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo2",
+   "correct": 2,
+   "explanation": "Hai tay ông vươn về phía mặt bàn. Khay và tạp dề có trong ảnh, nhưng tạp dề đã mặc sẵn (putting on là đang mặc vào)."
+  },
+  {
+   "number": 3,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo3",
+   "correct": 3,
+   "explanation": "Cô đang giơ máy chụp ngoài trời. Ba lô và áo khoác là vật có thật trong ảnh nhưng cô không động vào."
+  },
+  {
+   "number": 4,
+   "part": 1,
+   "skill": "photoObjectState",
+   "stimulus": "photo4",
+   "correct": 0,
+   "explanation": "Has been hung tả trạng thái: quần áo đang phơi trên dây. Ba câu kia đều cần có người đang làm."
+  },
+  {
+   "number": 5,
+   "part": 1,
+   "skill": "photoObjectState",
+   "stimulus": "photo5",
+   "correct": 3,
+   "explanation": "Bed ở đây là luống đất có khung gỗ, không phải giường. Hàng rào có sẵn, không ai đang dựng."
+  },
+  {
+   "number": 6,
+   "part": 1,
+   "skill": "photoLocation",
+   "stimulus": "photo6",
+   "correct": 2,
+   "explanation": "Mấy chiếc xe phục vụ đứng quanh máy bay đang đỗ. Không thấy hành khách, và máy bay không di chuyển."
+  }
+ ]
+}

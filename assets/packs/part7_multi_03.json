@@ -1,0 +1,474 @@
+{
+ "id": "part7-multi-03",
+ "title": "Part 7 · Đoạn kép và ba · Bộ 3",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p7k",
+   "passages": [
+    {
+     "kind": "advertisement",
+     "heading": "Apartments for Rent: Quayside Court",
+     "body": "Quayside Court is a renovated warehouse just five minutes on foot from Tollgate Station. Every apartment has a balcony and a fitted kitchen.\n\nUnit 3: one bedroom, first floor, $1,150 per month\nUnit 8: two bedrooms, second floor, $1,480 per month\nUnit 11: two bedrooms, third floor, river view, $1,690 per month\nUnit 14: three bedrooms, fourth floor, river view, $2,100 per month\n\nHeating is included in the rent, but electricity is not. Parking spaces can be rented for $90 per month. Cats and other small pets are welcome. Dogs are not allowed above the first floor. The minimum lease is twelve months.\n\nTo arrange a viewing, write to Samir Khoury at rentals@quayside.example."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Two-bedroom apartment",
+     "body": "To: rentals@quayside.example\nFrom: Bettina Kraus\nDate: February 17\nSubject: Two-bedroom apartment\n\nDear Mr. Khoury,\n\nMy employer is moving me to your city, and I will start work there on April 1. A colleague who lives at Quayside Court suggested that I write to you. She tells me that she has never heard a sound from her neighbors and that repairs are made within a day.\n\nI need two bedrooms, because I work from home twice a week and use one as an office. I would be willing to pay a little more for a view of the river. I have a cat, who is fourteen and spends her days asleep. I do not own a car and have no plans to buy one.\n\nMy one concern is the length of the lease. My contract is for nine months, although it will very likely be extended. Would you consider a shorter period?\n\nI will be in the city on February 26 and 27 and could come to see the apartment on either day.\n\nBettina Kraus"
+    }
+   ]
+  },
+  {
+   "id": "p7l",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "Lindmoor to Dim Its Lights",
+     "body": "LINDMOOR (March 3)—From April 1, most street lamps in Lindmoor will be switched off between midnight and 5:00 A.M. The town council approved the plan last night by seven votes to four. It is expected to save $85,000 a year, which will be spent on repairing roads.\n\nLamps will stay on around the hospital, outside the railway station, and at all pedestrian crossings. \"We are not plunging anyone into darkness,\" said council member Ruben Castell, who proposed the plan. The neighboring town of Fairhaven made the same change two years ago, he noted, and the number of accidents there has not risen.\n\nOpponents had asked for lamps that grow brighter when someone walks by. The council judged that these would cost too much to install. The plan will be reviewed in October, and residents may send their comments to the town hall until September 15."
+    },
+    {
+     "kind": "letter",
+     "body": "To the Editor:\n\nI read your article \"Lindmoor to Dim Its Lights\" (March 3) with interest, because I am a baker, and I walk to my shop on Orchard Lane at three every morning.\n\nI do not object to saving money. I do object to the comparison with Fairhaven, a quiet place with hardly anyone on the streets after ten. Lindmoor has two factories that run all night, and some three hundred of us walk to or from work in the small hours. Nobody on the council seems to have asked us what we think.\n\nLast week, I wrote to Mr. Castell and invited him to walk with me on the first of April. To his credit, he has accepted. We will meet outside the railway station at three, and anyone who would like to join us is welcome. Bring a flashlight. You will not need it until we leave the station.\n\nIris Kettering"
+    }
+   ]
+  },
+  {
+   "id": "p7m",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "Quill & Press: Business Cards",
+     "body": "Choose your paper (price per 100 cards)\nClassic: smooth, white, $24\nLinen: lightly textured, $32\nCotton: extra thick, $45\n\nRounded corners cost an additional $5 per 100 cards.\n\nPrinting takes four business days. With our rush service, cards are ready in one business day for an extra $20 per order.\n\nOrders of 500 cards or more are delivered free of charge. For smaller orders, delivery is $8.\n\nBefore we print anything, we will send you a digital proof, and we begin as soon as you approve it. If you find a mistake after that, we can reprint the cards at the regular price."
+    },
+    {
+     "kind": "order form",
+     "heading": "Quill & Press: Order 6092",
+     "body": "Date: Monday, April 14\nCustomer: Oriol Vidal, Vidal Acoustics\nQuantity: 600 (Oriol Vidal, 300; Janet Brook, 300)\nPaper: Linen\nCorners: Rounded\nService: Standard\nProof sent: April 14\nProof approved by: O. Vidal, April 15"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Order 6092",
+     "body": "To: Quill & Press\nFrom: Oriol Vidal\nDate: Tuesday, April 22\nSubject: Order 6092\n\nHello,\n\nThe cards for Order 6092 arrived yesterday, and the paper is even nicer than I had imagined. Unfortunately, there is a mistake on the ones for my colleague. Her e-mail address has one letter missing. I have looked at the proof again, and I must admit that the mistake is there as well. I checked my own card carefully and hers hardly at all.\n\nI would therefore like to order 300 more for Ms. Brook, on the same paper. The correct address is attached. She leaves for a trade fair in Milan on Friday morning, so I need them by Thursday, which means that the standard service will not do.\n\nOne more thing. The rounded corners look fine on mine, but Ms. Brook would rather have square ones this time.\n\nOriol Vidal"
+    }
+   ]
+  },
+  {
+   "id": "p7n",
+   "passages": [
+    {
+     "kind": "memo",
+     "heading": "New carpets",
+     "body": "To: All Staff\nFrom: Gareth Pugh, Office Services\nDate: July 1\n\nNew carpets will be laid on every floor during July. Each floor will be closed for two working days. Please pack your personal items into the boxes provided by the evening before.\n\nFloor 1 (Sales): July 8–9\nFloor 2 (Design): July 10–11\nFloor 3 (Finance): July 15–16\nFloor 4 (Legal): July 17–18\n\nWhile your floor is closed, you may work from home or use a desk in the training center across the street. The training center has only 30 places, which must be reserved with my assistant, Nadia Rehman.\n\nComputers will be moved by the contractor. Please do not carry them yourself."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Carpets on our floor",
+     "body": "To: Gareth Pugh\nFrom: Sunniva Dahl\nDate: July 2\nSubject: Carpets on our floor\n\nDear Gareth,\n\nThe dates for our floor could hardly be worse. The half-year accounts are due on July 17, and eleven of us will be working late all that week. We also need the large printers, and there are none in the training center.\n\nWould it be possible for us to trade with another department? I have spoken with Arturo Bassi in Design, who says that his team could easily go later.\n\nSunniva"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Change to the carpet schedule",
+     "body": "To: All Staff\nFrom: Gareth Pugh\nDate: July 4\nSubject: Change to the carpet schedule\n\nDear colleagues,\n\nFinance and Design have agreed to trade dates. All other dates remain the same. My thanks to both teams.\n\nNew carpets give off a strong smell for a day or two, so the windows will be left open on the first night. Please clear all papers from your desks before you leave, or you may find them in the street.\n\nFinally, Nadia will be on vacation from July 7 until the end of the month. While she is away, Felix Amadi will take over her duties.\n\nGareth"
+    }
+   ]
+  },
+  {
+   "id": "p7o",
+   "passages": [
+    {
+     "kind": "announcement",
+     "heading": "Design a Bench for Wharf Park",
+     "body": "The city of Norholt invites designers to create a wooden or recycled bench for Wharf Park.\n\nRules\nEach designer or team may submit one design.\nThe bench must seat at least three people.\nBuilding one bench may not cost more than $1,200.\nEntries are due by May 31.\n\nPrizes\nFirst prize: $5,000, and twenty benches will be installed in the park\nSecond prize: $2,000\nPublic's choice: $1,000, decided by an online vote in June\n\nThe first two prizes are awarded by a jury. Results will be announced on July 10."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Two questions about the contest",
+     "body": "To: Norholt Parks Department\nFrom: Cosima Reiter\nDate: May 12\nSubject: Two questions about the contest\n\nHello,\n\nI am preparing an entry together with a fellow student, and I have two questions.\n\nOur bench is made from old fishing nets that are melted and pressed into boards. The harbor authority gives us the nets for nothing, but the pressing is costly, and our first bench came to $1,350. If twenty were made at once, we believe that the cost would fall to about $900 each. Which figure counts?\n\nSecond, we have drawn the bench with a small table in the middle, so that people can play chess. This leaves room for two people, one at each end. Would that be a problem?\n\nCosima Reiter"
+    },
+    {
+     "kind": "article",
+     "heading": "Bench Made of Nets Wins Over the Public",
+     "body": "NORHOLT (July 11)—Catch, a bench made of old fishing nets, received more than half of the 4,100 votes that were cast online in the city's design contest. The jury saw things differently. It gave first prize to an oak bench by the architect Piet Vos and second prize to a folding bench from the studio Halvorsen.\n\nCatch seats four. Its designers, Cosima Reiter and Jonah Adeleke, are both in their final year at Norholt College of Art. An early version, Reiter said, had included a chess table. \"We took it out after a helpful e-mail from the parks department,\" she said. \"Then we made the bench longer, just to be safe.\"\n\nThe pair may yet see their work by the water. The harbor authority, which supplied the nets, has asked them what ten benches would cost."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 176,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7k",
+   "prompt": "What is true about all of the apartments?",
+   "choices": [
+    "They look out over a river.",
+    "They come with a parking space.",
+    "The rent covers the cost of heating.",
+    "They are in a newly constructed building."
+   ],
+   "correct": 2,
+   "explanation": "Heating is included in the rent. Toà nhà là nhà kho cải tạo (renovated), không phải xây mới."
+  },
+  {
+   "number": 177,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "Which apartment would most likely suit Ms. Kraus?",
+   "choices": [
+    "Unit 3",
+    "Unit 8",
+    "Unit 11",
+    "Unit 14"
+   ],
+   "correct": 2,
+   "explanation": "Cần hai phòng ngủ nên còn Unit 8 và Unit 11. Cô chịu trả thêm để có cảnh sông: Unit 11."
+  },
+  {
+   "number": 178,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "What condition in the advertisement could be a problem for Ms. Kraus?",
+   "choices": [
+    "The minimum rental period",
+    "The rule about animals",
+    "The price of parking",
+    "The date of the viewing"
+   ],
+   "correct": 0,
+   "explanation": "Hợp đồng thuê tối thiểu mười hai tháng, còn hợp đồng làm việc của cô chỉ chín tháng. Mèo thì được nuôi."
+  },
+  {
+   "number": 179,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7k",
+   "prompt": "What is suggested about Ms. Kraus's colleague?",
+   "choices": [
+    "She will share an apartment with Ms. Kraus.",
+    "She is planning to move out in April.",
+    "She works for Mr. Khoury.",
+    "She is satisfied with her apartment."
+   ],
+   "correct": 3,
+   "explanation": "Hàng xóm yên tĩnh, hỏng gì sửa trong ngày, và còn giới thiệu cho người khác."
+  },
+  {
+   "number": 180,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7k",
+   "prompt": "How does Ms. Kraus plan to use one of the bedrooms?",
+   "choices": [
+    "As a room for guests",
+    "As a place to work",
+    "As storage space",
+    "As a room for her cat"
+   ],
+   "correct": 1,
+   "explanation": "I work from home twice a week and use one as an office."
+  },
+  {
+   "number": 181,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7l",
+   "prompt": "How will the money that is saved be used?",
+   "choices": [
+    "To expand a hospital",
+    "To install brighter lamps",
+    "To lower local taxes",
+    "To improve some roads"
+   ],
+   "correct": 3,
+   "explanation": "Will be spent on repairing roads. Đèn tự sáng thì hội đồng đã bác vì quá đắt."
+  },
+  {
+   "number": 182,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7l",
+   "prompt": "In the article, the word \"judged\" in paragraph 3 is closest in meaning to",
+   "choices": [
+    "criticized",
+    "competed",
+    "sentenced",
+    "concluded"
+   ],
+   "correct": 3,
+   "explanation": "Judged that ...: nhận định, đi đến kết luận rằng. Sentenced là nghĩa xét xử ở toà."
+  },
+  {
+   "number": 183,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7l",
+   "prompt": "Why did Ms. Kettering write the letter?",
+   "choices": [
+    "To support a proposal made by a council member",
+    "To point out a weakness in an argument",
+    "To thank the council for a decision",
+    "To report an accident near a factory"
+   ],
+   "correct": 1,
+   "explanation": "I do object to the comparison with Fairhaven: hai thị trấn khác nhau nên lập luận của ông Castell không vững."
+  },
+  {
+   "number": 184,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "What is suggested about the place where the walk will begin?",
+   "choices": [
+    "It is next to Ms. Kettering's bakery.",
+    "It is closed until five in the morning.",
+    "It was recently renovated.",
+    "Its lights will stay on at night."
+   ],
+   "correct": 3,
+   "explanation": "Gặp trước nhà ga, mà bài báo nói đèn ngoài ga vẫn bật. Vì vậy rời ga mới cần đèn pin."
+  },
+  {
+   "number": 185,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "What is indicated about the person who accepted Ms. Kettering's invitation?",
+   "choices": [
+    "He came up with the plan.",
+    "He voted against the plan.",
+    "He works at a factory at night.",
+    "He used to live in Fairhaven."
+   ],
+   "correct": 0,
+   "explanation": "Người nhận lời là ông Castell, và bài báo ghi who proposed the plan."
+  },
+  {
+   "number": 186,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7m",
+   "prompt": "According to the Web page, what is true about every order?",
+   "choices": [
+    "Customers see a design before it is printed.",
+    "It is delivered within four days.",
+    "Delivery is included in the price.",
+    "It is printed on recycled paper that is extra thick."
+   ],
+   "correct": 0,
+   "explanation": "Before we print anything, we will send you a digital proof. Miễn phí giao hàng chỉ từ 500 thẻ."
+  },
+  {
+   "number": 187,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "What is indicated about the delivery of Order 6092?",
+   "choices": [
+    "It was late.",
+    "It was free.",
+    "It cost $8.",
+    "It was sent in two parts."
+   ],
+   "correct": 1,
+   "explanation": "Đơn 600 thẻ, vượt mức 500 nên không mất phí giao hàng."
+  },
+  {
+   "number": 188,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "What will Mr. Vidal most likely have to do?",
+   "choices": [
+    "Return the original cards",
+    "Pay for the replacement cards",
+    "Approve the first proof again",
+    "Collect the new cards in person"
+   ],
+   "correct": 1,
+   "explanation": "Lỗi có sẵn trong bản mẫu ông đã duyệt ngày 15/4, mà trang web nói lỗi phát hiện sau khi duyệt thì in lại theo giá thường."
+  },
+  {
+   "number": 189,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "How much will Mr. Vidal most likely be charged for faster printing?",
+   "choices": [
+    "$5",
+    "$8",
+    "$20",
+    "$32"
+   ],
+   "correct": 2,
+   "explanation": "Dịch vụ thường mất bốn ngày làm việc, không kịp thứ Năm, nên phải dùng rush service: thêm 20 đô."
+  },
+  {
+   "number": 190,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7m",
+   "prompt": "How will the new cards be different from the first ones?",
+   "choices": [
+    "They will have a smoother surface.",
+    "They will be printed on thicker paper.",
+    "Their corners will be square.",
+    "They will not show an e-mail address."
+   ],
+   "correct": 2,
+   "explanation": "Ms. Brook would rather have square ones this time. Giấy vẫn như cũ."
+  },
+  {
+   "number": 191,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7n",
+   "prompt": "According to the memo, what should employees not do?",
+   "choices": [
+    "Work from home",
+    "Move their own computers",
+    "Pack their belongings",
+    "Use the training center"
+   ],
+   "correct": 1,
+   "explanation": "Computers will be moved by the contractor. Please do not carry them yourself."
+  },
+  {
+   "number": 192,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "On what floor does Ms. Dahl most likely work?",
+   "choices": [
+    "Floor 1",
+    "Floor 2",
+    "Floor 3",
+    "Floor 4"
+   ],
+   "correct": 2,
+   "explanation": "Lịch trùng tuần chốt sổ ngày 17/7 và cô lo báo cáo tài chính nửa năm: phòng Finance, tầng 3. Design là phòng cô xin đổi."
+  },
+  {
+   "number": 193,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "When will new carpets be laid in the Design department?",
+   "choices": [
+    "On July 8–9",
+    "On July 10–11",
+    "On July 15–16",
+    "On July 17–18"
+   ],
+   "correct": 2,
+   "explanation": "Lịch cũ của Design là 10–11/7. Đổi cho Finance nên thành 15–16/7."
+  },
+  {
+   "number": 194,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7n",
+   "prompt": "Why are employees asked to clear their desks?",
+   "choices": [
+    "Wind could carry their papers away.",
+    "Dust could damage their documents.",
+    "Cleaners will be working at night.",
+    "Other employees will use the desks."
+   ],
+   "correct": 0,
+   "explanation": "Cửa sổ mở suốt đêm, or you may find them in the street: giấy tờ có thể bay ra đường."
+  },
+  {
+   "number": 195,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "What should an employee who wants a desk in the training center on July 17 do?",
+   "choices": [
+    "Write to Ms. Rehman",
+    "Contact Mr. Amadi",
+    "Speak with Mr. Bassi",
+    "Ask Ms. Dahl for a place"
+   ],
+   "correct": 1,
+   "explanation": "Chỗ ngồi phải đặt qua Nadia Rehman, nhưng cô nghỉ từ 7/7 và Felix Amadi làm thay."
+  },
+  {
+   "number": 196,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7o",
+   "prompt": "What is indicated about the contest?",
+   "choices": [
+    "Each participant may enter only once.",
+    "It is open only to students of design.",
+    "All of the prizes are decided by a vote.",
+    "Entries must be built out of wood."
+   ],
+   "correct": 0,
+   "explanation": "Each designer or team may submit one design. Vật liệu tái chế cũng được, và chỉ một giải do bỏ phiếu."
+  },
+  {
+   "number": 197,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "Why did Ms. Reiter ask about the cost?",
+   "choices": [
+    "She had to pay for some old nets.",
+    "She could not afford the entry fee.",
+    "She thought the prizes were too small.",
+    "Her first bench was over the limit."
+   ],
+   "correct": 3,
+   "explanation": "Chiếc đầu tốn 1.350 đô, còn thể lệ giới hạn 1.200 đô. Lưới thì được cho không."
+  },
+  {
+   "number": 198,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "What did the parks department most likely tell Ms. Reiter?",
+   "choices": [
+    "Her material was not acceptable.",
+    "Her entry had arrived after the deadline.",
+    "Her bench was too long for the park.",
+    "Her design did not have enough seats."
+   ],
+   "correct": 3,
+   "explanation": "Thể lệ yêu cầu ít nhất ba chỗ, bản vẽ đầu chỉ có hai. Sau e-mail trả lời, họ bỏ bàn cờ và làm ghế dài ra."
+  },
+  {
+   "number": 199,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "How much prize money did Ms. Reiter and Mr. Adeleke most likely receive?",
+   "choices": [
+    "$1,000",
+    "$2,000",
+    "$3,000",
+    "$5,000"
+   ],
+   "correct": 0,
+   "explanation": "Họ thắng phần bỏ phiếu trực tuyến, tức giải Public's choice: 1.000 đô. Hai giải của ban giám khảo về tay người khác."
+  },
+  {
+   "number": 200,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7o",
+   "prompt": "What does the article suggest about Catch?",
+   "choices": [
+    "It will replace an oak bench in the park.",
+    "It might be placed near the harbor.",
+    "It will be sold by the studio Halvorsen.",
+    "It was designed by a team of architects."
+   ],
+   "correct": 1,
+   "explanation": "May yet see their work by the water, và cảng vụ đã hỏi giá mười chiếc."
+  }
+ ]
+}
