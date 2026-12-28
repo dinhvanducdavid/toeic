@@ -1,0 +1,631 @@
+{
+ "id": "part4-advanced-02",
+ "title": "Part 4 · Bài nói · Bộ 2",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "t01",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Good morning, Ms. Okafor. It's Dennis at Corner Frames. I've finished four of the five photographs that you left with us, and they look wonderful. The fifth is the large one of the harbor. When I took it out of the tube, I noticed a small tear along the bottom edge. It'll be hidden if we use a slightly wider border, and that wouldn't cost you any more. But I didn't want to go ahead without asking you. Could you call me back today? I'm here until five. Tomorrow I'll be at a craft fair, and my assistant won't be able to make that decision for you."
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "Attention, passengers on Flight 672 to Vancouver. Our aircraft has arrived, but the cabin crew are on a connecting flight that landed a few minutes ago. We now expect to begin boarding at three twenty, about thirty-five minutes later than planned. I know that some of you have tight connections. Our staff in Vancouver have your names, and they'll meet you at the door of the aircraft. Also, this flight is completely full. If you have a large carry-on bag, we'd be grateful if you'd let us check it for you now, at no charge. Just bring it to the desk at Gate 14."
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Thanks for coming, everyone. As you know, we've had trouble filling the early shift at the bakery. Last month, I asked for ideas, and Rosa from the pastry team came up with one I really like. Instead of five eight-hour days, anyone on the early shift could work four ten-hour days and have a three-day weekend. We'd like to try it for eight weeks, starting on March first. Nobody has to take part. If you're interested, put your name on the sheet outside my office by Friday. And Rosa, please come and see me afterward. We give a hundred-dollar bonus for every suggestion we use."
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "And now for some local news. After two years of work, the Hartley Library will finally open its doors again this Saturday. Visitors will find a children's area that's twice the size of the old one, along with a recording studio that anyone with a library card can use. The project was originally expected to take just one year, but builders discovered an old well under the main hall, and it had to be studied before work could go on. You can now see it through a glass panel in the floor. The mayor will speak at ten o'clock. If you'd like a guided tour, reserve a place on the library's Web site, because they're filling up fast."
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "Welcome to the Belmonte Chocolate Factory. My name's Oscar, and I'll be showing you around this afternoon. We'll begin in the roasting room, then see how the bars are molded and wrapped. Now, I have to ask you to put your phones and cameras in the lockers behind you. Some of our machines were designed here, and our competitors would love to see them. Don't worry, there's a spot at the end where you can take as many pictures as you like. One more thing. We normally finish in the tasting room, but it's being painted this week. So instead, each of you will get a box of samples to take home."
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "You've reached the box office of the Lyric Theater. Our spring season opens on April fourth with the musical Paper Moons, and tickets go on sale to the public next Monday at ten A.M. Season subscribers can buy theirs now by entering the code printed on the back of their card. Please note that we no longer mail paper tickets. They'll be sent to your phone, or you can collect them here on the day of the performance. If you're bringing a group of twelve or more, hang up and call our group sales team at extension thirty instead. They can arrange a discount and a tour of the stage."
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Good afternoon. I'm Dr. Paul Lindgren, and I'm responsible for safety in this laboratory. Before you start work next week, each of you has to spend an hour with me. Most of what I'll say is on the card in your pocket. Glasses on, hair tied back, no food. You've heard it all before. So I'd rather show you something. This is a photograph of the bench by the window, taken last October. That hole was made by a single drop from a bottle with no label. Nobody was hurt, but we were lucky. So for the rest of this session, we're going to practice labeling. Please open the box in front of you and take out the pen."
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Hello, everyone, and welcome to Mount Corrin National Park. I'm Heather, one of the rangers. You've got the whole afternoon to explore, but there are a couple of things you should know. The eight-kilometer trail is closed today, because a tree has fallen across it. If you were hoping for a long walk with a view, take the route to the summit instead, but only if you can start in the next half hour. It gets dark by six. For families, I'd suggest the path around the lake. Please write your name in the book by the door before you set off, and cross it out when you return. That's how we know that everyone's back safely."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "trail list",
+     "heading": "Mount Corrin: Walking Trails",
+     "body": "Lake Path   2 km\nForest Loop   5 km\nRidge Trail   8 km\nSummit Route   12 km"
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Good morning, all. Let's get started. You should have the agenda in front of you, but there's one change. The figures for the budget review won't be ready until Thursday, so we'll skip that and move everything else up by half an hour. That means we should be finished by ten thirty. Before I hand over to Sam, a quick word about the move. I know that many of you are worried about parking at the new building. Tom's found a garage two minutes away, and the company will pay for it. He'll give you the details himself. If you have any questions for him, hold on to them until then. All right, Sam, it's all yours."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "agenda",
+     "heading": "Staff Meeting: March 6",
+     "body": "9:00   Budget review (Lena Ortiz)\n9:30   New security badges (Sam Cole)\n10:00   Client survey results (Priya Nair)\n10:30   Office move (Tom Weller)"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Now, let's look at what our customers told us. We asked everyone who ate here in January what would bring them back more often. I'm not surprised by the top answer, but staying open later would mean hiring four more people, and we can't afford that this year. The second one is a different matter. Our chef has been experimenting at home, and she'll have five new dishes ready for the April menu. As for outdoor seating, the city has turned us down twice. Still, a new council was elected last week. I'll be sending in another application on Monday. In the meantime, please take a menu card and tell me which of the five dishes you'd order."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "survey results",
+     "heading": "What Would Bring You Back More Often?",
+     "body": "Later opening hours   41%\nMore vegetarian dishes   28%\nOutdoor seating   19%\nLive music   12%"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 71,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t01",
+   "prompt": "Where does the speaker most likely work?",
+   "choices": [
+    "At a photography studio",
+    "At a harbor office",
+    "At a framing shop",
+    "At an art museum"
+   ],
+   "correct": 2,
+   "explanation": "Corner Frames, border và ảnh khách để lại: tiệm đóng khung. Harbor chỉ là chủ đề của bức ảnh."
+  },
+  {
+   "number": 72,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t01",
+   "prompt": "What did the speaker discover?",
+   "choices": [
+    "A picture has been lost.",
+    "A tube was mislabeled.",
+    "A payment is overdue.",
+    "An item is slightly damaged."
+   ],
+   "correct": 3,
+   "explanation": "A small tear along the bottom edge: vết rách nhỏ."
+  },
+  {
+   "number": 73,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t01",
+   "prompt": "What is the listener asked to do?",
+   "choices": [
+    "Visit a craft fair",
+    "Choose a cheaper frame",
+    "Return a call today",
+    "Speak to an assistant"
+   ],
+   "correct": 2,
+   "explanation": "Could you call me back today? Trợ lý thì không quyết định được."
+  },
+  {
+   "number": 74,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t02",
+   "prompt": "What is causing the delay?",
+   "choices": [
+    "An aircraft needs to be repaired.",
+    "Some crew members are not there yet.",
+    "The weather conditions in Vancouver are bad.",
+    "A gate has been changed."
+   ],
+   "correct": 1,
+   "explanation": "The cabin crew are on a connecting flight. Máy bay thì đã đến."
+  },
+  {
+   "number": 75,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t02",
+   "prompt": "What will happen in Vancouver?",
+   "choices": [
+    "Meals will be provided.",
+    "Staff will meet some passengers.",
+    "Bags will be inspected.",
+    "Hotel rooms will be offered."
+   ],
+   "correct": 1,
+   "explanation": "They'll meet you at the door of the aircraft, dành cho khách nối chuyến gấp."
+  },
+  {
+   "number": 76,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t02",
+   "prompt": "Why does the speaker say, \"this flight is completely full\"?",
+   "choices": [
+    "To apologize for a booking error",
+    "To ask for volunteers to take another flight",
+    "To discourage passengers from changing seats",
+    "To explain why bags should be checked"
+   ],
+   "correct": 3,
+   "explanation": "Ngay sau đó là lời mời gửi hành lý to miễn phí, vì khoang trên sẽ không đủ chỗ."
+  },
+  {
+   "number": 77,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t03",
+   "prompt": "What is the speaker mainly discussing?",
+   "choices": [
+    "A new line of pastries",
+    "A plan to open on weekends",
+    "A series of job interviews",
+    "A change to work schedules"
+   ],
+   "correct": 3,
+   "explanation": "Bốn ngày mười tiếng thay cho năm ngày tám tiếng."
+  },
+  {
+   "number": 78,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t03",
+   "prompt": "What are interested listeners asked to do?",
+   "choices": [
+    "Send an e-mail",
+    "Sign up on a sheet",
+    "Attend a second meeting",
+    "Speak with Rosa"
+   ],
+   "correct": 1,
+   "explanation": "Put your name on the sheet outside my office by Friday."
+  },
+  {
+   "number": 79,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t03",
+   "prompt": "What is suggested about Rosa?",
+   "choices": [
+    "She will manage the early shift.",
+    "She has recently been hired.",
+    "She will receive some extra money.",
+    "She wants to change teams."
+   ],
+   "correct": 2,
+   "explanation": "Ý tưởng của Rosa được dùng, và mỗi ý được dùng có thưởng một trăm đô. Phải ghép hai chi tiết."
+  },
+  {
+   "number": 80,
+   "part": 4,
+   "skill": "listenGist",
+   "stimulus": "t04",
+   "prompt": "What is the news report mainly about?",
+   "choices": [
+    "The election of a mayor",
+    "The reopening of a library",
+    "The discovery of a lost book",
+    "The closing of a recording studio"
+   ],
+   "correct": 1,
+   "explanation": "Will finally open its doors again this Saturday."
+  },
+  {
+   "number": 81,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t04",
+   "prompt": "Why did the project take longer than expected?",
+   "choices": [
+    "Something was found beneath the building.",
+    "Funding for the project was not approved in time.",
+    "A children's area had to be redesigned.",
+    "Some builders left for another job."
+   ],
+   "correct": 0,
+   "explanation": "Discovered an old well under the main hall: under được nói thành beneath."
+  },
+  {
+   "number": 82,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t04",
+   "prompt": "What does the speaker recommend doing online?",
+   "choices": [
+    "Applying for a card",
+    "Booking a tour",
+    "Watching a speech",
+    "Making a donation"
+   ],
+   "correct": 1,
+   "explanation": "If you'd like a guided tour, reserve a place on the library's Web site."
+  },
+  {
+   "number": 83,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t05",
+   "prompt": "What are the listeners asked to do?",
+   "choices": [
+    "Put on protective clothing",
+    "Stay behind a line",
+    "Wash their hands",
+    "Store their devices"
+   ],
+   "correct": 3,
+   "explanation": "Put your phones and cameras in the lockers."
+  },
+  {
+   "number": 84,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t05",
+   "prompt": "What does the speaker mean when he says, \"our competitors would love to see them\"?",
+   "choices": [
+    "The factory often sells its old machines.",
+    "Other companies have visited the factory.",
+    "Some equipment must be kept secret.",
+    "A new product has become popular."
+   ],
+   "correct": 2,
+   "explanation": "Câu này giải thích vì sao không được chụp ảnh: máy do nhà máy tự thiết kế."
+  },
+  {
+   "number": 85,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t05",
+   "prompt": "Why will the listeners not visit the tasting room?",
+   "choices": [
+    "It is being painted.",
+    "It is reserved for staff.",
+    "It is too small for the group.",
+    "It closes in the afternoon."
+   ],
+   "correct": 0,
+   "explanation": "It's being painted this week, nên khách được tặng hộp kẹo thay thế."
+  },
+  {
+   "number": 86,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t06",
+   "prompt": "What will happen next Monday?",
+   "choices": [
+    "A musical will be performed for the first time.",
+    "Tickets will become available to everyone.",
+    "A new box office will open.",
+    "Subscription prices will increase."
+   ],
+   "correct": 1,
+   "explanation": "Tickets go on sale to the public next Monday. Buổi diễn đầu tiên là ngày 4 tháng Tư."
+  },
+  {
+   "number": 87,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t06",
+   "prompt": "What has the theater stopped doing?",
+   "choices": [
+    "Offering group discounts",
+    "Selling tickets at the door",
+    "Printing codes on cards",
+    "Sending tickets by mail"
+   ],
+   "correct": 3,
+   "explanation": "We no longer mail paper tickets."
+  },
+  {
+   "number": 88,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t06",
+   "prompt": "Who should call extension thirty?",
+   "choices": [
+    "People organizing a large group",
+    "People who have lost one of their tickets",
+    "People who want to subscribe",
+    "People applying for a job"
+   ],
+   "correct": 0,
+   "explanation": "A group of twelve or more."
+  },
+  {
+   "number": 89,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t07",
+   "prompt": "Who most likely are the listeners?",
+   "choices": [
+    "New laboratory workers",
+    "Safety inspectors",
+    "Medical patients",
+    "Professional photographers"
+   ],
+   "correct": 0,
+   "explanation": "Before you start work next week, each of you has to spend an hour with me."
+  },
+  {
+   "number": 90,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t07",
+   "prompt": "Why does the speaker show a photograph?",
+   "choices": [
+    "To introduce a former colleague",
+    "To show where to find some supplies",
+    "To illustrate the result of a mistake",
+    "To compare two pieces of equipment"
+   ],
+   "correct": 2,
+   "explanation": "Lỗ thủng trên bàn do một giọt từ chai không dán nhãn."
+  },
+  {
+   "number": 91,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t07",
+   "prompt": "What will the listeners do next?",
+   "choices": [
+    "Take a written test",
+    "Practice a procedure",
+    "Clean a workbench",
+    "Tour a building"
+   ],
+   "correct": 1,
+   "explanation": "We're going to practice labeling."
+  },
+  {
+   "number": 92,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t08",
+   "prompt": "Look at the graphic. Which trail is closed today?",
+   "choices": [
+    "Lake Path",
+    "Forest Loop",
+    "Ridge Trail",
+    "Summit Route"
+   ],
+   "correct": 2,
+   "explanation": "The eight-kilometer trail: tra bảng thấy 8 km là Ridge Trail."
+  },
+  {
+   "number": 93,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t08",
+   "prompt": "Why should some listeners leave soon?",
+   "choices": [
+    "To avoid heavy rain",
+    "To join a guided group",
+    "To catch a bus",
+    "To return before dark"
+   ],
+   "correct": 3,
+   "explanation": "Chỉ đi đường lên đỉnh nếu xuất phát trong nửa tiếng tới, vì It gets dark by six."
+  },
+  {
+   "number": 94,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t08",
+   "prompt": "What are the listeners asked to do before they start walking?",
+   "choices": [
+    "Write down their names",
+    "Pick up a map",
+    "Pay an entrance fee",
+    "Fill their water bottles"
+   ],
+   "correct": 0,
+   "explanation": "Write your name in the book by the door before you set off."
+  },
+  {
+   "number": 95,
+   "part": 4,
+   "skill": "listenDetail",
+   "stimulus": "t09",
+   "prompt": "Why will a topic be skipped?",
+   "choices": [
+    "Some information is not available yet.",
+    "A speaker is out of the office.",
+    "A meeting room is needed by another department.",
+    "A problem has already been solved."
+   ],
+   "correct": 0,
+   "explanation": "The figures for the budget review won't be ready until Thursday."
+  },
+  {
+   "number": 96,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t09",
+   "prompt": "Look at the graphic. What time will Priya Nair begin speaking?",
+   "choices": [
+    "At 9:00",
+    "At 9:30",
+    "At 10:00",
+    "At 10:30"
+   ],
+   "correct": 1,
+   "explanation": "Bỏ mục đầu và mọi mục khác sớm hơn nửa tiếng: phần của Priya từ 10:00 thành 9:30."
+  },
+  {
+   "number": 97,
+   "part": 4,
+   "skill": "listenParaphrase",
+   "stimulus": "t09",
+   "prompt": "What does the speaker say about parking at the new building?",
+   "choices": [
+    "It will be limited to managers.",
+    "It is located directly under the building.",
+    "It will be paid for by the company.",
+    "It will not be available at first."
+   ],
+   "correct": 2,
+   "explanation": "Tom's found a garage two minutes away, and the company will pay for it."
+  },
+  {
+   "number": 98,
+   "part": 4,
+   "skill": "listenInference",
+   "stimulus": "t10",
+   "prompt": "What type of business does the speaker most likely work for?",
+   "choices": [
+    "A hotel",
+    "A supermarket",
+    "A concert hall",
+    "A restaurant"
+   ],
+   "correct": 3,
+   "explanation": "Everyone who ate here, chef và menu."
+  },
+  {
+   "number": 99,
+   "part": 4,
+   "skill": "listenGraphic",
+   "stimulus": "t10",
+   "prompt": "Look at the graphic. What percentage of customers asked for the change that will be made in April?",
+   "choices": [
+    "12%",
+    "19%",
+    "28%",
+    "41%"
+   ],
+   "correct": 2,
+   "explanation": "Tháng Tư có năm món mới, là câu trả lời đứng thứ hai: món chay, 28%."
+  },
+  {
+   "number": 100,
+   "part": 4,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "t10",
+   "prompt": "Why does the speaker say, \"a new council was elected last week\"?",
+   "choices": [
+    "To suggest that a request may now be approved",
+    "To encourage the listeners to vote",
+    "To explain why an outdoor project was canceled",
+    "To announce that she has a new position"
+   ],
+   "correct": 0,
+   "explanation": "Thành phố đã từ chối hai lần. Still và việc nộp đơn lại cho thấy bà hy vọng hội đồng mới sẽ duyệt."
+  }
+ ]
+}

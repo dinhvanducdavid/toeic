@@ -1,0 +1,1187 @@
+{
+ "id": "part3-advanced-02",
+ "title": "Part 3 · Hội thoại · Bộ 2",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "c01",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    },
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "Tara, I've just heard from Leon Marsh's publisher. He's agreed to read from his new novel here on the twelfth."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "That's fantastic! His last event in the city drew over two hundred people, though. We can barely fit sixty between the shelves."
+    },
+    {
+     "speaker": "M-US",
+     "text": "I know. I was wondering about the community hall across the road. It's free that evening, and they'd let us have it for a small donation."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "That would solve the seating. But then how would we sell the books? People won't cross the road afterward just to pay for one."
+    },
+    {
+     "speaker": "M-US",
+     "text": "We could set up a table by the exit and take the card reader over."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "All right. I'll order two hundred copies today, since the distributor needs ten days."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    },
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Hi, I rented a van from you this morning. The name's Elena Brandt. I'm supposed to bring it back by six, but I'm stuck in traffic outside Denton."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Thanks for letting us know. Our counter closes at six, but the lot stays open. You can leave the van in any space marked in yellow and drop the key in the box by the door."
+    },
+    {
+     "speaker": "W-US",
+     "text": "Oh, that's a relief. Will I be charged for a second day?"
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Not if it's here before we open tomorrow. Just make sure that you fill the tank first. Otherwise, we have to add a fee."
+    },
+    {
+     "speaker": "W-US",
+     "text": "There's a gas station right in front of me, actually."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Perfect. And please take a photo of the dashboard when you park, in case there's any question about it later."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    },
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Good morning. Pulse Fitness, Dana speaking."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Hello. I've been a member for a couple of years, but my company's sending me to Oslo for three months. Is there any way to stop my payments while I'm gone?"
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Yes, we can put your membership on hold for up to six months. There's no charge, but we do need two weeks' notice."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Ah. I'm leaving next Friday."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Then you'd have to pay for May, I'm afraid, and the hold would start in June. Although, wait. If your employer writes a short letter, we can treat it as a work transfer, and there's no notice period for those."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "That's easy enough. I'll ask my manager this afternoon."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Great. Just e-mail it to us, and I'll take care of the rest."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    },
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "So, have you both looked at the bids for the courtyard?"
+    },
+    {
+     "speaker": "W-CA",
+     "text": "I have. Greenway's is the lowest, but it covers only the planting. They wouldn't look after it once it's finished."
+    },
+    {
+     "speaker": "M-US",
+     "text": "And who's going to water everything in July? We tried doing that ourselves with the roof garden, and it lasted about a month."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "That's my worry, too. What about Fenn and Sons?"
+    },
+    {
+     "speaker": "W-CA",
+     "text": "They'd come every two weeks for a year. It's four thousand more, though."
+    },
+    {
+     "speaker": "M-US",
+     "text": "We spent nearly that much replacing dead plants on the roof."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Good point. Let's go with them, then. Sophie, could you ask them whether they'd be able to start before the summer party?"
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Sure. I'll call them right after this."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    },
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "Excuse me. I came in on the flight from Madrid, and my suitcase hasn't turned up. The belt's stopped moving."
+    },
+    {
+     "speaker": "W-US",
+     "text": "I'm sorry about that, sir. May I see your baggage tag? Right, it seems that your bag didn't make the connection. It'll be on the next flight, which lands at nine tonight."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Nine? I'm giving a talk at eight tomorrow morning, and my suit is in there."
+    },
+    {
+     "speaker": "W-US",
+     "text": "We can bring it to your hotel. The last delivery leaves here at ten, so you'd have it before midnight."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "I suppose that would do. It's the Hotel Corona, on Mercer Street."
+    },
+    {
+     "speaker": "W-US",
+     "text": "I'll make a note of it. Now, if you could fill in this form and describe the bag, I'll give you a number so that you can follow it online."
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Rafael, do you have a minute? A customer in Porto has just written to us about the manual for the coffee grinder."
+    },
+    {
+     "speaker": "M-US",
+     "text": "The Portuguese one? We only released that last week."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Yes. In the section on cleaning, it tells people to wash the motor in warm water."
+    },
+    {
+     "speaker": "M-US",
+     "text": "What? It's supposed to say never wash it! That could ruin the machine."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Exactly. I've taken the file off the Web site already, but there are eight hundred printed copies in boxes at the warehouse."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Have any of those been shipped?"
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Not according to the system. I've asked them to check, just to be safe."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Good. I'll get the translator to correct that page now, and then I'd like someone else to read the entire thing before it goes out again."
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    },
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Hello, this is Joyce Lind from the Marlowe Inn. You're altering twenty-four uniforms for our front desk staff."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Yes, Ms. Lind. We're halfway through. They'll be ready on the twentieth, as agreed."
+    },
+    {
+     "speaker": "W-US",
+     "text": "Well, that's what I'm calling about. A travel magazine is sending a photographer on the seventeenth, and I'd love for the staff to be wearing them."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Hmm, I've got only one other person here this week. I can't do all of them by then. How many people will be in the pictures?"
+    },
+    {
+     "speaker": "W-US",
+     "text": "Six, at the most."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "Oh, that's no problem at all. Send me their names, and I'll put those at the front of the line."
+    },
+    {
+     "speaker": "W-US",
+     "text": "You're a lifesaver. I'll e-mail you the list in ten minutes."
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "speakers": {
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    },
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    },
+    "M2-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-CA",
+     "text": "Before the trade fair opens, let's agree on who'll be at the booth. Hugo, you've got the mornings, right?"
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Yes, Wednesday through Friday. But I've been asked to join a panel at eleven on Thursday, so I'll need someone to cover for an hour."
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Kenji, could you do that?"
+    },
+    {
+     "speaker": "M2-US",
+     "text": "I'd be glad to, but I've never demonstrated the new scanner. What if somebody asks me something technical?"
+    },
+    {
+     "speaker": "M-GB",
+     "text": "It's simpler than it looks. I could show you tomorrow after lunch."
+    },
+    {
+     "speaker": "M2-US",
+     "text": "That'd help. How about two o'clock, in the showroom?"
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Two's fine."
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Good. In the meantime, I'll have some cards printed with the most common questions and answers. That way, none of us will get caught out."
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    },
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Ines, how's the trial with the sorting robots going? The board's asking for an update."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Better than I'd hoped. They've cut sorting errors in half, and the night crew's stopped complaining about sore backs."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "That's great news. So should I tell the board we're ready to buy ten more?"
+    },
+    {
+     "speaker": "W-AU",
+     "text": "It's only been three weeks. And December's when things really get difficult."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "I see what you mean. They haven't been through a busy season yet."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Right. There's also the question of repairs. When one of them broke down, we waited four days for a part. I'd like the manufacturer to keep some spares here before we commit to anything."
+    },
+    {
+     "speaker": "M-CA",
+     "text": "That's reasonable. I'll bring it up when I speak to them on Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Hi, Mr. Doyle. This is Amira in apartment 4C. The radiator in my living room is still cold."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Still? I thought the plumber fixed that on Monday."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "He did come, but he worked on the one in the bedroom. That one was never broken."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Oh, no. I must have written the wrong room on the work order. I'm so sorry. I'll get him back there today."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "I'm at the office until seven, so I can't let him in."
+    },
+    {
+     "speaker": "M-US",
+     "text": "I can open the door for him, if you don't mind. I'll stay there while he works."
+    },
+    {
+     "speaker": "W-GB",
+     "text": "That's fine, as long as you keep the cat inside. She runs for the stairs whenever the door opens."
+    },
+    {
+     "speaker": "M-US",
+     "text": "Understood. I'll text you when it's done."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "speakers": {
+    "M-AU": {
+     "locale": "en-AU",
+     "female": false
+    },
+    "W-CA": {
+     "locale": "en-CA",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-AU",
+     "text": "Ashby Center, how may I help you?"
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Hi. I've booked the Birch room for a workshop on the ninth, but more people have signed up than I expected. I now have eighteen."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "That's a nice problem to have. We have three larger rooms, and all of them are free that day."
+    },
+    {
+     "speaker": "W-CA",
+     "text": "Which would you suggest? One of our speakers is in Seoul, so she'll be joining us by video."
+    },
+    {
+     "speaker": "M-AU",
+     "text": "In that case, you'll need a room with a screen. There are two, but I don't think you'd want to pay for forty-five seats."
+    },
+    {
+     "speaker": "W-CA",
+     "text": "No, definitely not. I'll take the smaller one. Can we come in early to set things up?"
+    },
+    {
+     "speaker": "M-AU",
+     "text": "The doors open at eight, but I could let you in at seven thirty if you call the day before."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "room list",
+     "heading": "Ashby Center: Meeting Rooms",
+     "body": "Birch   12 seats\nCedar   20 seats, video screen\nMaple   30 seats\nWillow   45 seats, video screen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    },
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "Bellamy Electric, this is Gina."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Hi, Gina. It's Paul Reeve. I've got your invoice here for the lights in our reception area, and there's something on it I don't understand."
+    },
+    {
+     "speaker": "W-US",
+     "text": "Of course. What seems to be the trouble?"
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Well, your electrician left the old fittings and all the packaging behind. I took everything to the recycling center myself. But I see that we've been charged for it."
+    },
+    {
+     "speaker": "W-US",
+     "text": "You're right, that shouldn't be there. I'll take it off and send you a new invoice this afternoon."
+    },
+    {
+     "speaker": "M-GB",
+     "text": "Thank you. The lights look great, by the way. We're thinking of putting the same ones in the corridor."
+    },
+    {
+     "speaker": "W-US",
+     "text": "I'm glad to hear it. If you order before the end of the month, we won't charge you for the site visit."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "invoice",
+     "heading": "Bellamy Electric: Invoice 5530",
+     "body": "Site visit   $60\nTwo wall lights   $140\nInstallation (3 hours)   $210\nWaste removal   $35"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    },
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "Marco, we need to settle on a day for the catalog shoot on the beach. The models are available all week."
+    },
+    {
+     "speaker": "M-US",
+     "text": "I've been looking at the forecast. We can forget about Tuesday."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Obviously. I'd love some sunshine, since it's the summer catalog. What about Friday?"
+    },
+    {
+     "speaker": "M-US",
+     "text": "I'm photographing a wedding on Friday, unfortunately. And with a strong wind, we'd spend the whole day chasing hats and umbrellas."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Then there's only one day left. Won't the pictures look gray?"
+    },
+    {
+     "speaker": "M-US",
+     "text": "Not necessarily. Soft light is actually kinder to skin tones, and I can warm up the colors afterward on the computer."
+    },
+    {
+     "speaker": "W-AU",
+     "text": "All right, you're the expert. I'll let the models know, and I'll ask the town for a permit this morning."
+    }
+   ],
+   "passages": [
+    {
+     "kind": "forecast",
+     "heading": "Four-Day Forecast: Port Ellery",
+     "body": "Tuesday   Rain\nWednesday   Cloudy\nThursday   Sunny, strong wind\nFriday   Sunny"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 32,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c01",
+   "prompt": "Where do the speakers most likely work?",
+   "choices": [
+    "At a publishing company",
+    "At a public library",
+    "At a community center",
+    "At a bookstore"
+   ],
+   "correct": 3,
+   "explanation": "Between the shelves và sell the books: hiệu sách. Nhà xuất bản và hội trường là hai nơi khác được nhắc đến."
+  },
+  {
+   "number": 33,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c01",
+   "prompt": "What problem does the woman mention?",
+   "choices": [
+    "A space is too small for an event.",
+    "An author has canceled a visit.",
+    "A community hall is no longer available.",
+    "A shipment of novels is late."
+   ],
+   "correct": 0,
+   "explanation": "Over two hundred people mà chỉ chứa được sáu mươi."
+  },
+  {
+   "number": 34,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c01",
+   "prompt": "What does the woman say she will do today?",
+   "choices": [
+    "Make a donation",
+    "Place an order",
+    "Set up a table",
+    "Call a publisher"
+   ],
+   "correct": 1,
+   "explanation": "I'll order two hundred copies today. Đặt bàn gần lối ra là ý của người đàn ông, cho ngày diễn ra sự kiện."
+  },
+  {
+   "number": 35,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c02",
+   "prompt": "Why is the woman calling?",
+   "choices": [
+    "She has been in a minor accident.",
+    "She would like a larger van.",
+    "She has lost a set of keys.",
+    "She will return a vehicle late."
+   ],
+   "correct": 3,
+   "explanation": "I'm supposed to bring it back by six, but I'm stuck in traffic."
+  },
+  {
+   "number": 36,
+   "part": 3,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "c02",
+   "prompt": "Why does the woman say, \"There's a gas station right in front of me, actually\"?",
+   "choices": [
+    "To indicate that she can avoid a fee",
+    "To describe where she can be picked up",
+    "To complain about the cost of fuel",
+    "To explain why she is delayed"
+   ],
+   "correct": 0,
+   "explanation": "Anh vừa nói không đổ đầy bình sẽ bị tính phí. Trạm xăng ngay trước mặt nghĩa là cô đổ được luôn."
+  },
+  {
+   "number": 37,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c02",
+   "prompt": "What does the man ask the woman to do when she parks?",
+   "choices": [
+    "Speak to an attendant",
+    "Sign a document",
+    "Lock a gate",
+    "Take a picture"
+   ],
+   "correct": 3,
+   "explanation": "Take a photo of the dashboard when you park."
+  },
+  {
+   "number": 38,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c03",
+   "prompt": "What does the man want to do?",
+   "choices": [
+    "Upgrade a membership",
+    "Join a gym abroad",
+    "Pause a membership",
+    "Dispute a payment"
+   ],
+   "correct": 2,
+   "explanation": "Stop my payments while I'm gone, tức put on hold: tạm dừng chứ không huỷ."
+  },
+  {
+   "number": 39,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c03",
+   "prompt": "Why is the man going away?",
+   "choices": [
+    "For a vacation",
+    "For work",
+    "For medical treatment",
+    "For a competition"
+   ],
+   "correct": 1,
+   "explanation": "My company's sending me to Oslo."
+  },
+  {
+   "number": 40,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c03",
+   "prompt": "What will the man most likely do this afternoon?",
+   "choices": [
+    "Visit a fitness center",
+    "Request a letter",
+    "Pay a monthly fee",
+    "Book a flight"
+   ],
+   "correct": 1,
+   "explanation": "I'll ask my manager this afternoon: xin thư xác nhận của công ty."
+  },
+  {
+   "number": 41,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c04",
+   "prompt": "What are the speakers discussing?",
+   "choices": [
+    "Planning a summer party",
+    "Repairing a leak in the office roof",
+    "Choosing a landscaping company",
+    "Hiring some office staff"
+   ],
+   "correct": 2,
+   "explanation": "The bids for the courtyard, planting: chọn nhà thầu trồng cây cho sân trong."
+  },
+  {
+   "number": 42,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c04",
+   "prompt": "What is implied about the roof garden?",
+   "choices": [
+    "It was designed by Greenway.",
+    "It is used for company events.",
+    "It was not cared for properly.",
+    "It cost less than expected."
+   ],
+   "correct": 2,
+   "explanation": "Tự tưới chỉ được khoảng một tháng, sau đó phải thay cây chết."
+  },
+  {
+   "number": 43,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c04",
+   "prompt": "What will the woman ask Fenn and Sons about?",
+   "choices": [
+    "A starting date",
+    "A lower price",
+    "A list of plants",
+    "A longer contract"
+   ],
+   "correct": 0,
+   "explanation": "Whether they'd be able to start before the summer party."
+  },
+  {
+   "number": 44,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c05",
+   "prompt": "Where does the conversation most likely take place?",
+   "choices": [
+    "At a hotel",
+    "At an airport",
+    "At a clothing store",
+    "At a train station"
+   ],
+   "correct": 1,
+   "explanation": "Flight from Madrid, baggage tag và belt. Khách sạn chỉ là nơi giao va li."
+  },
+  {
+   "number": 45,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c05",
+   "prompt": "What will the man do tomorrow morning?",
+   "choices": [
+    "Buy a new suit",
+    "Check out of a hotel",
+    "Fly to Madrid",
+    "Give a presentation"
+   ],
+   "correct": 3,
+   "explanation": "I'm giving a talk at eight tomorrow morning."
+  },
+  {
+   "number": 46,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c05",
+   "prompt": "What does the woman ask the man to do next?",
+   "choices": [
+    "Show his passport",
+    "Complete a form",
+    "Wait near a belt",
+    "Call a hotel"
+   ],
+   "correct": 1,
+   "explanation": "If you could fill in this form."
+  },
+  {
+   "number": 47,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c06",
+   "prompt": "What is the conversation mainly about?",
+   "choices": [
+    "A defect in a coffee grinder",
+    "A mistake in some instructions",
+    "A delay in a translation",
+    "A shortage of space at a warehouse"
+   ],
+   "correct": 1,
+   "explanation": "Sách hướng dẫn bản tiếng Bồ Đào Nha dịch ngược ý. Bản thân máy xay không có lỗi."
+  },
+  {
+   "number": 48,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c06",
+   "prompt": "What has the woman already done?",
+   "choices": [
+    "Replied to a customer",
+    "Shipped some boxes",
+    "Contacted a translator",
+    "Removed a file from a Web site"
+   ],
+   "correct": 3,
+   "explanation": "I've taken the file off the Web site already. Liên hệ người dịch là việc của người đàn ông."
+  },
+  {
+   "number": 49,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c06",
+   "prompt": "What does the man want to do before the manual is released again?",
+   "choices": [
+    "Add more illustrations",
+    "Print fewer copies",
+    "Have it fully reviewed",
+    "Test it with customers"
+   ],
+   "correct": 2,
+   "explanation": "Someone else to read the entire thing: nhờ người khác đọc soát toàn bộ."
+  },
+  {
+   "number": 50,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c07",
+   "prompt": "Why is the woman calling?",
+   "choices": [
+    "To ask for some work to be done sooner",
+    "To cancel part of an order",
+    "To correct some measurements she sent",
+    "To arrange a photo session"
+   ],
+   "correct": 0,
+   "explanation": "Đơn hẹn ngày 20 nhưng bà cần trước ngày 17. Buổi chụp ảnh đã có sẵn, là lý do chứ không phải mục đích gọi."
+  },
+  {
+   "number": 51,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c07",
+   "prompt": "What will happen on the seventeenth?",
+   "choices": [
+    "A new inn will open.",
+    "Some uniforms will be ordered.",
+    "A photographer will visit.",
+    "A staff member will retire."
+   ],
+   "correct": 2,
+   "explanation": "A travel magazine is sending a photographer on the seventeenth."
+  },
+  {
+   "number": 52,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c07",
+   "prompt": "What will the woman send the man?",
+   "choices": [
+    "A sample photograph",
+    "A list of names",
+    "A copy of a magazine",
+    "A revised payment"
+   ],
+   "correct": 1,
+   "explanation": "Send me their names ... I'll e-mail you the list in ten minutes."
+  },
+  {
+   "number": 53,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c08",
+   "prompt": "Why will Hugo be away from the booth on Thursday?",
+   "choices": [
+    "He has a medical appointment.",
+    "He will be meeting with a new supplier.",
+    "He will take part in a discussion.",
+    "He has to catch an early flight."
+   ],
+   "correct": 2,
+   "explanation": "Join a panel at eleven on Thursday: tham gia một buổi toạ đàm."
+  },
+  {
+   "number": 54,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c08",
+   "prompt": "What is Kenji concerned about?",
+   "choices": [
+    "His lack of experience with a product",
+    "The number of visitors expected at the fair",
+    "The distance to a showroom",
+    "The cost of a new scanner"
+   ],
+   "correct": 0,
+   "explanation": "I've never demonstrated the new scanner."
+  },
+  {
+   "number": 55,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c08",
+   "prompt": "What does the woman say she will do?",
+   "choices": [
+    "Demonstrate a scanner",
+    "Reserve a larger booth",
+    "Change a work schedule",
+    "Prepare some reference cards"
+   ],
+   "correct": 3,
+   "explanation": "I'll have some cards printed with the most common questions and answers."
+  },
+  {
+   "number": 56,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c09",
+   "prompt": "What benefit of the robots does the woman mention?",
+   "choices": [
+    "They have reduced mistakes.",
+    "They are cheap to repair.",
+    "They use little electricity.",
+    "They have shortened a shift."
+   ],
+   "correct": 0,
+   "explanation": "They've cut sorting errors in half."
+  },
+  {
+   "number": 57,
+   "part": 3,
+   "skill": "listenSpeakerIntent",
+   "stimulus": "c09",
+   "prompt": "What does the woman imply when she says, \"It's only been three weeks\"?",
+   "choices": [
+    "A decision should not be made yet.",
+    "Some results are very impressive.",
+    "A delivery has arrived early.",
+    "Some workers need additional training."
+   ],
+   "correct": 0,
+   "explanation": "Đáp lại đề nghị mua thêm mười máy, rồi nhắc tháng Mười Hai mới là lúc khó: thử chưa đủ lâu."
+  },
+  {
+   "number": 58,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c09",
+   "prompt": "What will the man discuss with the manufacturer?",
+   "choices": [
+    "Extending a trial period",
+    "Reducing a purchase price",
+    "Storing parts on-site",
+    "Replacing a faulty robot"
+   ],
+   "correct": 2,
+   "explanation": "Keep some spares here: để sẵn linh kiện dự phòng tại kho."
+  },
+  {
+   "number": 59,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c10",
+   "prompt": "Who most likely is the man?",
+   "choices": [
+    "A plumber",
+    "A delivery driver for an office",
+    "A building manager",
+    "A pet store owner"
+   ],
+   "correct": 2,
+   "explanation": "Ông viết phiếu yêu cầu sửa chữa và mở cửa được cho thợ. Thợ sửa ống nước là người khác."
+  },
+  {
+   "number": 60,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c10",
+   "prompt": "What did the man do wrong?",
+   "choices": [
+    "He recorded some incorrect information.",
+    "He forgot to order a replacement part.",
+    "He scheduled a plumber's visit on the wrong day.",
+    "He lost the key to an apartment."
+   ],
+   "correct": 0,
+   "explanation": "I must have written the wrong room on the work order."
+  },
+  {
+   "number": 61,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c10",
+   "prompt": "What does the woman ask the man to be careful about?",
+   "choices": [
+    "Making too much noise",
+    "Leaving a light on",
+    "Damaging the stairs",
+    "Letting an animal out"
+   ],
+   "correct": 3,
+   "explanation": "Keep the cat inside, vì nó hay chạy ra cầu thang."
+  },
+  {
+   "number": 62,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c11",
+   "prompt": "Why does the woman want to change rooms?",
+   "choices": [
+    "More people will attend than expected.",
+    "A piece of video equipment is not working.",
+    "The date of a workshop has changed.",
+    "A room is too expensive."
+   ],
+   "correct": 0,
+   "explanation": "More people have signed up than I expected."
+  },
+  {
+   "number": 63,
+   "part": 3,
+   "skill": "listenGraphic",
+   "stimulus": "c11",
+   "prompt": "Look at the graphic. Which room will the woman most likely use?",
+   "choices": [
+    "Birch",
+    "Cedar",
+    "Maple",
+    "Willow"
+   ],
+   "correct": 1,
+   "explanation": "Cần màn hình nên chỉ còn Cedar và Willow. Willow 45 chỗ thì quá rộng, còn Cedar 20 chỗ vừa đủ cho 18 người."
+  },
+  {
+   "number": 64,
+   "part": 3,
+   "skill": "listenParaphrase",
+   "stimulus": "c11",
+   "prompt": "What should the woman do if she wants to enter early?",
+   "choices": [
+    "Pay an extra fee",
+    "Pick up a key",
+    "Telephone in advance",
+    "Speak to a security guard"
+   ],
+   "correct": 2,
+   "explanation": "I could let you in at seven thirty if you call the day before."
+  },
+  {
+   "number": 65,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c12",
+   "prompt": "Why is the man calling?",
+   "choices": [
+    "To schedule a repair",
+    "To return some lights",
+    "To question a charge",
+    "To praise an electrician"
+   ],
+   "correct": 2,
+   "explanation": "There's something on it I don't understand: bị tính tiền cho việc thợ không làm."
+  },
+  {
+   "number": 66,
+   "part": 3,
+   "skill": "listenGraphic",
+   "stimulus": "c12",
+   "prompt": "Look at the graphic. Which amount will be removed from the invoice?",
+   "choices": [
+    "$35",
+    "$60",
+    "$140",
+    "$210"
+   ],
+   "correct": 0,
+   "explanation": "Ông tự đem đồ cũ và bao bì đi bỏ, nên khoản waste removal 35 đô bị xoá. Phí site visit chỉ được miễn cho đơn sau."
+  },
+  {
+   "number": 67,
+   "part": 3,
+   "skill": "listenInference",
+   "stimulus": "c12",
+   "prompt": "What does the man say his company might do?",
+   "choices": [
+    "Move to another building",
+    "Repaint its reception area soon",
+    "Hire another electrician",
+    "Install additional lights"
+   ],
+   "correct": 3,
+   "explanation": "We're thinking of putting the same ones in the corridor."
+  },
+  {
+   "number": 68,
+   "part": 3,
+   "skill": "listenGist",
+   "stimulus": "c13",
+   "prompt": "What are the speakers planning?",
+   "choices": [
+    "A wedding",
+    "A fashion show",
+    "A beach cleanup",
+    "A photo shoot"
+   ],
+   "correct": 3,
+   "explanation": "The catalog shoot on the beach. Đám cưới là việc khác của người đàn ông vào thứ Sáu."
+  },
+  {
+   "number": 69,
+   "part": 3,
+   "skill": "listenGraphic",
+   "stimulus": "c13",
+   "prompt": "Look at the graphic. On which day will the speakers most likely work together?",
+   "choices": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "correct": 1,
+   "explanation": "Loại thứ Ba vì mưa, thứ Sáu vì anh bận chụp đám cưới, thứ Năm vì gió mạnh. Còn lại thứ Tư nhiều mây."
+  },
+  {
+   "number": 70,
+   "part": 3,
+   "skill": "listenDetail",
+   "stimulus": "c13",
+   "prompt": "What will the woman do this morning?",
+   "choices": [
+    "Edit some pictures",
+    "Buy some umbrellas",
+    "Interview some models",
+    "Apply for a permit"
+   ],
+   "correct": 3,
+   "explanation": "I'll ask the town for a permit this morning. Chỉnh màu ảnh là việc của người đàn ông."
+  }
+ ]
+}

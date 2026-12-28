@@ -1,4 +1,6 @@
-"""Writes the original Part 1, 2, 3 and 4 packs to assets/packs/.
+"""Writes the original Part 1, 2, 3 and 4 packs of every test to assets/packs/.
+
+Test 1 is written out below, test 2 in test02_listening.py.
 
 Run: python3 tool/make_listening_packs.py
 Scripts are read on the phone by its own voices. Speakers are a gender and an
@@ -6,6 +8,8 @@ accent: "W-US", "M-GB". A digit tells two people of one gender apart ("W2-GB").
 """
 import json, pathlib, random
 from collections import Counter
+
+import test02_listening as two
 
 # (photo, skill, speaker, correct, [three distractors], explanation)
 PART1 = [
@@ -301,13 +305,14 @@ def save(pack_id, title, stimuli, questions):
     print(pack_id, questions[0]["number"], questions[-1]["number"],
           dict(sorted(Counter(q["correct"] for q in questions).items())), end=" ")
 
-def part1():
+def part1(data, test):
     photos = pathlib.Path(__file__).parent.parent / "assets/photos"
-    items = [i for i in PART1 if (photos / f"{i[0]}.jpg").exists()]
-    if len(items) < len(PART1): print("THIẾU ẢNH:", {i[0] for i in PART1} - {i[0] for i in items})
+    items = [i for i in data if (photos / f"{i[0]}.jpg").exists()]
+    if len(items) < len(data): print("THIẾU ẢNH:", {i[0] for i in data} - {i[0] for i in items})
+    if not items: return
     stimuli, questions = [], []
     longest = 0
-    for i, (item, pos) in enumerate(zip(items, spread([None] * len(items), 4, 3))):
+    for i, (item, pos) in enumerate(zip(items, spread([None] * len(items), 4, 3 + 10 * (test - 1)))):
         photo, skill, speaker, ok, bad, why = item
         spoken = list(bad); spoken.insert(pos, ok)
         longest += len(ok) > max(map(len, bad))
@@ -316,13 +321,13 @@ def part1():
                                    for n, t in enumerate(spoken)]})
         questions.append({"number": 1 + i, "part": 1, "skill": skill, "stimulus": f"photo{i+1}",
                           "correct": pos, "explanation": why})
-    save("part1-advanced-01", "Part 1 · Mô tả ảnh · Bộ 1", stimuli, questions)
+    save(f"part1-advanced-{test:02}", f"Part 1 · Mô tả ảnh · Bộ {test}", stimuli, questions)
     print(f"đáp án dài nhất: {longest}/{len(questions)}")
 
-def part2():
+def part2(data, test):
     stimuli, questions = [], []
     longest = 0
-    for i, (item, pos) in enumerate(zip(PART2, spread([None] * len(PART2), 3, 5))):
+    for i, (item, pos) in enumerate(zip(data, spread([None] * len(data), 3, 5 + 10 * (test - 1)))):
         skill, asker, answerer, question, ok, bad, why = item
         assert asker != answerer and len(bad) == 2
         spoken = list(bad); spoken.insert(pos, ok)
@@ -334,7 +339,7 @@ def part2():
             for n, t in enumerate(spoken)]})
         questions.append({"number": 7 + i, "part": 2, "skill": skill, "stimulus": sid,
                           "correct": pos, "explanation": why})
-    save("part2-advanced-01", "Part 2 · Hỏi đáp · Bộ 1", stimuli, questions)
+    save(f"part2-advanced-{test:02}", f"Part 2 · Hỏi đáp · Bộ {test}", stimuli, questions)
     print(f"đáp án dài nhất: {longest}/{len(questions)}")
 
 def sets(pack_id, title, part, first, data, seed):
@@ -362,7 +367,9 @@ def sets(pack_id, title, part, first, data, seed):
     words = [sum(len(t.split()) for _, t in s) for _, _, s, _ in data]
     print(f"đáp án dài nhất: {longest}/{len(questions)}, số từ mỗi bài: {min(words)}-{max(words)}")
 
-part1()
-part2()
-sets("part3-advanced-01", "Part 3 · Hội thoại · Bộ 1", 3, 32, PART3, 6)
-sets("part4-advanced-01", "Part 4 · Bài nói · Bộ 1", 4, 71, PART4, 7)
+for test, (p1, p2, p3, p4) in enumerate([(PART1, PART2, PART3, PART4), (two.PART1, two.PART2, two.PART3, two.PART4)], 1):
+    seed = 10 * (test - 1)
+    part1(p1, test)
+    part2(p2, test)
+    sets(f"part3-advanced-{test:02}", f"Part 3 · Hội thoại · Bộ {test}", 3, 32, p3, 6 + seed)
+    sets(f"part4-advanced-{test:02}", f"Part 4 · Bài nói · Bộ {test}", 4, 71, p4, 7 + seed)

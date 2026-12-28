@@ -45,6 +45,37 @@ typedef PadLayout = ({double x, double y, bool vertical, bool visible});
   return (pack: problems.isEmpty ? pack : null, problems: problems);
 }
 
+/// One bundled test: its drills, and the same questions put together the way
+/// they are sat on the day.
+class MockTest {
+  MockTest(this.number, this.packs);
+
+  final int number;
+  final List<TestPack> packs;
+
+  late final reading = _exam(
+    'reading-exam',
+    'Thi Reading',
+    packs.where((pack) => !pack.hasListening),
+  );
+  late final listening = _exam(
+    'listening-exam',
+    'Thi Listening',
+    packs.where((pack) => pack.hasListening),
+  );
+  late final full = _exam('full-exam', 'Thi full', packs);
+  late final exams = [full, listening, reading];
+
+  TestPack _exam(String id, String title, Iterable<TestPack> packs) => TestPack(
+    id: '$id-${'$number'.padLeft(2, '0')}',
+    title: '$title · Đề $number',
+    paced: true,
+    questions: [for (final pack in packs) ...pack.questions]
+      ..sort((a, b) => a.number.compareTo(b.number)),
+    stimuli: {for (final pack in packs) ...pack.stimuli},
+  );
+}
+
 /// Everything the app keeps, all of it on this device.
 class AppStore extends ChangeNotifier {
   AppStore._(this._prefs);
@@ -55,20 +86,35 @@ class AppStore extends ChangeNotifier {
   static const _kDraft = 'draft.';
   static const _kDone = 'done.';
   static const _kPad = 'pad';
+  static const _kTest = 'test';
+
+  /// The packs that make up each bundled test, in the order they are listed.
   static const bundled = [
-    'assets/packs/part5_advanced_01.json',
-    'assets/packs/part6_advanced_01.json',
-    'assets/packs/part7_single_01.json',
-    'assets/packs/part7_multi_01.json',
-    'assets/packs/part1_advanced_01.json',
-    'assets/packs/part2_advanced_01.json',
-    'assets/packs/part3_advanced_01.json',
-    'assets/packs/part4_advanced_01.json',
+    [
+      'part5_advanced_01',
+      'part6_advanced_01',
+      'part7_single_01',
+      'part7_multi_01',
+      'part1_advanced_01',
+      'part2_advanced_01',
+      'part3_advanced_01',
+      'part4_advanced_01',
+    ],
+    [
+      'part5_advanced_02',
+      'part6_advanced_02',
+      'part7_single_02',
+      'part7_multi_02',
+      'part1_advanced_02',
+      'part2_advanced_02',
+      'part3_advanced_02',
+      'part4_advanced_02',
+    ],
   ];
 
   final SharedPreferences _prefs;
   final List<LoggedTest> _logs = [];
-  final List<TestPack> _bundled = [];
+  final List<MockTest> tests = [];
   final Map<String, (TestPack, String)> _imported = {};
   final Map<String, PackScore> _scores = {};
 
@@ -76,41 +122,18 @@ class AppStore extends ChangeNotifier {
   final Map<String, ExamSession> _drafts = {};
   final Map<String, ExamSession> _done = {};
 
-  /// The bundled drills put together the way they are sat on the day.
-  late final TestPack readingExam;
-  late final TestPack listeningExam;
-  late final TestPack fullExam;
-  List<TestPack> get exams => [fullExam, listeningExam, readingExam];
-
-  TestPack _exam(String id, String title, Iterable<TestPack> packs) => TestPack(
-    id: id,
-    title: title,
-    paced: true,
-    questions: [for (final pack in packs) ...pack.questions]
-      ..sort((a, b) => a.number.compareTo(b.number)),
-    stimuli: {for (final pack in packs) ...pack.stimuli},
-  );
-
   static Future<AppStore> load({AssetBundle? bundle}) async {
     final store = AppStore._(await SharedPreferences.getInstance());
-    for (final path in bundled) {
-      final raw = await (bundle ?? rootBundle).loadString(path);
-      store._bundled.add(
-        TestPack.fromJson(jsonDecode(raw) as Map<String, dynamic>),
-      );
+    for (final (i, names) in bundled.indexed) {
+      final packs = <TestPack>[];
+      for (final name in names) {
+        final raw = await (bundle ?? rootBundle).loadString(
+          'assets/packs/$name.json',
+        );
+        packs.add(TestPack.fromJson(jsonDecode(raw) as Map<String, dynamic>));
+      }
+      store.tests.add(MockTest(i + 1, packs));
     }
-    final packs = store._bundled;
-    store.readingExam = store._exam(
-      'reading-exam-01',
-      'Thi Reading · Đề 1',
-      packs.where((pack) => !pack.hasListening),
-    );
-    store.listeningExam = store._exam(
-      'listening-exam-01',
-      'Thi Listening · Đề 1',
-      packs.where((pack) => pack.hasListening),
-    );
-    store.fullExam = store._exam('full-exam-01', 'Thi full · Đề 1', packs);
     for (final raw in store._prefs.getStringList(_kLogs) ?? const []) {
       try {
         store._logs.add(LoggedTest.fromJson(jsonDecode(raw) as Map));
@@ -223,11 +246,25 @@ class AppStore extends ChangeNotifier {
     await _saveScores();
   }
 
+  /// The test being worked on, which the home screen opens at.
+  MockTest get currentTest =>
+      tests[(_prefs.getInt(_kTest) ?? 0).clamp(0, tests.length - 1)];
+
+  Future<void> chooseTest(MockTest test) async {
+    final save = _prefs.setInt(_kTest, tests.indexOf(test));
+    notifyListeners();
+    await save;
+  }
+
   /// Newest first.
   List<LoggedTest> get logs => List.unmodifiable(_logs.reversed);
-  List<TestPack> get packs => [
-    ..._bundled,
+  List<TestPack> get exams => [for (final test in tests) ...test.exams];
+  List<TestPack> get imported => [
     for (final (pack, _) in _imported.values) pack,
+  ];
+  List<TestPack> get packs => [
+    for (final test in tests) ...test.packs,
+    ...imported,
   ];
   bool isImported(TestPack pack) => _imported.containsKey(pack.id);
   PackScore? scoreFor(TestPack pack) => _scores[pack.id];
@@ -244,7 +281,10 @@ class AppStore extends ChangeNotifier {
   Future<List<String>?> importPack(String raw) async {
     final (:pack, :problems) = parsePack(raw);
     if (pack == null) return problems;
-    if ([...exams, ..._bundled].any((p) => p.id == pack.id)) {
+    if ([
+      ...exams,
+      ...packs.where((p) => !isImported(p)),
+    ].any((p) => p.id == pack.id)) {
       return ['Mã "${pack.id}" trùng với bộ có sẵn, hãy đổi "id"'];
     }
     await _forget(pack);

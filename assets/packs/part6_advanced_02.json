@@ -1,0 +1,289 @@
+{
+ "id": "part6-advanced-02",
+ "title": "Part 6 nâng cao · Bộ 2",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p6a",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Laptop replacement",
+     "body": "To: All Staff\nFrom: Information Technology\nSubject: Laptop replacement\n\nLaptops that were issued before 2023 ___(131)___ during the week of May 11. If yours is on the attached list, please copy any personal files to the shared drive beforehand. ___(132)___.\n\nA technician will come to your desk to set up the new machine. The process takes about forty minutes. ___(133)___, you will be able to use one of the spare computers on the fourth floor.\n\nIf you will be away that week, write to us by May 4 so that we can arrange a different time. Machines that have not been exchanged by May 22 will no longer ___(134)___ to the company network."
+    }
+   ]
+  },
+  {
+   "id": "p6b",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "Pedal Power in Marlow",
+     "body": "MARLOW (June 8)—The city's bicycle-sharing program has attracted far more riders than planners had predicted. ___(135)___ opening in April, it has recorded over 90,000 trips, nearly double the original estimate.\n\nThe popularity of the program has created a problem, however. By nine in the morning, the stations downtown are full, while those in the suburbs are empty. ___(136)___. Eight employees now work through the night, moving bicycles from one end of the city to the other.\n\nProgram director Hana Kovar says that a more ___(137)___ solution is needed. Beginning next month, riders who return a bicycle to a suburban station before 10:00 A.M. will receive a free trip. \"If this works,\" Ms. Kovar said, \"we ___(138)___ far fewer trucks on the road at night.\""
+    }
+   ]
+  },
+  {
+   "id": "p6c",
+   "passages": [
+    {
+     "kind": "notice",
+     "heading": "Lost Property at Kingsway Station",
+     "body": "Items found at Kingsway Station or on our trains are kept at the Lost Property Office, ___(139)___ is located beside Platform 1. The office is open from 8:00 A.M. to 6:00 P.M. every day except Sunday.\n\nTo claim an item, you must describe it in detail and show some form of identification. If you are unable to come in person, a friend may collect the item ___(140)___ your behalf, provided that he or she has a signed letter from you.\n\nWe keep most items for sixty days. ___(141)___. Food and other perishable goods, however, are thrown away at the end of each day.\n\nA small fee is charged for each item that is returned. The money is used ___(142)___ the cost of running the office."
+    }
+   ]
+  },
+  {
+   "id": "p6d",
+   "passages": [
+    {
+     "kind": "letter",
+     "body": "Dear Professor Achebe,\n\nOn behalf of the organizing committee, I am writing to confirm your participation in the Coastal Cities Conference, which will be held in Trieste from October 6 to 8. We are delighted that you have agreed to ___(143)___ the opening address.\n\nYour talk is scheduled for 9:30 A.M. on October 6. We ask that all speakers ___(144)___ at least one hour before they are due to begin so that our technicians can test the sound. ___(145)___.\n\nThe committee will pay for your flight and for three nights at the Hotel Adria. Please keep the receipts for any meals ___(146)___ you purchase during your stay, as these costs will be reimbursed as well.\n\nWe look forward to welcoming you to Trieste.\n\nSincerely,\nGiulia Moretti"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 131,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "will be replaced",
+    "have been replaced",
+    "are replacing",
+    "had replaced"
+   ],
+   "correct": 0,
+   "explanation": "Tuần 11/5 còn ở phía trước vì nhân viên phải chuẩn bị trước, và máy thì được thay: tương lai bị động."
+  },
+  {
+   "number": 132,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "The shared drive will be closed for repairs that week",
+    "The attached list has now been removed",
+    "Anything left on the old machine will be erased",
+    "New laptops were delivered to every employee last month"
+   ],
+   "correct": 2,
+   "explanation": "Câu trước dặn chép dữ liệu ra ổ chung. Câu chèn nêu lý do phải làm vậy."
+  },
+  {
+   "number": 133,
+   "part": 6,
+   "skill": "textCohesion",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "On the contrary",
+    "As a consequence",
+    "For instance",
+    "In the meantime"
+   ],
+   "correct": 3,
+   "explanation": "Trong bốn mươi phút chờ cài máy thì dùng máy dự phòng: in the meantime."
+  },
+  {
+   "number": 134,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6a",
+   "prompt": "",
+   "choices": [
+    "attach",
+    "apply",
+    "connect",
+    "gather"
+   ],
+   "correct": 2,
+   "explanation": "Connect to a network: kết nối vào mạng. Attach là đính kèm hoặc gắn vật này vào vật kia."
+  },
+  {
+   "number": 135,
+   "part": 6,
+   "skill": "grammarPreposition",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "Until",
+    "Upon",
+    "Within",
+    "Since"
+   ],
+   "correct": 3,
+   "explanation": "It has recorded là hiện tại hoàn thành, đi với mốc bắt đầu: since opening in April. Upon opening chỉ đúng một thời điểm."
+  },
+  {
+   "number": 136,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "The suburbs are also served by two bus lines",
+    "As a result, trucks have to redistribute them",
+    "Fees for the program will rise in the autumn",
+    "Many residents prefer to drive to work"
+   ],
+   "correct": 1,
+   "explanation": "Them là xe đạp dồn về một phía. Câu sau tả tám nhân viên chở xe suốt đêm, còn trucks được nhắc lại ở cuối bài."
+  },
+  {
+   "number": 137,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "late",
+    "final",
+    "lasting",
+    "previous"
+   ],
+   "correct": 2,
+   "explanation": "Lasting solution: giải pháp lâu dài, trái với việc đêm nào cũng phải chở xe. Final solution không hợp vì đây mới là thử nghiệm."
+  },
+  {
+   "number": 138,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6b",
+   "prompt": "",
+   "choices": [
+    "needed",
+    "would have needed",
+    "have needed",
+    "will need"
+   ],
+   "correct": 3,
+   "explanation": "Câu điều kiện loại một: If this works, we will need."
+  },
+  {
+   "number": 139,
+   "part": 6,
+   "skill": "grammarPronoun",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "which",
+    "that",
+    "where",
+    "it"
+   ],
+   "correct": 0,
+   "explanation": "Sau dấu phẩy không dùng that. Where không làm chủ ngữ của is located được, còn it sẽ tạo hai câu nối bằng dấu phẩy."
+  },
+  {
+   "number": 140,
+   "part": 6,
+   "skill": "grammarPreposition",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "in",
+    "on",
+    "for",
+    "by"
+   ],
+   "correct": 1,
+   "explanation": "Cụm cố định: on someone's behalf, tức là thay mặt."
+  },
+  {
+   "number": 141,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "After that, they are donated to local charities",
+    "The station was last renovated ten years ago",
+    "Tickets can be purchased from the machines on Platform 1",
+    "Please keep your belongings with you at all times"
+   ],
+   "correct": 0,
+   "explanation": "After that nối với sixty days, they là items. Câu sau có however, đưa ra trường hợp ngoại lệ là đồ ăn."
+  },
+  {
+   "number": 142,
+   "part": 6,
+   "skill": "grammarWordForm",
+   "stimulus": "p6c",
+   "prompt": "",
+   "choices": [
+    "covering",
+    "covered",
+    "to cover",
+    "covers"
+   ],
+   "correct": 2,
+   "explanation": "Be used to do something: được dùng để làm gì. Nếu là be used to doing thì nghĩa thành quen với việc gì."
+  },
+  {
+   "number": 143,
+   "part": 6,
+   "skill": "vocabCollocation",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "deliver",
+    "tell",
+    "express",
+    "pronounce"
+   ],
+   "correct": 0,
+   "explanation": "Deliver an address: đọc bài phát biểu. Address ở đây không phải là địa chỉ."
+  },
+  {
+   "number": 144,
+   "part": 6,
+   "skill": "grammarTense",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "will arrive",
+    "arrive",
+    "arrived",
+    "arriving"
+   ],
+   "correct": 1,
+   "explanation": "Ask that + chủ ngữ + động từ nguyên mẫu (thể giả định), không chia theo thì."
+  },
+  {
+   "number": 145,
+   "part": 6,
+   "skill": "textInsertSentence",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "Unfortunately, the conference has been moved to another city",
+    "Thank you for the slides that you showed us in your talk",
+    "The Hotel Adria is no longer accepting reservations",
+    "If you plan to show slides, please send them to us by October 1"
+   ],
+   "correct": 3,
+   "explanation": "Nối tiếp phần chuẩn bị kỹ thuật cho bài nói. Bài nói chưa diễn ra, và khách sạn thì đã được đặt."
+  },
+  {
+   "number": 146,
+   "part": 6,
+   "skill": "grammarPronoun",
+   "stimulus": "p6d",
+   "prompt": "",
+   "choices": [
+    "what",
+    "that",
+    "when",
+    "whose"
+   ],
+   "correct": 1,
+   "explanation": "Cần đại từ quan hệ thay cho meals, làm tân ngữ của purchase. What không đứng sau danh từ."
+  }
+ ]
+}

@@ -42,6 +42,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final logs = store.logs;
+    final test = store.currentTest;
     final result = logs.isEmpty ? null : logs.first.toResult();
     final weaknesses = result?.weaknesses(take: 3) ?? const [];
 
@@ -79,8 +80,18 @@ class HomeScreen extends StatelessWidget {
                   ),
                 ),
             ],
+            const SizedBox(height: Metrics.lg),
+            SegmentedButton<MockTest>(
+              segments: [
+                for (final test in store.tests)
+                  ButtonSegment(value: test, label: Text('Đề ${test.number}')),
+              ],
+              selected: {test},
+              showSelectedIcon: false,
+              onSelectionChanged: (chosen) => store.chooseTest(chosen.single),
+            ),
             const SectionTitle('Thi thử'),
-            for (final exam in store.exams)
+            for (final exam in test.exams)
               _packRow(
                 exam,
                 note: !exam.hasListening
@@ -89,11 +100,11 @@ class HomeScreen extends StatelessWidget {
                     ? 'Audio phát một lần, tự chuyển câu như thi thật'
                     : 'Nghe trước, rồi Reading 75 phút',
               ),
-            SectionTitle('Bộ đề', action: 'Nhập bộ đề', onAction: onImport),
-            for (final pack in store.packs)
+            const SectionTitle('Phần đọc'),
+            for (final pack in test.packs)
               if (!pack.hasListening) _packRow(pack),
             const SectionTitle('Phần nghe'),
-            for (final pack in store.packs)
+            for (final pack in test.packs)
               if (pack.hasListening) _packRow(pack),
             AppButton(
               label: 'Nghe thử giọng đọc',
@@ -101,6 +112,12 @@ class HomeScreen extends StatelessWidget {
               tone: ButtonTone.neutral,
               onTap: onTestVoices,
             ),
+            SectionTitle(
+              'Đề của bạn',
+              action: 'Nhập bộ đề',
+              onAction: onImport,
+            ),
+            for (final pack in store.imported) _packRow(pack),
             if (logs.isNotEmpty) ...[
               const SectionTitle('Bài đã ghi'),
               for (final log in logs)

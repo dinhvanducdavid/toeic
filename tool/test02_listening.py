@@ -1,0 +1,267 @@
+"""Test 2, Listening: the words only. make_listening_packs.py builds the packs."""
+
+# (photo, skill, speaker, correct, [three distractors], explanation)
+PART1 = [
+("library","photoPersonAction","W-US","A woman is reaching for a book on a shelf.",["A woman is stacking some books on a cart.","A woman is trying on a pair of glasses.","A woman is assembling a wooden bookcase."],"Hai tay cô đưa về phía cuốn sách trên kệ. Kính thì cô đang đeo sẵn, không phải đang đeo thử (trying on)."),
+("train","photoPersonAction","M-GB","A man is holding on to a handrail.",["A man is folding a coat over his arm.","A man is waiting on a station bench.","A man is pulling a suitcase onto a platform."],"Người đàn ông nắm tay vịn ở cửa tàu. Áo khoác đang được mặc trên người, và trong ảnh không có ghế hay va li."),
+("cafe","photoPersonAction","W-AU","A man in an apron is working behind a counter.",["A customer is paying for a drink at a counter.","Some stools are being carried out of a café by a worker.","A man is wiping the surface of a table."],"Người pha chế đeo tạp dề đứng sau quầy. Ghế đẩu có trong ảnh nhưng không ai khiêng, và không có khách nào ở quầy."),
+("podcast","photoObjectState","M-US","A microphone has been set up in front of a woman.",["Some headphones have been left on a wooden table.","A lamp is being moved to the corner of a studio.","A woman is writing in a notebook at her desk."],"Has been set up tả trạng thái: micro đã được đặt sẵn trước mặt cô. Tai nghe thì đang ở trên đầu, không phải trên bàn."),
+("pool","photoLocation","M-CA","Some lounge chairs are lined up near a pool.",["Some umbrellas have been folded up and put away.","Some towels are hanging over a metal railing.","Some people are swimming toward a ladder."],"Dãy ghế nằm xếp hàng cạnh hồ bơi. Dù đang mở, khăn được cuộn đặt trên ghế, và không có người trong ảnh."),
+("vegetables","photoObjectState","W-GB","Some vegetables are on display in wooden crates.",["Some vegetables are being washed in a large sink.","A vendor is weighing some produce on a scale.","Some crates are being unloaded from a truck."],"On display: đang được bày bán. Ba câu kia đều cần có người đang làm việc, mà trong ảnh không có ai."),
+]
+
+# (skill, asker, answerer, question, correct, [two distractors], explanation)
+PART2 = [
+("respWhQuestion","M-US","W-GB","Who's picking up the clients from the airport?","They said they'd take a taxi.",["At Terminal 2, on the lower level.","I picked the blue one."],"Không ai đón cả vì khách tự đi taxi. Terminal 2 trả lời Where, còn picked chỉ lặp âm."),
+("respYesNo","W-US","M-AU","Have you finished the slides for this afternoon?","The meeting's been put off until Monday.",["No, it's not very slippery.","She finished the race in second place."],"Họp đã dời sang thứ Hai nên chưa cần xong. Slippery đánh vào nghĩa trơn trượt của slide."),
+("respStatement","M-GB","W-US","The heating in this office is far too high.","I can't find the controls either.",["It's on the ninth floor.","Yes, a hot lunch is served every day."],"Cùng thấy nóng và cùng không biết chỉnh ở đâu. Ninth floor hiểu nhầm high là độ cao."),
+("respTagOrNegative","W-CA","M-US","You're coming to the farewell party, aren't you?","I wouldn't miss it.",["The party of six has already been seated.","He's lived here since May."],"I wouldn't miss it: chắc chắn đi. Party of six là nhóm khách ở nhà hàng."),
+("respSoundTrap","M-AU","W-US","Where can I get this form signed?","Ms. Reyes handles those.",["The sign says it's closed.","It's a formal dinner, so please dress up."],"Chỉ người thay vì chỉ chỗ. Sign và formal là bẫy âm của signed và form."),
+("respWhQuestion","W-GB","M-CA","When are we supposed to hear from the bank?","I was about to call them.",["On the bank of the river.","From here, it's about a mile."],"Chưa có tin nên định gọi hỏi. Bank thành bờ sông, còn here nghe y như hear."),
+("respYesNo","M-US","W-AU","Is this seat taken?","My colleague's just gone to get coffee.",["It takes two hours by car.","No, I haven't seen that movie yet."],"Ghế đã có người, chỉ là đang đi mua cà phê. Câu bắt đầu bằng No nghe hợp nhưng nói về việc nhìn thấy."),
+("respWhQuestion","W-US","M-GB","Why did sales drop in the northern region?","That's what the report is supposed to explain.",["I'd be happy to drop it off.","About fifteen percent."],"Phải chờ báo cáo mới biết lý do. Fifteen percent trả lời How much, không phải Why."),
+("respStatement","M-CA","W-GB","I'm afraid the projector won't turn on.","There's a spare in the closet.",["It's your turn, I think.","Don't be afraid to ask."],"Nghe máy hỏng thì chỉ chỗ có máy dự phòng. Turn và afraid bị lặp lại với nghĩa khác."),
+("respSoundTrap","W-AU","M-US","Should we ship these by air or by sea?","How soon does the customer need them?",["Yes, that would be great.","I can see the ship from my window."],"Chưa chọn được nên hỏi lại về thời hạn. See và sea đồng âm, và câu hỏi lựa chọn không trả lời bằng Yes."),
+("respTagOrNegative","M-GB","W-CA","Isn't the cafeteria open on weekends?","Only during the summer.",["I'll have the soup, please.","The weekend went by too quickly for me."],"Bỏ phần phủ định đi: cuối tuần có mở không? Chỉ mùa hè. Soup là câu gọi món."),
+("respWhQuestion","W-US","M-AU","How did you get tickets to the opening night?","My sister works at the theater.",["No, it opens at eight.","It was a wonderful evening for everyone."],"Có người nhà làm trong rạp nên có vé. Câu tả buổi tối trả lời How was it, không phải How did you get."),
+("respYesNo","M-US","W-GB","Did the technician say what was wrong with the server?","He's still running tests.",["Our server was very polite.","No, that's the wrong address."],"Vẫn đang kiểm tra nên chưa biết. Server thành người phục vụ ở nhà hàng."),
+("respStatement","W-CA","M-GB","Mr. Tanaka would like to see the revised blueprints.","I sent them to him an hour ago.",["The walls are light blue.","Yes, he prints them himself at the office."],"Đã gửi rồi. Blue và prints tách ra từ blueprints."),
+("respWhQuestion","M-AU","W-US","What's the quickest way to the convention center?","I usually walk through the park.",["It holds about nine hundred people.","It was quicker than we'd expected."],"Đi bộ xuyên công viên. Quicker lặp âm, còn nine hundred people trả lời về sức chứa."),
+("respTagOrNegative","W-GB","M-US","The invoice hasn't been paid yet, has it?","The accounting office closed early yesterday.",["Yes, her voice is lovely.","I paid a visit to their office last spring."],"Ngụ ý là chưa, vì phòng kế toán nghỉ sớm. Voice là bẫy âm của invoice, paid a visit là đến thăm."),
+("respSoundTrap","M-CA","W-AU","Would you mind if I opened the window?","I was going to suggest that myself.",["I've changed my mind.","The shop window looks beautiful this month."],"Đồng ý vì chính mình cũng định đề nghị. Mind và window chỉ lặp từ."),
+("respWhQuestion","W-US","M-US","Which supplier did we use for the last event?","I'd have to look through my files.",["At the end of last month.","Yes, everything was supplied."],"Không nhớ nên phải tra lại hồ sơ. Câu hỏi Which không trả lời bằng Yes."),
+("respYesNo","M-GB","W-US","Could you go over the contract with me before lunch?","I'm free from eleven o'clock.",["The bridge goes over the river.","Yes, contact me at this number."],"Mười một giờ rảnh, tức là được. Goes over là bắc qua, contact là bẫy âm của contract."),
+("respStatement","W-AU","M-CA","Our new intern catches on very quickly.","So she won't need much supervision.",["The turn-in deadline is Friday.","He caught the last train home yesterday."],"Catch on: hiểu nhanh, nên không cần kèm nhiều. Turn-in và caught là bẫy âm."),
+("respTagOrNegative","M-US","W-GB","Didn't you use to work at the Lisbon office?","For almost six years.",["I'm not used to the heat.","It's a very useful tool."],"Có, gần sáu năm. Used to và useful chỉ lặp âm của use to."),
+("respWhQuestion","W-GB","M-AU","How much luggage are you bringing?","It's only an overnight trip.",["It was much too expensive.","I'll bring it back tomorrow."],"Đi một đêm nên mang ít. Expensive hiểu How much là hỏi giá."),
+("respYesNo","M-CA","W-US","Do you want me to print the handouts in color?","We're trying to cut costs this month.",["The red one suits you.","He's out of the office until Wednesday."],"Ngụ ý in đen trắng cho đỡ tốn. Red bám theo color, out bám theo handouts."),
+("respSoundTrap","W-US","M-GB","Has the board approved the merger?","The vote is scheduled for Thursday.",["The board is made of wood.","I've proved it to them several times."],"Thứ Năm mới biểu quyết nên chưa. Board thành tấm ván, proved là bẫy âm của approved."),
+("respStatement","M-AU","W-CA","I'd like to exchange this jacket for a larger one.","Do you have your receipt with you?",["He's in charge of the project.","The exchange rate is better at the airport."],"Đổi hàng thì cần hoá đơn. Exchange rate là tỷ giá, in charge là bẫy âm của exchange."),
+]
+
+# (id, graphic or None, [(speaker, line)], [(skill, prompt, correct, [three], explanation[, position])])
+PART3 = [
+("c01",None,[
+ ("M-US","Tara, I've just heard from Leon Marsh's publisher. He's agreed to read from his new novel here on the twelfth."),
+ ("W-GB","That's fantastic! His last event in the city drew over two hundred people, though. We can barely fit sixty between the shelves."),
+ ("M-US","I know. I was wondering about the community hall across the road. It's free that evening, and they'd let us have it for a small donation."),
+ ("W-GB","That would solve the seating. But then how would we sell the books? People won't cross the road afterward just to pay for one."),
+ ("M-US","We could set up a table by the exit and take the card reader over."),
+ ("W-GB","All right. I'll order two hundred copies today, since the distributor needs ten days."),
+],[
+ ("listenInference","Where do the speakers most likely work?","At a bookstore",["At a publishing company","At a public library","At a community center"],"Between the shelves và sell the books: hiệu sách. Nhà xuất bản và hội trường là hai nơi khác được nhắc đến."),
+ ("listenParaphrase","What problem does the woman mention?","A space is too small for an event.",["An author has canceled a visit.","A community hall is no longer available.","A shipment of novels is late."],"Over two hundred people mà chỉ chứa được sáu mươi."),
+ ("listenDetail","What does the woman say she will do today?","Place an order",["Make a donation","Set up a table","Call a publisher"],"I'll order two hundred copies today. Đặt bàn gần lối ra là ý của người đàn ông, cho ngày diễn ra sự kiện."),
+]),
+("c02",None,[
+ ("W-US","Hi, I rented a van from you this morning. The name's Elena Brandt. I'm supposed to bring it back by six, but I'm stuck in traffic outside Denton."),
+ ("M-CA","Thanks for letting us know. Our counter closes at six, but the lot stays open. You can leave the van in any space marked in yellow and drop the key in the box by the door."),
+ ("W-US","Oh, that's a relief. Will I be charged for a second day?"),
+ ("M-CA","Not if it's here before we open tomorrow. Just make sure that you fill the tank first. Otherwise, we have to add a fee."),
+ ("W-US","There's a gas station right in front of me, actually."),
+ ("M-CA","Perfect. And please take a photo of the dashboard when you park, in case there's any question about it later."),
+],[
+ ("listenGist","Why is the woman calling?","She will return a vehicle late.",["She has been in a minor accident.","She would like a larger van.","She has lost a set of keys."],"I'm supposed to bring it back by six, but I'm stuck in traffic."),
+ ("listenSpeakerIntent","Why does the woman say, \"There's a gas station right in front of me, actually\"?","To indicate that she can avoid a fee",["To describe where she can be picked up","To complain about the cost of fuel","To explain why she is delayed"],"Anh vừa nói không đổ đầy bình sẽ bị tính phí. Trạm xăng ngay trước mặt nghĩa là cô đổ được luôn."),
+ ("listenDetail","What does the man ask the woman to do when she parks?","Take a picture",["Speak to an attendant","Sign a document","Lock a gate"],"Take a photo of the dashboard when you park."),
+]),
+("c03",None,[
+ ("W-AU","Good morning. Pulse Fitness, Dana speaking."),
+ ("M-GB","Hello. I've been a member for a couple of years, but my company's sending me to Oslo for three months. Is there any way to stop my payments while I'm gone?"),
+ ("W-AU","Yes, we can put your membership on hold for up to six months. There's no charge, but we do need two weeks' notice."),
+ ("M-GB","Ah. I'm leaving next Friday."),
+ ("W-AU","Then you'd have to pay for May, I'm afraid, and the hold would start in June. Although, wait. If your employer writes a short letter, we can treat it as a work transfer, and there's no notice period for those."),
+ ("M-GB","That's easy enough. I'll ask my manager this afternoon."),
+ ("W-AU","Great. Just e-mail it to us, and I'll take care of the rest."),
+],[
+ ("listenGist","What does the man want to do?","Pause a membership",["Upgrade a membership","Join a gym abroad","Dispute a payment"],"Stop my payments while I'm gone, tức put on hold: tạm dừng chứ không huỷ."),
+ ("listenDetail","Why is the man going away?","For work",["For a vacation","For medical treatment","For a competition"],"My company's sending me to Oslo."),
+ ("listenParaphrase","What will the man most likely do this afternoon?","Request a letter",["Visit a fitness center","Pay a monthly fee","Book a flight"],"I'll ask my manager this afternoon: xin thư xác nhận của công ty."),
+]),
+("c04",None,[
+ ("M-AU","So, have you both looked at the bids for the courtyard?"),
+ ("W-CA","I have. Greenway's is the lowest, but it covers only the planting. They wouldn't look after it once it's finished."),
+ ("M-US","And who's going to water everything in July? We tried doing that ourselves with the roof garden, and it lasted about a month."),
+ ("M-AU","That's my worry, too. What about Fenn and Sons?"),
+ ("W-CA","They'd come every two weeks for a year. It's four thousand more, though."),
+ ("M-US","We spent nearly that much replacing dead plants on the roof."),
+ ("M-AU","Good point. Let's go with them, then. Sophie, could you ask them whether they'd be able to start before the summer party?"),
+ ("W-CA","Sure. I'll call them right after this."),
+],[
+ ("listenGist","What are the speakers discussing?","Choosing a landscaping company",["Planning a summer party","Repairing a leak in the office roof","Hiring some office staff"],"The bids for the courtyard, planting: chọn nhà thầu trồng cây cho sân trong."),
+ ("listenInference","What is implied about the roof garden?","It was not cared for properly.",["It was designed by Greenway.","It is used for company events.","It cost less than expected."],"Tự tưới chỉ được khoảng một tháng, sau đó phải thay cây chết."),
+ ("listenParaphrase","What will the woman ask Fenn and Sons about?","A starting date",["A lower price","A list of plants","A longer contract"],"Whether they'd be able to start before the summer party."),
+]),
+("c05",None,[
+ ("M-GB","Excuse me. I came in on the flight from Madrid, and my suitcase hasn't turned up. The belt's stopped moving."),
+ ("W-US","I'm sorry about that, sir. May I see your baggage tag? Right, it seems that your bag didn't make the connection. It'll be on the next flight, which lands at nine tonight."),
+ ("M-GB","Nine? I'm giving a talk at eight tomorrow morning, and my suit is in there."),
+ ("W-US","We can bring it to your hotel. The last delivery leaves here at ten, so you'd have it before midnight."),
+ ("M-GB","I suppose that would do. It's the Hotel Corona, on Mercer Street."),
+ ("W-US","I'll make a note of it. Now, if you could fill in this form and describe the bag, I'll give you a number so that you can follow it online."),
+],[
+ ("listenInference","Where does the conversation most likely take place?","At an airport",["At a hotel","At a clothing store","At a train station"],"Flight from Madrid, baggage tag và belt. Khách sạn chỉ là nơi giao va li."),
+ ("listenDetail","What will the man do tomorrow morning?","Give a presentation",["Buy a new suit","Check out of a hotel","Fly to Madrid"],"I'm giving a talk at eight tomorrow morning."),
+ ("listenDetail","What does the woman ask the man to do next?","Complete a form",["Show his passport","Wait near a belt","Call a hotel"],"If you could fill in this form."),
+]),
+("c06",None,[
+ ("W-GB","Rafael, do you have a minute? A customer in Porto has just written to us about the manual for the coffee grinder."),
+ ("M-US","The Portuguese one? We only released that last week."),
+ ("W-GB","Yes. In the section on cleaning, it tells people to wash the motor in warm water."),
+ ("M-US","What? It's supposed to say never wash it! That could ruin the machine."),
+ ("W-GB","Exactly. I've taken the file off the Web site already, but there are eight hundred printed copies in boxes at the warehouse."),
+ ("M-US","Have any of those been shipped?"),
+ ("W-GB","Not according to the system. I've asked them to check, just to be safe."),
+ ("M-US","Good. I'll get the translator to correct that page now, and then I'd like someone else to read the entire thing before it goes out again."),
+],[
+ ("listenGist","What is the conversation mainly about?","A mistake in some instructions",["A defect in a coffee grinder","A delay in a translation","A shortage of space at a warehouse"],"Sách hướng dẫn bản tiếng Bồ Đào Nha dịch ngược ý. Bản thân máy xay không có lỗi."),
+ ("listenDetail","What has the woman already done?","Removed a file from a Web site",["Replied to a customer","Shipped some boxes","Contacted a translator"],"I've taken the file off the Web site already. Liên hệ người dịch là việc của người đàn ông."),
+ ("listenParaphrase","What does the man want to do before the manual is released again?","Have it fully reviewed",["Add more illustrations","Print fewer copies","Test it with customers"],"Someone else to read the entire thing: nhờ người khác đọc soát toàn bộ."),
+]),
+("c07",None,[
+ ("W-US","Hello, this is Joyce Lind from the Marlowe Inn. You're altering twenty-four uniforms for our front desk staff."),
+ ("M-AU","Yes, Ms. Lind. We're halfway through. They'll be ready on the twentieth, as agreed."),
+ ("W-US","Well, that's what I'm calling about. A travel magazine is sending a photographer on the seventeenth, and I'd love for the staff to be wearing them."),
+ ("M-AU","Hmm, I've got only one other person here this week. I can't do all of them by then. How many people will be in the pictures?"),
+ ("W-US","Six, at the most."),
+ ("M-AU","Oh, that's no problem at all. Send me their names, and I'll put those at the front of the line."),
+ ("W-US","You're a lifesaver. I'll e-mail you the list in ten minutes."),
+],[
+ ("listenGist","Why is the woman calling?","To ask for some work to be done sooner",["To cancel part of an order","To correct some measurements she sent","To arrange a photo session"],"Đơn hẹn ngày 20 nhưng bà cần trước ngày 17. Buổi chụp ảnh đã có sẵn, là lý do chứ không phải mục đích gọi."),
+ ("listenDetail","What will happen on the seventeenth?","A photographer will visit.",["A new inn will open.","Some uniforms will be ordered.","A staff member will retire."],"A travel magazine is sending a photographer on the seventeenth."),
+ ("listenDetail","What will the woman send the man?","A list of names",["A sample photograph","A copy of a magazine","A revised payment"],"Send me their names ... I'll e-mail you the list in ten minutes."),
+]),
+("c08",None,[
+ ("W-CA","Before the trade fair opens, let's agree on who'll be at the booth. Hugo, you've got the mornings, right?"),
+ ("M-GB","Yes, Wednesday through Friday. But I've been asked to join a panel at eleven on Thursday, so I'll need someone to cover for an hour."),
+ ("W-CA","Kenji, could you do that?"),
+ ("M2-US","I'd be glad to, but I've never demonstrated the new scanner. What if somebody asks me something technical?"),
+ ("M-GB","It's simpler than it looks. I could show you tomorrow after lunch."),
+ ("M2-US","That'd help. How about two o'clock, in the showroom?"),
+ ("M-GB","Two's fine."),
+ ("W-CA","Good. In the meantime, I'll have some cards printed with the most common questions and answers. That way, none of us will get caught out."),
+],[
+ ("listenDetail","Why will Hugo be away from the booth on Thursday?","He will take part in a discussion.",["He has a medical appointment.","He will be meeting with a new supplier.","He has to catch an early flight."],"Join a panel at eleven on Thursday: tham gia một buổi toạ đàm."),
+ ("listenParaphrase","What is Kenji concerned about?","His lack of experience with a product",["The number of visitors expected at the fair","The distance to a showroom","The cost of a new scanner"],"I've never demonstrated the new scanner."),
+ ("listenDetail","What does the woman say she will do?","Prepare some reference cards",["Demonstrate a scanner","Reserve a larger booth","Change a work schedule"],"I'll have some cards printed with the most common questions and answers."),
+]),
+("c09",None,[
+ ("M-CA","Ines, how's the trial with the sorting robots going? The board's asking for an update."),
+ ("W-AU","Better than I'd hoped. They've cut sorting errors in half, and the night crew's stopped complaining about sore backs."),
+ ("M-CA","That's great news. So should I tell the board we're ready to buy ten more?"),
+ ("W-AU","It's only been three weeks. And December's when things really get difficult."),
+ ("M-CA","I see what you mean. They haven't been through a busy season yet."),
+ ("W-AU","Right. There's also the question of repairs. When one of them broke down, we waited four days for a part. I'd like the manufacturer to keep some spares here before we commit to anything."),
+ ("M-CA","That's reasonable. I'll bring it up when I speak to them on Tuesday."),
+],[
+ ("listenDetail","What benefit of the robots does the woman mention?","They have reduced mistakes.",["They are cheap to repair.","They use little electricity.","They have shortened a shift."],"They've cut sorting errors in half."),
+ ("listenSpeakerIntent","What does the woman imply when she says, \"It's only been three weeks\"?","A decision should not be made yet.",["Some results are very impressive.","A delivery has arrived early.","Some workers need additional training."],"Đáp lại đề nghị mua thêm mười máy, rồi nhắc tháng Mười Hai mới là lúc khó: thử chưa đủ lâu."),
+ ("listenParaphrase","What will the man discuss with the manufacturer?","Storing parts on-site",["Extending a trial period","Reducing a purchase price","Replacing a faulty robot"],"Keep some spares here: để sẵn linh kiện dự phòng tại kho."),
+]),
+("c10",None,[
+ ("W-GB","Hi, Mr. Doyle. This is Amira in apartment 4C. The radiator in my living room is still cold."),
+ ("M-US","Still? I thought the plumber fixed that on Monday."),
+ ("W-GB","He did come, but he worked on the one in the bedroom. That one was never broken."),
+ ("M-US","Oh, no. I must have written the wrong room on the work order. I'm so sorry. I'll get him back there today."),
+ ("W-GB","I'm at the office until seven, so I can't let him in."),
+ ("M-US","I can open the door for him, if you don't mind. I'll stay there while he works."),
+ ("W-GB","That's fine, as long as you keep the cat inside. She runs for the stairs whenever the door opens."),
+ ("M-US","Understood. I'll text you when it's done."),
+],[
+ ("listenInference","Who most likely is the man?","A building manager",["A plumber","A delivery driver for an office","A pet store owner"],"Ông viết phiếu yêu cầu sửa chữa và mở cửa được cho thợ. Thợ sửa ống nước là người khác."),
+ ("listenDetail","What did the man do wrong?","He recorded some incorrect information.",["He forgot to order a replacement part.","He scheduled a plumber's visit on the wrong day.","He lost the key to an apartment."],"I must have written the wrong room on the work order."),
+ ("listenParaphrase","What does the woman ask the man to be careful about?","Letting an animal out",["Making too much noise","Leaving a light on","Damaging the stairs"],"Keep the cat inside, vì nó hay chạy ra cầu thang."),
+]),
+("c11",("room list","Ashby Center: Meeting Rooms","Birch   12 seats\nCedar   20 seats, video screen\nMaple   30 seats\nWillow   45 seats, video screen"),[
+ ("M-AU","Ashby Center, how may I help you?"),
+ ("W-CA","Hi. I've booked the Birch room for a workshop on the ninth, but more people have signed up than I expected. I now have eighteen."),
+ ("M-AU","That's a nice problem to have. We have three larger rooms, and all of them are free that day."),
+ ("W-CA","Which would you suggest? One of our speakers is in Seoul, so she'll be joining us by video."),
+ ("M-AU","In that case, you'll need a room with a screen. There are two, but I don't think you'd want to pay for forty-five seats."),
+ ("W-CA","No, definitely not. I'll take the smaller one. Can we come in early to set things up?"),
+ ("M-AU","The doors open at eight, but I could let you in at seven thirty if you call the day before."),
+],[
+ ("listenDetail","Why does the woman want to change rooms?","More people will attend than expected.",["A piece of video equipment is not working.","The date of a workshop has changed.","A room is too expensive."],"More people have signed up than I expected."),
+ ("listenGraphic","Look at the graphic. Which room will the woman most likely use?","Cedar",["Birch","Maple","Willow"],"Cần màn hình nên chỉ còn Cedar và Willow. Willow 45 chỗ thì quá rộng, còn Cedar 20 chỗ vừa đủ cho 18 người.",1),
+ ("listenParaphrase","What should the woman do if she wants to enter early?","Telephone in advance",["Pay an extra fee","Pick up a key","Speak to a security guard"],"I could let you in at seven thirty if you call the day before."),
+]),
+("c12",("invoice","Bellamy Electric: Invoice 5530","Site visit   $60\nTwo wall lights   $140\nInstallation (3 hours)   $210\nWaste removal   $35"),[
+ ("W-US","Bellamy Electric, this is Gina."),
+ ("M-GB","Hi, Gina. It's Paul Reeve. I've got your invoice here for the lights in our reception area, and there's something on it I don't understand."),
+ ("W-US","Of course. What seems to be the trouble?"),
+ ("M-GB","Well, your electrician left the old fittings and all the packaging behind. I took everything to the recycling center myself. But I see that we've been charged for it."),
+ ("W-US","You're right, that shouldn't be there. I'll take it off and send you a new invoice this afternoon."),
+ ("M-GB","Thank you. The lights look great, by the way. We're thinking of putting the same ones in the corridor."),
+ ("W-US","I'm glad to hear it. If you order before the end of the month, we won't charge you for the site visit."),
+],[
+ ("listenGist","Why is the man calling?","To question a charge",["To schedule a repair","To return some lights","To praise an electrician"],"There's something on it I don't understand: bị tính tiền cho việc thợ không làm."),
+ ("listenGraphic","Look at the graphic. Which amount will be removed from the invoice?","$35",["$60","$140","$210"],"Ông tự đem đồ cũ và bao bì đi bỏ, nên khoản waste removal 35 đô bị xoá. Phí site visit chỉ được miễn cho đơn sau.",0),
+ ("listenInference","What does the man say his company might do?","Install additional lights",["Move to another building","Repaint its reception area soon","Hire another electrician"],"We're thinking of putting the same ones in the corridor."),
+]),
+("c13",("forecast","Four-Day Forecast: Port Ellery","Tuesday   Rain\nWednesday   Cloudy\nThursday   Sunny, strong wind\nFriday   Sunny"),[
+ ("W-AU","Marco, we need to settle on a day for the catalog shoot on the beach. The models are available all week."),
+ ("M-US","I've been looking at the forecast. We can forget about Tuesday."),
+ ("W-AU","Obviously. I'd love some sunshine, since it's the summer catalog. What about Friday?"),
+ ("M-US","I'm photographing a wedding on Friday, unfortunately. And with a strong wind, we'd spend the whole day chasing hats and umbrellas."),
+ ("W-AU","Then there's only one day left. Won't the pictures look gray?"),
+ ("M-US","Not necessarily. Soft light is actually kinder to skin tones, and I can warm up the colors afterward on the computer."),
+ ("W-AU","All right, you're the expert. I'll let the models know, and I'll ask the town for a permit this morning."),
+],[
+ ("listenGist","What are the speakers planning?","A photo shoot",["A wedding","A fashion show","A beach cleanup"],"The catalog shoot on the beach. Đám cưới là việc khác của người đàn ông vào thứ Sáu."),
+ ("listenGraphic","Look at the graphic. On which day will the speakers most likely work together?","Wednesday",["Tuesday","Thursday","Friday"],"Loại thứ Ba vì mưa, thứ Sáu vì anh bận chụp đám cưới, thứ Năm vì gió mạnh. Còn lại thứ Tư nhiều mây.",1),
+ ("listenDetail","What will the woman do this morning?","Apply for a permit",["Edit some pictures","Buy some umbrellas","Interview some models"],"I'll ask the town for a permit this morning. Chỉnh màu ảnh là việc của người đàn ông."),
+]),
+]
+
+PART4 = [
+("t01",None,[("M-GB","Good morning, Ms. Okafor. It's Dennis at Corner Frames. I've finished four of the five photographs that you left with us, and they look wonderful. The fifth is the large one of the harbor. When I took it out of the tube, I noticed a small tear along the bottom edge. It'll be hidden if we use a slightly wider border, and that wouldn't cost you any more. But I didn't want to go ahead without asking you. Could you call me back today? I'm here until five. Tomorrow I'll be at a craft fair, and my assistant won't be able to make that decision for you.")],[
+ ("listenInference","Where does the speaker most likely work?","At a framing shop",["At a photography studio","At a harbor office","At an art museum"],"Corner Frames, border và ảnh khách để lại: tiệm đóng khung. Harbor chỉ là chủ đề của bức ảnh."),
+ ("listenParaphrase","What did the speaker discover?","An item is slightly damaged.",["A picture has been lost.","A tube was mislabeled.","A payment is overdue."],"A small tear along the bottom edge: vết rách nhỏ."),
+ ("listenDetail","What is the listener asked to do?","Return a call today",["Visit a craft fair","Choose a cheaper frame","Speak to an assistant"],"Could you call me back today? Trợ lý thì không quyết định được."),
+]),
+("t02",None,[("W-CA","Attention, passengers on Flight 672 to Vancouver. Our aircraft has arrived, but the cabin crew are on a connecting flight that landed a few minutes ago. We now expect to begin boarding at three twenty, about thirty-five minutes later than planned. I know that some of you have tight connections. Our staff in Vancouver have your names, and they'll meet you at the door of the aircraft. Also, this flight is completely full. If you have a large carry-on bag, we'd be grateful if you'd let us check it for you now, at no charge. Just bring it to the desk at Gate 14.")],[
+ ("listenDetail","What is causing the delay?","Some crew members are not there yet.",["An aircraft needs to be repaired.","The weather conditions in Vancouver are bad.","A gate has been changed."],"The cabin crew are on a connecting flight. Máy bay thì đã đến."),
+ ("listenDetail","What will happen in Vancouver?","Staff will meet some passengers.",["Meals will be provided.","Bags will be inspected.","Hotel rooms will be offered."],"They'll meet you at the door of the aircraft, dành cho khách nối chuyến gấp."),
+ ("listenSpeakerIntent","Why does the speaker say, \"this flight is completely full\"?","To explain why bags should be checked",["To apologize for a booking error","To ask for volunteers to take another flight","To discourage passengers from changing seats"],"Ngay sau đó là lời mời gửi hành lý to miễn phí, vì khoang trên sẽ không đủ chỗ."),
+]),
+("t03",None,[("M-US","Thanks for coming, everyone. As you know, we've had trouble filling the early shift at the bakery. Last month, I asked for ideas, and Rosa from the pastry team came up with one I really like. Instead of five eight-hour days, anyone on the early shift could work four ten-hour days and have a three-day weekend. We'd like to try it for eight weeks, starting on March first. Nobody has to take part. If you're interested, put your name on the sheet outside my office by Friday. And Rosa, please come and see me afterward. We give a hundred-dollar bonus for every suggestion we use.")],[
+ ("listenGist","What is the speaker mainly discussing?","A change to work schedules",["A new line of pastries","A plan to open on weekends","A series of job interviews"],"Bốn ngày mười tiếng thay cho năm ngày tám tiếng."),
+ ("listenDetail","What are interested listeners asked to do?","Sign up on a sheet",["Send an e-mail","Attend a second meeting","Speak with Rosa"],"Put your name on the sheet outside my office by Friday."),
+ ("listenInference","What is suggested about Rosa?","She will receive some extra money.",["She will manage the early shift.","She has recently been hired.","She wants to change teams."],"Ý tưởng của Rosa được dùng, và mỗi ý được dùng có thưởng một trăm đô. Phải ghép hai chi tiết."),
+]),
+("t04",None,[("W-GB","And now for some local news. After two years of work, the Hartley Library will finally open its doors again this Saturday. Visitors will find a children's area that's twice the size of the old one, along with a recording studio that anyone with a library card can use. The project was originally expected to take just one year, but builders discovered an old well under the main hall, and it had to be studied before work could go on. You can now see it through a glass panel in the floor. The mayor will speak at ten o'clock. If you'd like a guided tour, reserve a place on the library's Web site, because they're filling up fast.")],[
+ ("listenGist","What is the news report mainly about?","The reopening of a library",["The election of a mayor","The discovery of a lost book","The closing of a recording studio"],"Will finally open its doors again this Saturday."),
+ ("listenParaphrase","Why did the project take longer than expected?","Something was found beneath the building.",["Funding for the project was not approved in time.","A children's area had to be redesigned.","Some builders left for another job."],"Discovered an old well under the main hall: under được nói thành beneath."),
+ ("listenDetail","What does the speaker recommend doing online?","Booking a tour",["Applying for a card","Watching a speech","Making a donation"],"If you'd like a guided tour, reserve a place on the library's Web site."),
+]),
+("t05",None,[("M-AU","Welcome to the Belmonte Chocolate Factory. My name's Oscar, and I'll be showing you around this afternoon. We'll begin in the roasting room, then see how the bars are molded and wrapped. Now, I have to ask you to put your phones and cameras in the lockers behind you. Some of our machines were designed here, and our competitors would love to see them. Don't worry, there's a spot at the end where you can take as many pictures as you like. One more thing. We normally finish in the tasting room, but it's being painted this week. So instead, each of you will get a box of samples to take home.")],[
+ ("listenParaphrase","What are the listeners asked to do?","Store their devices",["Put on protective clothing","Stay behind a line","Wash their hands"],"Put your phones and cameras in the lockers."),
+ ("listenSpeakerIntent","What does the speaker mean when he says, \"our competitors would love to see them\"?","Some equipment must be kept secret.",["The factory often sells its old machines.","Other companies have visited the factory.","A new product has become popular."],"Câu này giải thích vì sao không được chụp ảnh: máy do nhà máy tự thiết kế."),
+ ("listenDetail","Why will the listeners not visit the tasting room?","It is being painted.",["It is reserved for staff.","It is too small for the group.","It closes in the afternoon."],"It's being painted this week, nên khách được tặng hộp kẹo thay thế."),
+]),
+("t06",None,[("W-US","You've reached the box office of the Lyric Theater. Our spring season opens on April fourth with the musical Paper Moons, and tickets go on sale to the public next Monday at ten A.M. Season subscribers can buy theirs now by entering the code printed on the back of their card. Please note that we no longer mail paper tickets. They'll be sent to your phone, or you can collect them here on the day of the performance. If you're bringing a group of twelve or more, hang up and call our group sales team at extension thirty instead. They can arrange a discount and a tour of the stage.")],[
+ ("listenDetail","What will happen next Monday?","Tickets will become available to everyone.",["A musical will be performed for the first time.","A new box office will open.","Subscription prices will increase."],"Tickets go on sale to the public next Monday. Buổi diễn đầu tiên là ngày 4 tháng Tư."),
+ ("listenDetail","What has the theater stopped doing?","Sending tickets by mail",["Offering group discounts","Selling tickets at the door","Printing codes on cards"],"We no longer mail paper tickets."),
+ ("listenParaphrase","Who should call extension thirty?","People organizing a large group",["People who have lost one of their tickets","People who want to subscribe","People applying for a job"],"A group of twelve or more."),
+]),
+("t07",None,[("M-CA","Good afternoon. I'm Dr. Paul Lindgren, and I'm responsible for safety in this laboratory. Before you start work next week, each of you has to spend an hour with me. Most of what I'll say is on the card in your pocket. Glasses on, hair tied back, no food. You've heard it all before. So I'd rather show you something. This is a photograph of the bench by the window, taken last October. That hole was made by a single drop from a bottle with no label. Nobody was hurt, but we were lucky. So for the rest of this session, we're going to practice labeling. Please open the box in front of you and take out the pen.")],[
+ ("listenInference","Who most likely are the listeners?","New laboratory workers",["Safety inspectors","Medical patients","Professional photographers"],"Before you start work next week, each of you has to spend an hour with me."),
+ ("listenDetail","Why does the speaker show a photograph?","To illustrate the result of a mistake",["To introduce a former colleague","To show where to find some supplies","To compare two pieces of equipment"],"Lỗ thủng trên bàn do một giọt từ chai không dán nhãn."),
+ ("listenParaphrase","What will the listeners do next?","Practice a procedure",["Take a written test","Clean a workbench","Tour a building"],"We're going to practice labeling."),
+]),
+("t08",("trail list","Mount Corrin: Walking Trails","Lake Path   2 km\nForest Loop   5 km\nRidge Trail   8 km\nSummit Route   12 km"),[("W-AU","Hello, everyone, and welcome to Mount Corrin National Park. I'm Heather, one of the rangers. You've got the whole afternoon to explore, but there are a couple of things you should know. The eight-kilometer trail is closed today, because a tree has fallen across it. If you were hoping for a long walk with a view, take the route to the summit instead, but only if you can start in the next half hour. It gets dark by six. For families, I'd suggest the path around the lake. Please write your name in the book by the door before you set off, and cross it out when you return. That's how we know that everyone's back safely.")],[
+ ("listenGraphic","Look at the graphic. Which trail is closed today?","Ridge Trail",["Lake Path","Forest Loop","Summit Route"],"The eight-kilometer trail: tra bảng thấy 8 km là Ridge Trail.",2),
+ ("listenInference","Why should some listeners leave soon?","To return before dark",["To avoid heavy rain","To join a guided group","To catch a bus"],"Chỉ đi đường lên đỉnh nếu xuất phát trong nửa tiếng tới, vì It gets dark by six."),
+ ("listenDetail","What are the listeners asked to do before they start walking?","Write down their names",["Pick up a map","Pay an entrance fee","Fill their water bottles"],"Write your name in the book by the door before you set off."),
+]),
+("t09",("agenda","Staff Meeting: March 6","9:00   Budget review (Lena Ortiz)\n9:30   New security badges (Sam Cole)\n10:00   Client survey results (Priya Nair)\n10:30   Office move (Tom Weller)"),[("M-GB","Good morning, all. Let's get started. You should have the agenda in front of you, but there's one change. The figures for the budget review won't be ready until Thursday, so we'll skip that and move everything else up by half an hour. That means we should be finished by ten thirty. Before I hand over to Sam, a quick word about the move. I know that many of you are worried about parking at the new building. Tom's found a garage two minutes away, and the company will pay for it. He'll give you the details himself. If you have any questions for him, hold on to them until then. All right, Sam, it's all yours.")],[
+ ("listenDetail","Why will a topic be skipped?","Some information is not available yet.",["A speaker is out of the office.","A meeting room is needed by another department.","A problem has already been solved."],"The figures for the budget review won't be ready until Thursday."),
+ ("listenGraphic","Look at the graphic. What time will Priya Nair begin speaking?","At 9:30",["At 9:00","At 10:00","At 10:30"],"Bỏ mục đầu và mọi mục khác sớm hơn nửa tiếng: phần của Priya từ 10:00 thành 9:30.",1),
+ ("listenParaphrase","What does the speaker say about parking at the new building?","It will be paid for by the company.",["It will be limited to managers.","It is located directly under the building.","It will not be available at first."],"Tom's found a garage two minutes away, and the company will pay for it."),
+]),
+("t10",("survey results","What Would Bring You Back More Often?","Later opening hours   41%\nMore vegetarian dishes   28%\nOutdoor seating   19%\nLive music   12%"),[("W-US","Now, let's look at what our customers told us. We asked everyone who ate here in January what would bring them back more often. I'm not surprised by the top answer, but staying open later would mean hiring four more people, and we can't afford that this year. The second one is a different matter. Our chef has been experimenting at home, and she'll have five new dishes ready for the April menu. As for outdoor seating, the city has turned us down twice. Still, a new council was elected last week. I'll be sending in another application on Monday. In the meantime, please take a menu card and tell me which of the five dishes you'd order.")],[
+ ("listenInference","What type of business does the speaker most likely work for?","A restaurant",["A hotel","A supermarket","A concert hall"],"Everyone who ate here, chef và menu."),
+ ("listenGraphic","Look at the graphic. What percentage of customers asked for the change that will be made in April?","28%",["12%","19%","41%"],"Tháng Tư có năm món mới, là câu trả lời đứng thứ hai: món chay, 28%.",2),
+ ("listenSpeakerIntent","Why does the speaker say, \"a new council was elected last week\"?","To suggest that a request may now be approved",["To encourage the listeners to vote","To explain why an outdoor project was canceled","To announce that she has a new position"],"Thành phố đã từ chối hai lần. Still và việc nộp đơn lại cho thấy bà hy vọng hội đồng mới sẽ duyệt."),
+]),
+]

@@ -1,0 +1,542 @@
+{
+ "id": "part7-single-02",
+ "title": "Part 7 · Đoạn đơn · Bộ 2",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p7a",
+   "passages": [
+    {
+     "kind": "text message chain",
+     "body": "Nora Fields (3:40 P.M.)\nI'm at the printer's. The programs for tonight's concert are ready, but they've used last year's photo on the cover.\n\nBen Aguilar (3:42 P.M.)\nOh, no. How many did they print?\n\nNora Fields (3:43 P.M.)\nAll 400. They'll redo them free of charge, but not before nine tonight.\n\nBen Aguilar (3:45 P.M.)\nThe doors open at seven. Is everything inside correct?\n\nNora Fields (3:46 P.M.)\nI've checked it twice. The musicians, the order of the pieces, the sponsors. It's all fine.\n\nBen Aguilar (3:48 P.M.)\nThen nobody will mind. Bring them over.\n\nNora Fields (3:49 P.M.)\nAll right. I'll see whether they'll take something off the bill, though."
+    }
+   ]
+  },
+  {
+   "id": "p7b",
+   "passages": [
+    {
+     "kind": "advertisement",
+     "heading": "The Tool Shed: Borrow, Don't Buy",
+     "body": "Why buy a drill that you will use twice a year? For $60 annually, members of the Tool Shed can borrow up to four tools at a time and keep them for a week. Choose from more than 900 items, from ladders to sewing machines.\n\nIs this your first time using a saw or another power tool? We ask every member to take our twenty-minute safety class before borrowing one. Classes are free and are held each Saturday at 10:00 A.M.\n\nDo you have a tool that is gathering dust? Give it to us in working condition, and we will add three months to your membership.\n\nLate returns cost $2 per day for each item."
+    }
+   ]
+  },
+  {
+   "id": "p7c",
+   "passages": [
+    {
+     "kind": "notice",
+     "heading": "New at Harmon Public Library: Pickup Lockers",
+     "body": "Starting on April 2, you can collect the items you have reserved from the lockers beside our main entrance at any hour of the day or night.\n\nWhen your items arrive, we will send a six-digit code to your phone. Enter it on the screen, and your locker will open. Items are held for five days. After that, they go to the next person on the waiting list.\n\nEach locker holds up to three books of ordinary size. Large art books, musical instruments, and board games must still be picked up from the front desk during opening hours. To use the lockers, choose \"Locker\" when you make a reservation online."
+    }
+   ]
+  },
+  {
+   "id": "p7d",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Your lighthouse photograph",
+     "body": "To: Rui Duarte\nFrom: Clara Hoffmann, Wayfarer Magazine\nDate: March 9\n\nDear Mr. Duarte,\n\nI am the picture editor of Wayfarer, a travel magazine with around 80,000 readers. While preparing an article about the Portuguese coast for our June issue, I came across your photograph of the lighthouse at Cabo Velho. It captures exactly the mood that the writer describes, and we would very much like to print it.\n\nWe pay $200 for each image, and your name would appear beside it. If you are happy for us to go ahead, please send me a larger file by March 20, since the version on your Web site would not be clear enough in print. We would use the picture only once and would not pass it on to anyone else.\n\nI look forward to hearing from you.\n\nClara Hoffmann"
+    }
+   ]
+  },
+  {
+   "id": "p7e",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "The Old Mill: Hire Our Hall",
+     "body": "The Old Mill has been the setting for weddings, concerts, and company parties since 1998. The main hall seats 140 guests for dinner or 200 for a performance.\n\nWhat it costs. The hall is $900 per day from Monday to Thursday and $1,600 from Friday to Sunday. Tables, chairs, and the use of our kitchen are included. Tablecloths and dishes can be rented separately.\n\nFood and drink. You are welcome to work with any caterer you like, or to cook for yourselves. We ask only that the kitchen be left as you found it.\n\nMusic. Because we have neighbors, music must end by 11:00 P.M. The riverside terrace may be used until 9:00 P.M.\n\nChanging your plans. A deposit of 25 percent is required to hold a date. If you cancel more than 60 days before the event, we will return it in full. After that, we will keep the deposit unless another party takes the date."
+    }
+   ]
+  },
+  {
+   "id": "p7f",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "Wrapped in Seaweed",
+     "body": "PORT LARNE (September 14)—When Aoife Brennan was laid off from a plastics company in 2019, she took her severance pay to the beach. \"I walked there every day for a month,\" she says, \"and I kept tripping over the answer.\"\n\nThe answer was seaweed. Brennan's firm, Tidewrap, now turns it into a clear film that keeps sandwiches fresh for three days and dissolves in hot water. Two supermarket chains already use it, and a third is expected to follow in the spring.\n\nIt has not been an easy ride. The first version tasted faintly of the sea, which customers did not appreciate, and it took Brennan and her partner, chemist Dev Malhotra, eighteen months to get rid of the flavor. The film also costs about twice as much as ordinary plastic. Malhotra expects that gap to close once the company moves into its new factory, which will have five times the capacity of the present one.\n\nThe factory is due to open in January on the site of a former fish market. Brennan intends to hire forty people, and she has already written to a dozen of her old colleagues. \"They know more about film than anyone,\" she says."
+    }
+   ]
+  },
+  {
+   "id": "p7g",
+   "passages": [
+    {
+     "kind": "letter",
+     "body": "Dear Ms. Castellanos,\n\nWe are delighted to tell you that the first printing of Suppers by the Lake has sold out in just seven weeks. — [1] —. A second printing of 10,000 copies has been ordered and should be in stores by November 3, in good time for the holidays.\n\nBefore the new copies are printed, we have an opportunity to correct any errors. — [2] —. Several readers have pointed out that the recipe for plum cake on page 88 does not say how much butter is needed. If you have noticed anything else, please let me know by October 10. — [3] —. Unfortunately, we cannot add new recipes or replace photographs at this stage.\n\nFinally, the Lakeside Food Festival has asked whether you would give a cooking demonstration there on November 15. — [4] —. The organizers can offer a fee of $500 as well as travel expenses. If the idea appeals to you, I would be happy to put you in touch with them.\n\nWith warm congratulations,\nTheo Lindgren\nHarrow Lane Books"
+    }
+   ]
+  },
+  {
+   "id": "p7h",
+   "passages": [
+    {
+     "kind": "online chat discussion",
+     "body": "Ivy Chen (9:05 A.M.)\nGood morning. The glass sculpture for the lobby of the Aldine Tower was due to leave Venice today, but the shipping company has just told me that its crate is two centimeters too tall for the plane.\n\nMarcus Bell (9:07 A.M.)\nTwo centimeters! Can they build another one?\n\nIvy Chen (9:08 A.M.)\nThey can, but it would take four days, and it would miss Friday's flight as well.\n\nFarid Nassar (9:10 A.M.)\nThe opening ceremony is on the 21st. When's the next flight after that?\n\nIvy Chen (9:11 A.M.)\nThe 19th. It would clear customs on the 20th at the earliest.\n\nMarcus Bell (9:13 A.M.)\nThat's cutting it close. My team needs a full day to install it.\n\nFarid Nassar (9:15 A.M.)\nWhat about removing the base? It's a separate piece, isn't it? It could travel in a box of its own.\n\nIvy Chen (9:18 A.M.)\nI've just asked the artist. She says that's fine, as long as someone from her studio repacks it.\n\nMarcus Bell (9:19 A.M.)\nThen it could still make Friday's flight.\n\nIvy Chen (9:21 A.M.)\nYes. She can send an assistant this afternoon. Farid, could you change the insurance? We'll have two items now rather than one.\n\nFarid Nassar (9:22 A.M.)\nI'm on it."
+    }
+   ]
+  },
+  {
+   "id": "p7i",
+   "passages": [
+    {
+     "kind": "article",
+     "heading": "A Week in Someone Else's Shoes",
+     "body": "Every October, something odd happens at Verity Mutual, an insurance company with 600 employees. Accountants answer telephones. Lawyers sort the mail. — [1] —. For five days, a third of the staff trade jobs with a colleague from another department.\n\nThe exchange was the idea of Lucille Tran, who joined the company as head of personnel in 2018. At that time, she recalls, departments communicated almost entirely by written request, and each blamed the others for delays. \"People weren't unkind,\" she says. \"They just had no picture of what happened to a form after it left their desk.\" — [2] —.\n\nThe first exchange, with only twelve volunteers, was a modest affair. It paid off almost at once. A claims officer who spent the week in the mail room discovered that urgent letters were waiting until the afternoon because they arrived in the same color of envelope as everything else. Red envelopes were introduced the following Monday. — [3] —. The company estimates that this change alone saves its customers an average of two days.\n\nNot every job can be traded. Employees who handle large payments are excluded for legal reasons, and nobody is ever sent to a post without a guide. — [4] —. Tran also admits that the week itself is slow, with about 20 percent less work completed than usual. She considers it a bargain. In last year's staff survey, 87 percent said that they knew whom to call when something went wrong. In 2018, the figure was 34 percent."
+    }
+   ]
+  },
+  {
+   "id": "p7j",
+   "passages": [
+    {
+     "kind": "e-mail",
+     "heading": "Shuttle survey",
+     "body": "To: Department Heads\nFrom: Oluwaseun Bako, Employee Services\nDate: February 11\nSubject: Shuttle survey\n\nDear colleagues,\n\nThank you for encouraging your teams to answer our survey about a shuttle bus between Ashford Station and our campus. Of our 520 employees, 388 replied, which is far more than I had dared to hope.\n\nAt first glance, the results are very favorable. Seventy-one percent said that they would use a shuttle. However, when we asked how often, most of them chose \"only in bad weather.\" Just 64 people said that they would ride it every day. A bus with 30 seats, making three trips each morning and evening, would therefore be mostly empty from April to October.\n\nI also learned something that I had not expected. More than a hundred people wrote, in the space for comments, that they would gladly cycle from the station if there were somewhere safe to leave a bicycle and somewhere to shower. We have neither at the moment. Adding both would cost about as much as running the bus for five months.\n\nI am not suggesting that we give up on the shuttle altogether. A smaller vehicle, operating only from November to March, might well make sense, and I have asked two companies for quotes. But I would like us to look at the bicycle idea first, and I have invited Dana Whitcombe from Facilities to talk us through what would be involved. Please join us on February 18 at 2:00 P.M. in Room 210. If you cannot come, send someone who can speak for your department.\n\nOluwaseun Bako"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 147,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7a",
+   "prompt": "What problem does Ms. Fields mention?",
+   "choices": [
+    "An image is out of date.",
+    "Some names have been left out.",
+    "A print shop is about to close.",
+    "Too few copies were made."
+   ],
+   "correct": 0,
+   "explanation": "Last year's photo on the cover: ảnh năm ngoái. Tên nhạc công và số lượng đều đúng."
+  },
+  {
+   "number": 148,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7a",
+   "prompt": "At 3:48 P.M., what does Mr. Aguilar most likely mean when he writes, \"Then nobody will mind\"?",
+   "choices": [
+    "The concert can start later than planned.",
+    "The audience does not need a program.",
+    "The sponsors will pay for new copies.",
+    "The programs are good enough to use."
+   ],
+   "correct": 3,
+   "explanation": "Nội dung bên trong đúng hết, và in lại thì không kịp giờ mở cửa. Ngay sau đó anh bảo mang tới."
+  },
+  {
+   "number": 149,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7b",
+   "prompt": "What must members do before they borrow a power tool?",
+   "choices": [
+    "Pay an additional deposit",
+    "Show a professional license",
+    "Reserve it a week in advance",
+    "Attend a short class"
+   ],
+   "correct": 3,
+   "explanation": "We ask every member to take our twenty-minute safety class."
+  },
+  {
+   "number": 150,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7b",
+   "prompt": "How can members extend their membership at no cost?",
+   "choices": [
+    "By working on Saturdays",
+    "By recommending it to a friend",
+    "By donating an item",
+    "By returning tools ahead of time"
+   ],
+   "correct": 2,
+   "explanation": "Give it to us ... we will add three months to your membership. Give được diễn đạt lại thành donate."
+  },
+  {
+   "number": 151,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7c",
+   "prompt": "What is suggested about the lockers?",
+   "choices": [
+    "They will take the place of the front desk.",
+    "They are available for a small monthly fee.",
+    "They are large enough for any library item.",
+    "They can be used when the library is closed."
+   ],
+   "correct": 3,
+   "explanation": "At any hour of the day or night. Quầy vẫn hoạt động, và sách khổ lớn không để tủ được."
+  },
+  {
+   "number": 152,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7c",
+   "prompt": "What will happen to a reserved book that is not collected within five days?",
+   "choices": [
+    "It will be offered to someone else.",
+    "It will be moved to the front desk.",
+    "It will be put in a larger locker.",
+    "It will be mailed to the borrower."
+   ],
+   "correct": 0,
+   "explanation": "They go to the next person on the waiting list."
+  },
+  {
+   "number": 153,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7d",
+   "prompt": "Why did Ms. Hoffmann write to Mr. Duarte?",
+   "choices": [
+    "To invite him to write an article",
+    "To ask permission to publish his work",
+    "To hire him to photograph a lighthouse",
+    "To let him know that he won a contest"
+   ],
+   "correct": 1,
+   "explanation": "We would very much like to print it, và If you are happy for us to go ahead: xin phép đăng ảnh có sẵn."
+  },
+  {
+   "number": 154,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7d",
+   "prompt": "What is Mr. Duarte asked to provide?",
+   "choices": [
+    "A better copy of a picture",
+    "A description of the coast",
+    "A list of his usual prices",
+    "A link to his Web site"
+   ],
+   "correct": 0,
+   "explanation": "Send me a larger file, vì bản trên trang web in ra không đủ nét."
+  },
+  {
+   "number": 155,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7e",
+   "prompt": "What is included in the price of the hall?",
+   "choices": [
+    "Dishes and tablecloths",
+    "A choice of caterers",
+    "Access to a kitchen",
+    "Live music on the terrace"
+   ],
+   "correct": 2,
+   "explanation": "Tables, chairs, and the use of our kitchen are included. Khăn trải bàn và bát đĩa phải thuê riêng."
+  },
+  {
+   "number": 156,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7e",
+   "prompt": "What is implied about the Old Mill?",
+   "choices": [
+    "It is located close to some homes.",
+    "It is open only on weekends.",
+    "It was built in 1998.",
+    "It has its own catering staff."
+   ],
+   "correct": 0,
+   "explanation": "Because we have neighbors, music must end by 11:00. Năm 1998 là lúc bắt đầu tổ chức tiệc, không phải năm xây."
+  },
+  {
+   "number": 157,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7e",
+   "prompt": "When might a customer who cancels late have a deposit returned?",
+   "choices": [
+    "When the event is held on a weekday",
+    "When someone else books the same date",
+    "When the weather is unsuitable",
+    "When a new date is chosen within 60 days"
+   ],
+   "correct": 1,
+   "explanation": "We will keep the deposit unless another party takes the date."
+  },
+  {
+   "number": 158,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7f",
+   "prompt": "What is true about Ms. Brennan?",
+   "choices": [
+    "She is a trained chemist.",
+    "She once ran a supermarket.",
+    "She grew up in a fishing family.",
+    "She used to work with plastics."
+   ],
+   "correct": 3,
+   "explanation": "Laid off from a plastics company. Nhà hoá học là Dev Malhotra, còn chợ cá chỉ là địa điểm nhà máy mới."
+  },
+  {
+   "number": 159,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7f",
+   "prompt": "In the article, the word \"ride\" in paragraph 3 is closest in meaning to",
+   "choices": [
+    "vehicle",
+    "distance",
+    "experience",
+    "promise"
+   ],
+   "correct": 2,
+   "explanation": "Not been an easy ride: chặng đường không dễ dàng. Vehicle và distance là nghĩa đen."
+  },
+  {
+   "number": 160,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7f",
+   "prompt": "What is suggested about the price of Tidewrap's film?",
+   "choices": [
+    "It has doubled since the first version.",
+    "It may fall when production increases.",
+    "It is lower than that of ordinary plastic.",
+    "It is set by the supermarkets that use it."
+   ],
+   "correct": 1,
+   "explanation": "Đang đắt gấp đôi nhựa thường, nhưng khoảng cách sẽ thu hẹp khi có nhà máy công suất gấp năm lần."
+  },
+  {
+   "number": 161,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7g",
+   "prompt": "Who most likely is Ms. Castellanos?",
+   "choices": [
+    "The organizer of a festival",
+    "The owner of a bookstore",
+    "The author of a cookbook",
+    "The editor of a food magazine"
+   ],
+   "correct": 2,
+   "explanation": "Suppers by the Lake có công thức nấu ăn, bán hết trong bảy tuần, và bà được hỏi về lỗi trong sách."
+  },
+  {
+   "number": 162,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7g",
+   "prompt": "What is the problem with page 88?",
+   "choices": [
+    "A photograph is unclear.",
+    "A quantity is missing.",
+    "A recipe is printed twice.",
+    "A title is misspelled."
+   ],
+   "correct": 1,
+   "explanation": "Does not say how much butter is needed: thiếu lượng bơ."
+  },
+  {
+   "number": 163,
+   "part": 7,
+   "skill": "readSentencePlacement",
+   "stimulus": "p7g",
+   "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The event attracts around 5,000 visitors each year.\"",
+   "choices": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "correct": 3,
+   "explanation": "The event là lễ hội ẩm thực, chỉ được nhắc đến ngay trước vị trí [4]. Các đoạn trên chỉ nói về việc in lại sách."
+  },
+  {
+   "number": 164,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "What is the problem with the crate?",
+   "choices": [
+    "It was damaged in Venice.",
+    "It is slightly too large.",
+    "It was sent to the wrong airport.",
+    "It is made of an unsuitable material."
+   ],
+   "correct": 1,
+   "explanation": "Two centimeters too tall for the plane."
+  },
+  {
+   "number": 165,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7h",
+   "prompt": "At 9:13 A.M., what does Mr. Bell most likely mean when he writes, \"That's cutting it close\"?",
+   "choices": [
+    "The sculpture might be cut by accident.",
+    "The lobby is too narrow for the sculpture.",
+    "There would be very little time to spare.",
+    "The cost would be nearly over the budget."
+   ],
+   "correct": 2,
+   "explanation": "Hàng qua hải quan ngày 20, lắp mất một ngày, mà khai trương ngày 21. Cutting it close: sát giờ quá."
+  },
+  {
+   "number": 166,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "What does Mr. Nassar suggest?",
+   "choices": [
+    "Postponing a ceremony",
+    "Shipping an item in two parts",
+    "Using a different airline",
+    "Hiring a local artist"
+   ],
+   "correct": 1,
+   "explanation": "Removing the base ... travel in a box of its own: tháo đế ra gửi riêng."
+  },
+  {
+   "number": 167,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7h",
+   "prompt": "What will Mr. Nassar most likely do next?",
+   "choices": [
+    "Travel to Venice",
+    "Update an insurance policy",
+    "Repack a sculpture",
+    "Contact a customs office"
+   ],
+   "correct": 1,
+   "explanation": "I'm on it trả lời lời nhờ change the insurance. Đóng gói lại là việc của trợ lý nghệ sĩ."
+  },
+  {
+   "number": 168,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7i",
+   "prompt": "What is the article mainly about?",
+   "choices": [
+    "A company that has trouble keeping its employees",
+    "A new method of training insurance salespeople",
+    "A survey of the most popular jobs in an industry",
+    "A program that improves cooperation at a company"
+   ],
+   "correct": 3,
+   "explanation": "Đổi việc một tuần để các phòng ban hiểu nhau. Khảo sát chỉ là số liệu minh hoạ ở cuối."
+  },
+  {
+   "number": 169,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7i",
+   "prompt": "In the article, the word \"modest\" in paragraph 3 is closest in meaning to",
+   "choices": [
+    "shy",
+    "proper",
+    "cheap",
+    "small"
+   ],
+   "correct": 3,
+   "explanation": "Only twelve volunteers: quy mô nhỏ. Shy là nghĩa khiêm tốn, chỉ dùng cho người."
+  },
+  {
+   "number": 170,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7i",
+   "prompt": "What does Ms. Tran acknowledge about the exchange?",
+   "choices": [
+    "It temporarily reduces the amount of work done.",
+    "It has been criticized by the legal department.",
+    "It is unpopular with employees who handle payments.",
+    "It costs more to organize each year."
+   ],
+   "correct": 0,
+   "explanation": "The week itself is slow, with about 20 percent less work. Người phụ trách thanh toán chỉ bị loại vì lý do pháp lý."
+  },
+  {
+   "number": 171,
+   "part": 7,
+   "skill": "readSentencePlacement",
+   "stimulus": "p7i",
+   "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"They are now opened before anything else.\"",
+   "choices": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "correct": 2,
+   "explanation": "They là những phong bì đỏ, vừa được nhắc ngay trước vị trí [3]. Câu sau gọi việc này là this change và nêu hiệu quả."
+  },
+  {
+   "number": 172,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7j",
+   "prompt": "What is suggested about the number of replies to the survey?",
+   "choices": [
+    "It included replies from people outside the company.",
+    "It was too low to be useful.",
+    "It was higher than Mr. Bako had anticipated.",
+    "It was limited to one reply per department."
+   ],
+   "correct": 2,
+   "explanation": "Far more than I had dared to hope: nhiều hơn mong đợi."
+  },
+  {
+   "number": 173,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7j",
+   "prompt": "Why does Mr. Bako doubt that a daily shuttle would be worthwhile?",
+   "choices": [
+    "Few employees would use it regularly.",
+    "No company is willing to operate it.",
+    "The station is too far from the campus.",
+    "Most employees already cycle to work."
+   ],
+   "correct": 0,
+   "explanation": "71 phần trăm nói sẽ đi, nhưng đa số chỉ khi thời tiết xấu, còn mỗi ngày chỉ có 64 người."
+  },
+  {
+   "number": 174,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7j",
+   "prompt": "What did many employees mention in their comments?",
+   "choices": [
+    "A lack of facilities for cyclists",
+    "The high price of train tickets",
+    "The need for a larger parking area",
+    "A preference for flexible hours"
+   ],
+   "correct": 0,
+   "explanation": "Cần chỗ để xe đạp an toàn và chỗ tắm. We have neither at the moment."
+  },
+  {
+   "number": 175,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7j",
+   "prompt": "What will happen on February 18?",
+   "choices": [
+    "A shuttle service will begin.",
+    "Survey results will be released.",
+    "A proposal will be discussed.",
+    "Two companies will present quotes."
+   ],
+   "correct": 2,
+   "explanation": "Ngày 18/2 họp để nghe Dana Whitcombe trình bày phương án xe đạp. Hai công ty chỉ được xin báo giá."
+  }
+ ]
+}

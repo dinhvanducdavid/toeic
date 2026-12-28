@@ -1,0 +1,428 @@
+{
+ "id": "part5-advanced-02",
+ "title": "Part 5 nâng cao · Bộ 2",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "questions": [
+  {
+   "number": 101,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The museum has ------- visitors to reserve their tickets online during the holiday season.",
+   "choices": [
+    "suggested",
+    "insisted",
+    "urged",
+    "demanded"
+   ],
+   "correct": 2,
+   "explanation": "Chỉ urge đi được với someone to do something. Suggest và demand cần that hoặc danh từ, insist cần on hoặc that."
+  },
+  {
+   "number": 102,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- the renovation is finished, the accounting team will share the second floor with marketing.",
+   "choices": [
+    "During",
+    "Until",
+    "Despite",
+    "Whether"
+   ],
+   "correct": 1,
+   "explanation": "Phía sau là mệnh đề nên loại During và Despite. Whether cần vế or not. Chung tầng cho đến khi sửa xong: Until."
+  },
+  {
+   "number": 103,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "Sales of the new tablet fell ------- short of the target that was set in January.",
+   "choices": [
+    "considerable",
+    "considerate",
+    "consideration",
+    "considerably"
+   ],
+   "correct": 3,
+   "explanation": "Bổ nghĩa cho cụm fell short nên cần trạng từ. Considerate là chu đáo, chỉ giống về mặt chữ."
+  },
+  {
+   "number": 104,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "Had the shipment been insured, the company ------- the full value of the damaged goods.",
+   "choices": [
+    "will recover",
+    "would have recovered",
+    "had recovered",
+    "recovered"
+   ],
+   "correct": 1,
+   "explanation": "Had ... been là đảo ngữ của câu điều kiện loại ba, nên vế chính dùng would have + quá khứ phân từ."
+  },
+  {
+   "number": 105,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The study was carried out ------- collaboration with two universities in Lisbon.",
+   "choices": [
+    "by",
+    "on",
+    "in",
+    "under"
+   ],
+   "correct": 2,
+   "explanation": "Cụm cố định: in collaboration with."
+  },
+  {
+   "number": 106,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Because the two systems are not -------, files must be converted before they are shared.",
+   "choices": [
+    "compatible",
+    "comparable",
+    "compact",
+    "competent"
+   ],
+   "correct": 0,
+   "explanation": "Compatible: dùng được với nhau. Comparable là so sánh được, bẫy vì chỉ khác vài chữ cái."
+  },
+  {
+   "number": 107,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "Ms. Ibarra prefers to review every contract ------- rather than leave the task to her assistants.",
+   "choices": [
+    "her",
+    "hers",
+    "herself",
+    "she"
+   ],
+   "correct": 2,
+   "explanation": "Câu đã đủ chủ ngữ và tân ngữ, nên chỗ trống chỉ có thể là đại từ phản thân để nhấn mạnh: tự bà làm."
+  },
+  {
+   "number": 108,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "Employees may work from home on Fridays ------- their managers have approved the arrangement in advance.",
+   "choices": [
+    "as long as",
+    "as if",
+    "so that",
+    "as well as"
+   ],
+   "correct": 0,
+   "explanation": "Điều kiện: miễn là quản lý đã duyệt trước. So that chỉ mục đích, as well as nối hai thành phần ngang hàng."
+  },
+  {
+   "number": 109,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The hotel's room rates ------- considerably depending on the season.",
+   "choices": [
+    "alternate",
+    "adapt",
+    "revise",
+    "vary"
+   ],
+   "correct": 3,
+   "explanation": "Giá thay đổi tuỳ mùa: vary. Alternate là luân phiên giữa hai thứ, revise thì cần tân ngữ."
+  },
+  {
+   "number": 110,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The new stadium is ------- walking distance of three subway stations.",
+   "choices": [
+    "among",
+    "along",
+    "beside",
+    "within"
+   ],
+   "correct": 3,
+   "explanation": "Cụm cố định: within walking distance of."
+  },
+  {
+   "number": 111,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "All visitors must sign in at the reception desk, ------- of whether they have an appointment.",
+   "choices": [
+    "regardless",
+    "regarding",
+    "instead",
+    "aside"
+   ],
+   "correct": 0,
+   "explanation": "Regardless of whether: bất kể có hẹn hay không. Regarding không đi với of, instead of nghĩa là thay vì."
+  },
+  {
+   "number": 112,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "The plant manager insists on ------- informed of any change to the delivery schedule.",
+   "choices": [
+    "be",
+    "being",
+    "been",
+    "is"
+   ],
+   "correct": 1,
+   "explanation": "Sau giới từ on phải là danh động từ. Dạng bị động nên là being informed."
+  },
+  {
+   "number": 113,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "------- impressed were the judges that they awarded an additional prize.",
+   "choices": [
+    "Such",
+    "So",
+    "Very",
+    "Too"
+   ],
+   "correct": 1,
+   "explanation": "Đảo ngữ So + tính từ + be + chủ ngữ + that. Such đi với danh từ, too đi với to."
+  },
+  {
+   "number": 114,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The director kept her remarks ------- so that there would be time for questions.",
+   "choices": [
+    "scarce",
+    "slight",
+    "narrow",
+    "brief"
+   ],
+   "correct": 3,
+   "explanation": "Lời phát biểu ngắn gọn: brief remarks. Scarce là khan hiếm, slight là nhẹ, không đáng kể."
+  },
+  {
+   "number": 115,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "------- the exception of the gift shop, the entire building will close at five o'clock today.",
+   "choices": [
+    "At",
+    "By",
+    "For",
+    "With"
+   ],
+   "correct": 3,
+   "explanation": "Cụm cố định: with the exception of."
+  },
+  {
+   "number": 116,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Tenants are ------- for any damage that is caused by their guests.",
+   "choices": [
+    "reliable",
+    "liable",
+    "capable",
+    "eligible"
+   ],
+   "correct": 1,
+   "explanation": "Liable for damage: chịu trách nhiệm bồi thường. Eligible for là đủ điều kiện để nhận một quyền lợi."
+  },
+  {
+   "number": 117,
+   "part": 5,
+   "skill": "grammarTense",
+   "prompt": "It has been three years since the firm last ------- its logo.",
+   "choices": [
+    "changed",
+    "has changed",
+    "changes",
+    "had changed"
+   ],
+   "correct": 0,
+   "explanation": "It has been ... since + quá khứ đơn. Bẫy là has changed vì trong câu đã có has been."
+  },
+  {
+   "number": 118,
+   "part": 5,
+   "skill": "grammarPronoun",
+   "prompt": "The firm interviewed eight candidates, two of ------- were later offered positions.",
+   "choices": [
+    "them",
+    "which",
+    "whom",
+    "who"
+   ],
+   "correct": 2,
+   "explanation": "Cần đại từ quan hệ chỉ người sau giới từ of. Them sẽ tạo thành hai câu nối nhau bằng dấu phẩy, sai ngữ pháp."
+  },
+  {
+   "number": 119,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The printer has sold poorly, ------- because of its price than because of its size.",
+   "choices": [
+    "less",
+    "as",
+    "so",
+    "such"
+   ],
+   "correct": 0,
+   "explanation": "Nhìn chữ than: cần dạng so sánh hơn. Less because of A than because of B: vì B nhiều hơn vì A."
+  },
+  {
+   "number": 120,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Rising fuel costs have forced the airline to ------- its plans for a second daily flight to Oslo.",
+   "choices": [
+    "evacuate",
+    "abandon",
+    "vacate",
+    "desert"
+   ],
+   "correct": 1,
+   "explanation": "Abandon a plan: từ bỏ kế hoạch. Evacuate, vacate và desert đều là rời bỏ một nơi chốn."
+  },
+  {
+   "number": 121,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "Residents have expressed ------- over the proposed changes to the bus network.",
+   "choices": [
+    "concerned",
+    "concern",
+    "concerning",
+    "concernedly"
+   ],
+   "correct": 1,
+   "explanation": "Expressed cần tân ngữ là danh từ: express concern over something."
+  },
+  {
+   "number": 122,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "The assembly instructions were written ------- beginners in mind.",
+   "choices": [
+    "for",
+    "to",
+    "by",
+    "with"
+   ],
+   "correct": 3,
+   "explanation": "Cụm cố định: with someone in mind. For beginners tự nó đúng, nhưng còn in mind ở phía sau."
+  },
+  {
+   "number": 123,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The two departments worked closely together to ------- that the product launch went smoothly.",
+   "choices": [
+    "assure",
+    "reassure",
+    "ensure",
+    "secure"
+   ],
+   "correct": 2,
+   "explanation": "Ensure that: bảo đảm việc gì xảy ra. Assure và reassure cần một người làm tân ngữ trước that."
+  },
+  {
+   "number": 124,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The contract may not be renewed, in ------- case all equipment must be returned within ten days.",
+   "choices": [
+    "that",
+    "such",
+    "whose",
+    "which"
+   ],
+   "correct": 3,
+   "explanation": "Sau dấu phẩy cần từ nối hai mệnh đề: in which case. In that case chỉ dùng được khi bắt đầu câu mới."
+  },
+  {
+   "number": 125,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "------- with the terms of the agreement, the supplier signed it the same day.",
+   "choices": [
+    "Satisfying",
+    "Satisfaction",
+    "Satisfied",
+    "Satisfies"
+   ],
+   "correct": 2,
+   "explanation": "Nhà cung cấp là bên được làm hài lòng nên dùng quá khứ phân từ: (Being) satisfied with."
+  },
+  {
+   "number": 126,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "Attendance at the workshop is -------, but those who come will receive a certificate.",
+   "choices": [
+    "optional",
+    "alternative",
+    "indifferent",
+    "spontaneous"
+   ],
+   "correct": 0,
+   "explanation": "But cho thấy không bắt buộc: optional. Alternative là phương án thay thế."
+  },
+  {
+   "number": 127,
+   "part": 5,
+   "skill": "grammarPreposition",
+   "prompt": "Profits rose by 12 percent last year, largely ------- to strong demand in South America.",
+   "choices": [
+    "because",
+    "according",
+    "owing",
+    "despite"
+   ],
+   "correct": 2,
+   "explanation": "Owing to: nhờ, do. Because đi với of, còn according to nghĩa là theo như."
+  },
+  {
+   "number": 128,
+   "part": 5,
+   "skill": "vocabCollocation",
+   "prompt": "The committee will ------- its final decision until all of the bids have been examined.",
+   "choices": [
+    "defer",
+    "refer",
+    "confer",
+    "infer"
+   ],
+   "correct": 0,
+   "explanation": "Defer until: hoãn đến khi. Ba từ kia cùng đuôi: tham khảo, hội ý, suy ra."
+  },
+  {
+   "number": 129,
+   "part": 5,
+   "skill": "grammarWordForm",
+   "prompt": "Of the three routes to the coast, the one through the valley is by far the most -------.",
+   "choices": [
+    "scenic",
+    "scenery",
+    "scene",
+    "scenically"
+   ],
+   "correct": 0,
+   "explanation": "Sau is the most cần tính từ. Scenery là danh từ, bẫy vì cùng nghĩa phong cảnh."
+  },
+  {
+   "number": 130,
+   "part": 5,
+   "skill": "grammarConjunction",
+   "prompt": "The more carefully the data are checked, ------- errors the final report will contain.",
+   "choices": [
+    "the less",
+    "the fewer",
+    "fewer",
+    "the fewest"
+   ],
+   "correct": 1,
+   "explanation": "Cấu trúc The more ..., the fewer ...: vế sau cũng cần the. Errors đếm được nên không dùng less."
+  }
+ ]
+}

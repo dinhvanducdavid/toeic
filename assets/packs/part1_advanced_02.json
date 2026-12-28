@@ -1,0 +1,298 @@
+{
+ "id": "part1-advanced-02",
+ "title": "Part 1 · Mô tả ảnh · Bộ 2",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật, đọc bằng giọng của điện thoại. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "photo1",
+   "image": "assets/photos/library.jpg",
+   "speakers": {
+    "W-US": {
+     "locale": "en-US",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-US",
+     "text": "A woman is stacking some books on a cart.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-US",
+     "text": "A woman is trying on a pair of glasses.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-US",
+     "text": "A woman is assembling a wooden bookcase.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-US",
+     "text": "A woman is reaching for a book on a shelf.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo2",
+   "image": "assets/photos/train.jpg",
+   "speakers": {
+    "M-GB": {
+     "locale": "en-GB",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-GB",
+     "text": "A man is folding a coat over his arm.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-GB",
+     "text": "A man is waiting on a station bench.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-GB",
+     "text": "A man is pulling a suitcase onto a platform.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-GB",
+     "text": "A man is holding on to a handrail.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo3",
+   "image": "assets/photos/cafe.jpg",
+   "speakers": {
+    "W-AU": {
+     "locale": "en-AU",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-AU",
+     "text": "A man in an apron is working behind a counter.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-AU",
+     "text": "A customer is paying for a drink at a counter.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-AU",
+     "text": "Some stools are being carried out of a café by a worker.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-AU",
+     "text": "A man is wiping the surface of a table.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo4",
+   "image": "assets/photos/podcast.jpg",
+   "speakers": {
+    "M-US": {
+     "locale": "en-US",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-US",
+     "text": "A microphone has been set up in front of a woman.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "Some headphones have been left on a wooden table.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "A lamp is being moved to the corner of a studio.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-US",
+     "text": "A woman is writing in a notebook at her desk.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo5",
+   "image": "assets/photos/pool.jpg",
+   "speakers": {
+    "M-CA": {
+     "locale": "en-CA",
+     "female": false
+    }
+   },
+   "script": [
+    {
+     "speaker": "M-CA",
+     "text": "Some umbrellas have been folded up and put away.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Some lounge chairs are lined up near a pool.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Some towels are hanging over a metal railing.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "M-CA",
+     "text": "Some people are swimming toward a ladder.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  },
+  {
+   "id": "photo6",
+   "image": "assets/photos/vegetables.jpg",
+   "speakers": {
+    "W-GB": {
+     "locale": "en-GB",
+     "female": true
+    }
+   },
+   "script": [
+    {
+     "speaker": "W-GB",
+     "text": "Some vegetables are being washed in a large sink.",
+     "isChoice": true,
+     "choiceIndex": 0,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "A vendor is weighing some produce on a scale.",
+     "isChoice": true,
+     "choiceIndex": 1,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Some vegetables are on display in wooden crates.",
+     "isChoice": true,
+     "choiceIndex": 2,
+     "pauseAfterMs": 700
+    },
+    {
+     "speaker": "W-GB",
+     "text": "Some crates are being unloaded from a truck.",
+     "isChoice": true,
+     "choiceIndex": 3,
+     "pauseAfterMs": 700
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 1,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo1",
+   "correct": 3,
+   "explanation": "Hai tay cô đưa về phía cuốn sách trên kệ. Kính thì cô đang đeo sẵn, không phải đang đeo thử (trying on)."
+  },
+  {
+   "number": 2,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo2",
+   "correct": 3,
+   "explanation": "Người đàn ông nắm tay vịn ở cửa tàu. Áo khoác đang được mặc trên người, và trong ảnh không có ghế hay va li."
+  },
+  {
+   "number": 3,
+   "part": 1,
+   "skill": "photoPersonAction",
+   "stimulus": "photo3",
+   "correct": 0,
+   "explanation": "Người pha chế đeo tạp dề đứng sau quầy. Ghế đẩu có trong ảnh nhưng không ai khiêng, và không có khách nào ở quầy."
+  },
+  {
+   "number": 4,
+   "part": 1,
+   "skill": "photoObjectState",
+   "stimulus": "photo4",
+   "correct": 0,
+   "explanation": "Has been set up tả trạng thái: micro đã được đặt sẵn trước mặt cô. Tai nghe thì đang ở trên đầu, không phải trên bàn."
+  },
+  {
+   "number": 5,
+   "part": 1,
+   "skill": "photoLocation",
+   "stimulus": "photo5",
+   "correct": 1,
+   "explanation": "Dãy ghế nằm xếp hàng cạnh hồ bơi. Dù đang mở, khăn được cuộn đặt trên ghế, và không có người trong ảnh."
+  },
+  {
+   "number": 6,
+   "part": 1,
+   "skill": "photoObjectState",
+   "stimulus": "photo6",
+   "correct": 2,
+   "explanation": "On display: đang được bày bán. Ba câu kia đều cần có người đang làm việc, mà trong ảnh không có ai."
+  }
+ ]
+}

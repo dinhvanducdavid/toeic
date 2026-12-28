@@ -1,0 +1,475 @@
+{
+ "id": "part7-multi-02",
+ "title": "Part 7 · Đoạn kép và ba · Bộ 2",
+ "author": "Nội dung gốc của ứng dụng",
+ "notes": "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu chuẩn với đề thật.",
+ "stimuli": [
+  {
+   "id": "p7k",
+   "passages": [
+    {
+     "kind": "job advertisement",
+     "heading": "Events Coordinator, Tarn Valley Botanical Garden",
+     "body": "The Tarn Valley Botanical Garden is looking for an events coordinator to manage its program of weddings, workshops, and evening concerts.\n\nRequirements:\nAt least three years of experience in planning events\nA valid driver's license\nWillingness to work most weekends from May to September\n\nKnowledge of a second language is an advantage. A background in gardening is welcome but not necessary, as training will be given.\n\nThe salary is $52,000 per year. Weekend work is balanced by days off during the week.\n\nTo apply, send a résumé and the names of two former supervisors to jobs@tarnvalley.example by March 15. Interviews will be held in the last week of March, and the position begins on May 1."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Events coordinator position",
+     "body": "To: jobs@tarnvalley.example\nFrom: Mireille Fontaine\nDate: March 12\n\nDear Hiring Manager,\n\nI would like to apply for the position of events coordinator. For the past five years, I have organized conferences at the Hotel Belgrave, where I am responsible for a team of four. I speak French and English, and I have been driving since I was eighteen. My résumé is attached.\n\nI should mention two things. First, I will be in Montreal for a family celebration from March 24 to 31 but would be happy to speak with you by video at any time during that week. Second, my contract requires me to give the hotel two months' notice, so I would not be free until the middle of May.\n\nI must confess that I know very little about plants. My balcony is proof of that. I am, however, a quick learner.\n\nOne of my references, Alan Whitby, supervised me at the Belgrave until last year. The other, Rosa Klein, is my current manager. I would be grateful if you contacted her only after an interview, since I have not yet told her that I am applying.\n\nSincerely,\nMireille Fontaine"
+    }
+   ]
+  },
+  {
+   "id": "p7l",
+   "passages": [
+    {
+     "kind": "notice",
+     "heading": "Safety Recall: Calder Electric Kettles",
+     "body": "Calder Home is recalling two models of its electric kettle, the K20 and the K30, that were sold between January and August of this year. In a small number of cases, the handle has become loose when the kettle is full. No injuries have been reported.\n\nIf you own one of these kettles, please stop using it. The model number is printed on the bottom.\n\nK20: We will send you a new handle, which can be attached in a few minutes with an ordinary screwdriver.\nK30: The handle of this model cannot be replaced at home. Return the kettle to any Calder store for a new one, or for a full refund.\n\nYou do not need a receipt. Models sold before January have a different handle and are not affected."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Kettle recall",
+     "body": "To: Calder Home Customer Service\nFrom: Winston Adeyemi\nDate: October 2\n\nHello,\n\nI read your notice about the kettles this morning. I bought two of them in June, one for my kitchen and one for my office. The one at home is a K20, and the one at work is a K30.\n\nMy difficulty is with the second. The nearest Calder store is three hours away, and I do not have a car. Could I mail the kettle to you instead? I would like my money back rather than a new one, as my colleagues have already bought another.\n\nAs for the one at home, I hope that whatever you send is dark green. The body of the kettle is an unusual shade, and I would hate for it not to match.\n\nFinally, my sister has a K20 as well, but she has owned it for at least two years. Should she be worried?\n\nWinston Adeyemi"
+    }
+   ]
+  },
+  {
+   "id": "p7m",
+   "passages": [
+    {
+     "kind": "Web page",
+     "heading": "The Foundry: Shared Workspace Memberships",
+     "body": "Drop-in: $120 per month. Ten visits a month, Monday to Friday, 9:00 A.M. to 6:00 P.M.\nRegular: $220 per month. Unlimited visits, any day, 7:00 A.M. to 10:00 P.M. Includes two hours in a meeting room each month.\nResident: $390 per month. Your own desk and a locker, with access at any hour. Includes eight hours in a meeting room each month.\n\nAdditional time in a meeting room is $25 per hour. All memberships include high-speed Internet, coffee, and printing.\n\nNew members who pay for six months in advance receive the seventh month free."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Joining the Foundry",
+     "body": "To: The Foundry\nFrom: Ximena Paz\nDate: August 20\n\nHello,\n\nI am a freelance translator, and I would like to become a member from September 1. I have been working at my kitchen table for three years, and I have had enough of it.\n\nI would come in about four days a week, mostly in the evenings, because my clients are in Asia. I do not need a desk of my own, and I never leave anything behind. I meet with a client in person only once a month or so, usually for an hour.\n\nI would like to pay for six months at once. Is there also a quiet area? I sometimes record audio.\n\nXimena Paz"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "RE: Joining the Foundry",
+     "body": "To: Ximena Paz\nFrom: Joel Hartmann, The Foundry\nDate: August 21\n\nDear Ms. Paz,\n\nThank you for your interest. The membership you need is clear from your message, and I have attached the form for it. If you return it by August 28, your card will be ready on the first.\n\nWe have two soundproof booths on the second floor. They are free for all members, but they cannot be reserved, and they tend to be busy before lunch. I doubt that this will affect you.\n\nI should also warn you that the elevator will be out of service until September 9. I hope that you do not mind the stairs.\n\nJoel Hartmann"
+    }
+   ]
+  },
+  {
+   "id": "p7n",
+   "passages": [
+    {
+     "kind": "schedule",
+     "heading": "Regional Teachers' Conference: Saturday, November 9",
+     "body": "9:00 A.M. Opening Remarks, Main Hall (Principal Ruth Adler)\n9:30 A.M. Teaching with Maps, Room A (Colin Frost)\n11:00 A.M. Science on a Small Budget, Room B (Dr. Neha Varma)\n12:30 P.M. Lunch, Cafeteria\n1:30 P.M. Music and Memory, Room A (Beatrix Lund)\n3:00 P.M. Helping Shy Students Speak, Room B (Edmund Osei)\n\nRoom A seats 80, and Room B seats 40. Places are given in order of arrival."
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Saturday's session",
+     "body": "To: Ruth Adler\nFrom: Neha Varma\nDate: November 6\n\nDear Ruth,\n\nI am sorry to do this to you so close to the day, but my daughter's graduation has been moved to Saturday morning. I could still be with you by one o'clock. Would it be possible to trade places with whoever is speaking right after lunch? I would be glad to call that person myself.\n\nIf we do trade, I would need to stay in the room that I was given, because the sinks there are essential for my experiments. I will bring everything else with me.\n\nAgain, my apologies.\n\nNeha"
+    },
+    {
+     "kind": "online review",
+     "heading": "Regional Teachers' Conference",
+     "body": "Posted by Graham Tull on November 11\n\nThis was my third year at the conference and easily the best. The highlight was Dr. Varma's session. She built a working water filter from a plastic bottle and some sand, and my students tried it for themselves this morning. My only complaint is that I nearly missed it. People were standing along the walls, and at least a dozen more were turned away at the door. Surely a talk like that belongs in the bigger room.\n\nI also enjoyed Ms. Lund's talk, although a piano would have helped. She had to play everything from her phone.\n\nLunch was much improved. Thank you for listening to last year's comments!"
+    }
+   ]
+  },
+  {
+   "id": "p7o",
+   "passages": [
+    {
+     "kind": "price list",
+     "heading": "Halden Van Rental: Daily Rates",
+     "body": "Compact van (up to 6 cubic meters): $65\nStandard van (up to 10 cubic meters): $85\nLarge van (up to 15 cubic meters): $110\n\nRates include 150 kilometers per day. Each additional kilometer costs $0.30.\nCustomers who rent for three days or more receive 10 percent off the daily rate.\nA second driver may be added for $12 per rental.\nVans that are returned without a full tank are charged a $40 fuel fee."
+    },
+    {
+     "kind": "rental agreement",
+     "heading": "Halden Van Rental: Agreement 7714",
+     "body": "Customer: Petra Novak, Novak Antiques\nVehicle: Standard van\nPickup: Thursday, June 5, 8:00 A.M.\nReturn: Friday, June 6, 6:00 P.M.\nDrivers: Petra Novak, Simon Novak\n\nRental, 2 days at $85: $170\nSecond driver: $12\nTotal paid in advance: $182"
+    },
+    {
+     "kind": "e-mail",
+     "heading": "Agreement 7714",
+     "body": "To: Halden Van Rental\nFrom: Petra Novak\nDate: June 9\n\nHello,\n\nI have just seen a further charge of $70 on my card from last week's rental. Forty dollars of this is for fuel, and I have no argument with that. We were running late and did not have time to stop.\n\nThe rest, however, must be a mistake. It is described as a charge for 100 additional kilometers. We drove to an auction in Kelso and back, a total of 250 kilometers, as you can see from the photographs of the dashboard that I have attached. Perhaps someone calculated the allowance for one day only.\n\nApart from this, I was very pleased with the van. My brother and I will be moving a large collection in August, and we expect to need one for four days. I hope that this matter can be settled before then.\n\nPetra Novak"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 176,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7k",
+   "prompt": "What is indicated about the position?",
+   "choices": [
+    "It involves working on weekends.",
+    "It is a temporary job for the summer.",
+    "It requires a degree in gardening.",
+    "It includes free housing."
+   ],
+   "correct": 0,
+   "explanation": "Willingness to work most weekends from May to September. Tháng Năm đến tháng Chín chỉ là mùa làm cuối tuần."
+  },
+  {
+   "number": 177,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "What qualification that is described as an advantage does Ms. Fontaine have?",
+   "choices": [
+    "The ability to speak two languages",
+    "Experience in managing a hotel",
+    "A background in gardening",
+    "Training in photography"
+   ],
+   "correct": 0,
+   "explanation": "Quảng cáo: second language is an advantage. E-mail: I speak French and English. Về cây cối thì cô thừa nhận biết rất ít."
+  },
+  {
+   "number": 178,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "What could be a problem with Ms. Fontaine's application?",
+   "choices": [
+    "She missed the application deadline.",
+    "She cannot begin on the advertised date.",
+    "She does not have enough experience.",
+    "She failed to include any references."
+   ],
+   "correct": 1,
+   "explanation": "Công việc bắt đầu ngày 1/5, còn cô phải báo trước hai tháng nên giữa tháng Năm mới rảnh. Đơn gửi ngày 12/3 vẫn kịp hạn 15/3."
+  },
+  {
+   "number": 179,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7k",
+   "prompt": "Why does Ms. Fontaine most likely mention a video call?",
+   "choices": [
+    "Her office is far from the garden.",
+    "She will be traveling when interviews are held.",
+    "She does not have a car at the moment.",
+    "Her manager would like to take part."
+   ],
+   "correct": 1,
+   "explanation": "Phỏng vấn vào tuần cuối tháng Ba, đúng lúc cô ở Montreal từ 24 đến 31/3."
+  },
+  {
+   "number": 180,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7k",
+   "prompt": "What does Ms. Fontaine imply about Ms. Klein?",
+   "choices": [
+    "She has recently left the Hotel Belgrave.",
+    "She recommended the job to Ms. Fontaine.",
+    "She is unaware of Ms. Fontaine's plans.",
+    "She will be on vacation in March."
+   ],
+   "correct": 2,
+   "explanation": "I have not yet told her that I am applying. Người đã thôi giám sát cô từ năm ngoái là Alan Whitby."
+  },
+  {
+   "number": 181,
+   "part": 7,
+   "skill": "readPurpose",
+   "stimulus": "p7l",
+   "prompt": "What is the purpose of the notice?",
+   "choices": [
+    "To announce that a product has sold out",
+    "To introduce two new kettles",
+    "To inform customers of a product defect",
+    "To explain how to clean a kettle"
+   ],
+   "correct": 2,
+   "explanation": "Recall vì tay cầm có thể bị lỏng."
+  },
+  {
+   "number": 182,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7l",
+   "prompt": "How can customers find out which model they own?",
+   "choices": [
+    "By checking the date on a receipt",
+    "By visiting a Calder store",
+    "By measuring the handle",
+    "By looking at the base of the kettle"
+   ],
+   "correct": 3,
+   "explanation": "The model number is printed on the bottom: bottom được nói thành base."
+  },
+  {
+   "number": 183,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "What will Calder Home most likely send to Mr. Adeyemi's home?",
+   "choices": [
+    "A new kettle",
+    "A replacement part",
+    "A screwdriver",
+    "A store receipt"
+   ],
+   "correct": 1,
+   "explanation": "Ấm ở nhà là K20, và thông báo nói K20 được gửi tay cầm mới. Tua vít thì khách tự có."
+  },
+  {
+   "number": 184,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7l",
+   "prompt": "Why does Mr. Adeyemi want to mail an item?",
+   "choices": [
+    "He has lost the original box.",
+    "He needs a refund immediately.",
+    "It is hard for him to get to a store.",
+    "The store will not accept it."
+   ],
+   "correct": 2,
+   "explanation": "The nearest store is three hours away, and I do not have a car."
+  },
+  {
+   "number": 185,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7l",
+   "prompt": "What is suggested about the kettle that belongs to Mr. Adeyemi's sister?",
+   "choices": [
+    "It should be returned.",
+    "It is a different color from his.",
+    "It was bought at the same time as his.",
+    "It is safe to use."
+   ],
+   "correct": 3,
+   "explanation": "Ấm của chị em ông mua ít nhất hai năm trước, còn thông báo nói hàng bán trước tháng Một không bị ảnh hưởng."
+  },
+  {
+   "number": 186,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7m",
+   "prompt": "What do all of the memberships include?",
+   "choices": [
+    "The use of a printer",
+    "Access on weekends",
+    "Time in a meeting room",
+    "A place to store belongings"
+   ],
+   "correct": 0,
+   "explanation": "All memberships include high-speed Internet, coffee, and printing. Gói Drop-in chỉ vào từ thứ Hai đến thứ Sáu."
+  },
+  {
+   "number": 187,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7m",
+   "prompt": "What does Ms. Paz suggest about her current situation?",
+   "choices": [
+    "She is tired of working at home.",
+    "She has recently changed careers.",
+    "She shares an office with a client.",
+    "She plans to move to Asia."
+   ],
+   "correct": 0,
+   "explanation": "Working at my kitchen table for three years, and I have had enough of it: chán làm việc ở bếp nhà mình."
+  },
+  {
+   "number": 188,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "How much will Ms. Paz most likely pay per month?",
+   "choices": [
+    "$120",
+    "$195",
+    "$220",
+    "$390"
+   ],
+   "correct": 2,
+   "explanation": "Bốn ngày một tuần là quá mười lượt, lại đến buổi tối nên gói Drop-in không hợp. Cô không cần bàn riêng nên không phải Resident."
+  },
+  {
+   "number": 189,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "What will Ms. Paz most likely receive?",
+   "choices": [
+    "One month of membership at no charge",
+    "A discount on meeting rooms",
+    "A locker on the second floor",
+    "A reserved recording booth"
+   ],
+   "correct": 0,
+   "explanation": "Cô trả trước sáu tháng, mà trang web tặng tháng thứ bảy cho thành viên mới. Phòng cách âm thì không đặt trước được."
+  },
+  {
+   "number": 190,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7m",
+   "prompt": "Why does Mr. Hartmann doubt that the booths will be too busy for Ms. Paz?",
+   "choices": [
+    "She will use her own equipment.",
+    "She plans to come in later in the day.",
+    "She does not need to record anything.",
+    "She will not start until September 9."
+   ],
+   "correct": 1,
+   "explanation": "Phòng cách âm đông trước giờ trưa, còn cô chủ yếu đến buổi tối. Ngày 9/9 là lúc thang máy hoạt động lại."
+  },
+  {
+   "number": 191,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7n",
+   "prompt": "Why does Dr. Varma ask for a change?",
+   "choices": [
+    "She will be out of the country.",
+    "She needs more time to prepare.",
+    "She has a family event to attend.",
+    "She prefers to speak to a small group."
+   ],
+   "correct": 2,
+   "explanation": "My daughter's graduation has been moved to Saturday morning."
+  },
+  {
+   "number": 192,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "With whom does Dr. Varma want to trade places?",
+   "choices": [
+    "Mr. Frost",
+    "Ms. Adler",
+    "Mr. Osei",
+    "Ms. Lund"
+   ],
+   "correct": 3,
+   "explanation": "Whoever is speaking right after lunch: tra lịch thấy 1:30 là Beatrix Lund."
+  },
+  {
+   "number": 193,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7n",
+   "prompt": "What is most likely true about Room B?",
+   "choices": [
+    "It is next to the cafeteria.",
+    "It contains a piano.",
+    "It is larger than Room A.",
+    "It has running water."
+   ],
+   "correct": 3,
+   "explanation": "Tiến sĩ Varma được xếp phòng B, và cô cần ở lại đó vì the sinks there. Phòng B chỉ có 40 chỗ."
+  },
+  {
+   "number": 194,
+   "part": 7,
+   "skill": "readScanning",
+   "stimulus": "p7n",
+   "prompt": "What does Mr. Tull criticize about Dr. Varma's session?",
+   "choices": [
+    "It started later than scheduled.",
+    "There was not enough space.",
+    "The materials were too expensive.",
+    "It was too difficult for his students."
+   ],
+   "correct": 1,
+   "explanation": "Người đứng dọc tường, hơn chục người không vào được, nên phải ở phòng lớn hơn."
+  },
+  {
+   "number": 195,
+   "part": 7,
+   "skill": "readInference",
+   "stimulus": "p7n",
+   "prompt": "What is suggested about the conference organizers?",
+   "choices": [
+    "They invited Mr. Tull to give a talk.",
+    "They plan to rent a different building.",
+    "They have held the event only three times.",
+    "They made a change based on earlier feedback."
+   ],
+   "correct": 3,
+   "explanation": "Lunch was much improved. Thank you for listening to last year's comments. Ba năm là số lần ông Tull tham dự."
+  },
+  {
+   "number": 196,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "What is the largest load that the van Ms. Novak rented can carry?",
+   "choices": [
+    "6 cubic meters",
+    "10 cubic meters",
+    "15 cubic meters",
+    "150 cubic meters"
+   ],
+   "correct": 1,
+   "explanation": "Hợp đồng ghi Standard van, và bảng giá ghi loại này chứa tối đa 10 mét khối. 150 là số ki-lô-mét mỗi ngày."
+  },
+  {
+   "number": 197,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "What is indicated about the van when it was returned?",
+   "choices": [
+    "It was a day late.",
+    "Its body was scratched.",
+    "Its tank was not full.",
+    "It had been driven by only one person."
+   ],
+   "correct": 2,
+   "explanation": "Bà không phản đối khoản 40 đô tiền xăng, và bảng giá nói khoản này tính khi trả xe mà bình không đầy."
+  },
+  {
+   "number": 198,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "Why does Ms. Novak believe that part of the charge is a mistake?",
+   "choices": [
+    "She had already paid for the additional kilometers.",
+    "She rented the van for fewer days than the bill shows.",
+    "Her trip was within the distance allowed for two days.",
+    "She was promised a lower rate per kilometer."
+   ],
+   "correct": 2,
+   "explanation": "150 km mỗi ngày, hai ngày là 300 km, mà bà chỉ đi 250 km. Tính hạn mức một ngày thì mới dư 100 km."
+  },
+  {
+   "number": 199,
+   "part": 7,
+   "skill": "readVocabInContext",
+   "stimulus": "p7o",
+   "prompt": "In the e-mail, the word \"settled\" in paragraph 3 is closest in meaning to",
+   "choices": [
+    "resolved",
+    "occupied",
+    "lowered",
+    "calmed"
+   ],
+   "correct": 0,
+   "explanation": "Settle a matter: giải quyết xong. Occupied là nghĩa định cư của settle."
+  },
+  {
+   "number": 200,
+   "part": 7,
+   "skill": "readCrossReference",
+   "stimulus": "p7o",
+   "prompt": "What will Ms. Novak most likely receive when she rents a van in August?",
+   "choices": [
+    "A larger van for the same price",
+    "A free second driver",
+    "Unlimited kilometers",
+    "A reduced daily rate"
+   ],
+   "correct": 3,
+   "explanation": "Tháng Tám bà thuê bốn ngày, mà từ ba ngày trở lên được giảm 10 phần trăm."
+  }
+ ]
+}

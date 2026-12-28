@@ -14,6 +14,8 @@ import 'package:toeic/ui/screens/import_screen.dart';
 
 import 'fake_speech.dart';
 
+final bundledCount = AppStore.bundled.expand((packs) => packs).length;
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUp(() => SharedPreferences.setMockInitialValues({}));
@@ -35,15 +37,13 @@ void main() {
     for (final pack in store.packs) {
       expect(pack.validate(fullTest: false), isEmpty, reason: pack.id);
     }
-    // Together the bundled packs are a whole test.
-    expect(
-      [
-        for (final p in store.packs)
-          for (final q in p.questions) q.number,
-      ]..sort(),
-      [for (var n = 1; n <= 200; n++) n],
-    );
-    expect(store.fullExam.validate(), isEmpty);
+    final ids = [
+      for (final pack in [...store.exams, ...store.packs]) pack.id,
+    ];
+    expect(ids.toSet(), hasLength(ids.length));
+    for (final mock in store.tests) {
+      expect(mock.full.validate(), isEmpty, reason: mock.full.id);
+    }
   });
 
   testWidgets('a passage keeps its place between questions on the same text', (
@@ -122,7 +122,7 @@ void main() {
     );
 
     final again = await AppStore.load();
-    expect(again.packs, hasLength(AppStore.bundled.length + 1));
+    expect(again.packs, hasLength(bundledCount + 1));
     expect(again.scoreFor(again.packs.last), (last: 1, best: 2, total: 2));
     expect(again.logs.single.mistakes.single.skill, isNull);
   });
@@ -200,8 +200,8 @@ void main() {
     tester,
   ) async {
     final store = await open(tester);
-    await tapPack(tester, store.readingExam);
-    expect(store.draftFor(store.readingExam), isNull);
+    await tapPack(tester, store.tests.first.reading);
+    expect(store.draftFor(store.tests.first.reading), isNull);
     for (final state in [
       AppLifecycleState.inactive,
       AppLifecycleState.hidden,
@@ -209,7 +209,7 @@ void main() {
     ]) {
       tester.binding.handleAppLifecycleStateChanged(state);
     }
-    expect(store.draftFor(store.readingExam), isNotNull);
+    expect(store.draftFor(store.tests.first.reading), isNotNull);
     for (final state in [
       AppLifecycleState.hidden,
       AppLifecycleState.inactive,
@@ -222,7 +222,7 @@ void main() {
   testWidgets('the Reading exam hands itself in at 75 minutes and can be '
       'reviewed later', (tester) async {
     final store = await open(tester);
-    final exam = store.readingExam;
+    final exam = store.tests.first.reading;
     expect(exam.isFull(Section.reading), isTrue);
     expect(exam.allowance, const Duration(minutes: 75));
     await store.saveDraft(
@@ -457,7 +457,7 @@ void main() {
   ) async {
     final speech = FakeSpeech(voices);
     final store = await open(tester, speech: speech);
-    await tapPack(tester, store.listeningExam);
+    await tapPack(tester, store.tests.first.listening);
     await tester.pump();
     expect(speech.said, hasLength(1));
 
@@ -523,10 +523,15 @@ void main() {
   ) async {
     final speech = FakeSpeech(voices);
     final store = await open(tester, speech: speech);
-    final exam = store.fullExam;
+    final exam = store.tests.first.full;
     expect(
       exam.stimuli,
-      hasLength(store.packs.fold<int>(0, (sum, p) => sum + p.stimuli.length)),
+      hasLength(
+        store.tests.first.packs.fold<int>(
+          0,
+          (sum, p) => sum + p.stimuli.length,
+        ),
+      ),
     );
     final last = exam.questions.indexWhere((q) => q.number == 100);
     await store.saveDraft(
@@ -575,11 +580,40 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('the second test is chosen on home, kept apart and remembered', (
+    tester,
+  ) async {
+    final store = await open(tester);
+    final [one, two] = store.tests;
+    expect(find.text(one.full.title), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Đề 2'), 200);
+    await tester.tap(find.text('Đề 2'));
+    await tester.pumpAndSettle();
+    expect(find.text(one.full.title), findsNothing);
+    await tapPack(tester, two.packs.first);
+    expect(
+      find.textContaining('The museum has', findRichText: true),
+      findsOneWidget,
+    );
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Thoát'));
+    await tester.pumpAndSettle();
+    for (final pack in two.packs) {
+      await tester.scrollUntilVisible(find.text(pack.title), 200);
+    }
+    expect(store.draftFor(one.packs.first), isNull);
+
+    final again = (await tester.runAsync(AppStore.load))!;
+    expect(again.currentTest.number, 2);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('a finished full test shows both sections and their sum', (
     tester,
   ) async {
     final store = await open(tester);
-    final exam = store.fullExam;
+    final exam = store.tests.first.full;
     await store.finish(
       exam,
       ExamSession(
@@ -648,7 +682,10 @@ void main() {
     final pack = store.packs.firstWhere((p) => p.id == 'part2-advanced-01');
     await store.finish(pack, ExamSession(answers: {7: 0}));
     await tester.pumpAndSettle();
-    expect(find.textContaining('phút · chưa làm'), findsWidgets);
+    await tester.scrollUntilVisible(
+      find.text('30 câu · 10 phút · chưa làm'),
+      200,
+    );
     await tapPack(tester, pack);
     await tester.tap(find.text('Xem lại bài đã nộp gần nhất'));
     await tester.pumpAndSettle();
@@ -702,7 +739,7 @@ void main() {
     );
     await tester.tap(find.text('Nhập'));
     await tester.pumpAndSettle();
-    expect(store.packs, hasLength(AppStore.bundled.length + 1));
+    expect(store.packs, hasLength(bundledCount + 1));
     await tester.scrollUntilVisible(find.text('Bộ đề của tôi'), 200);
   });
 }

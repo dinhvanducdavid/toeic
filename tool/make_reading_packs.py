@@ -1,4 +1,7 @@
-"""Writes the original Part 6 and Part 7 packs to assets/packs/.
+"""Writes the original Part 5, 6 and 7 packs to assets/packs/.
+
+Test 1 is written out below, test 2 in test02_reading.py. Part 5 of test 1 was
+written straight into its pack.
 
 Run: python3 tool/make_reading_packs.py
 Each question: (skill, prompt, correct, [three distractors], explanation[, position]).
@@ -7,6 +10,8 @@ the others are spread evenly over A-D.
 """
 import json, pathlib, random
 from collections import Counter
+
+import test02_reading as two
 
 SLOTS = ["[1]", "[2]", "[3]", "[4]"]
 def slot(n, sentence, why):
@@ -411,8 +416,9 @@ def build(pack_id, title, notes, part, first, sets, seed):
         if all(len(set(seq[i:i+3])) > 1 for i in range(len(seq)-2)): break
     number, questions, stimuli = first, [], []
     for sid, passages, qs in sets:
-        stimuli.append({"id": sid, "passages": [
-            {"kind": k, **({"heading": h} if h else {}), "body": b} for k, h, b in passages]})
+        if passages:
+            stimuli.append({"id": sid, "passages": [
+                {"kind": k, **({"heading": h} if h else {}), "body": b} for k, h, b in passages]})
         text = "\n".join(b for _, _, b in passages)
         for q in qs:
             skill, prompt, ok, bad, why = q[:5]
@@ -423,11 +429,12 @@ def build(pack_id, title, notes, part, first, sets, seed):
                 assert prompt.split('"')[1] in text, prompt
             if skill == "readSentencePlacement":
                 assert all(text.count(s) == 1 for s in SLOTS), number
-            questions.append({"number": number, "part": part, "skill": skill, "stimulus": sid,
+            if part == 5: assert prompt.count("-------") == 1, number
+            questions.append({"number": number, "part": part, "skill": skill, **({"stimulus": sid} if passages else {}),
                 "prompt": prompt, "choices": choices, "correct": seq[number-first], "explanation": why})
             number += 1
     pack = {"id": pack_id, "title": title, "author": "Nội dung gốc của ứng dụng", "notes": notes,
-            "stimuli": stimuli, "questions": questions}
+            **({"stimuli": stimuli} if stimuli else {}), "questions": questions}
     out = pathlib.Path(__file__).parent.parent / "assets/packs" / (pack_id.replace("-", "_") + ".json")
     out.write_text(json.dumps(pack, ensure_ascii=False, indent=1) + "\n")
     longest = sum(len(q["choices"][q["correct"]]) > max(len(c) for i, c in enumerate(q["choices"]) if i != q["correct"]) for q in questions)
@@ -437,3 +444,7 @@ NOTE = "Tự soạn theo dạng đề thật. Độ khó chưa được hiệu c
 build("part6-advanced-01", "Part 6 nâng cao · Bộ 1", NOTE, 6, 131, PART6, 1)
 build("part7-single-01", "Part 7 · Đoạn đơn · Bộ 1", NOTE, 7, 147, SINGLE, 2)
 build("part7-multi-01", "Part 7 · Đoạn kép và ba · Bộ 1", NOTE, 7, 176, MULTI, 3)
+build("part5-advanced-02", "Part 5 nâng cao · Bộ 2", NOTE, 5, 101, [(None, [], two.PART5)], 14)
+build("part6-advanced-02", "Part 6 nâng cao · Bộ 2", NOTE, 6, 131, two.PART6, 11)
+build("part7-single-02", "Part 7 · Đoạn đơn · Bộ 2", NOTE, 7, 147, two.SINGLE, 12)
+build("part7-multi-02", "Part 7 · Đoạn kép và ba · Bộ 2", NOTE, 7, 176, two.MULTI, 13)
